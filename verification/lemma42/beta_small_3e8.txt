@@ -1,0 +1,6 @@
+
+scan n < 300000000, 3∤n, beta >= 1:
+  beta = 1 : 0 values (first n = 0); bases with m0 >= 3: 0
+  beta = 3 : 3 values (all dead: r0 = 3)
+  beta = 5 : 1 values (first n = 7); counterexamples: 0
+  beta >= 7 with r0 in {5,7,11} and m0 >= 3 : 0

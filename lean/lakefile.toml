@@ -1,0 +1,13 @@
+name = "Erdos470"
+version = "0.1.0"
+defaultTargets = ["Erdos470"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.33.0-rc1"
+
+[[lean_lib]]
+name = "Erdos470"
+# build every module of the development, not just the root
+globs = ["Erdos470", "Erdos470.+"]

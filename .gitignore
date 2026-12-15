@@ -6,5 +6,17 @@ research/
 *.out
 *.toc
 
-# Python Scripts
-*.py
+# Lean build and package artifacts
+.lake/
+
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+
+# Native verification binaries
+verification/lemma42/a1
+verification/lemma42/a1dump
+verification/lemma42/a1mod
+verification/lemma42/beta_small
+verification/lemma42/check_beta
+verification/lemma42/qm5

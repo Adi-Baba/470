@@ -1,0 +1,432 @@
+r0= 15  n=          35  beta=       9  m0=         5  spf5=1 spf7=1
+r0= 39  n=          55  beta=      21  m0=         3  spf5=1 spf7=0
+r0= 33  n=          65  beta=      27  m0=         3  spf5=1 spf7=0
+r0= 21  n=          85  beta=      39  m0=         3  spf5=1 spf7=0
+r0= 15  n=          95  beta=      45  m0=         3  spf5=1 spf7=0
+r0=  3  n=         115  beta=      57  m0=         3  spf5=1 spf7=0
+r0=  3  n=         175  beta=      29  m0=         9  spf5=1 spf7=1
+r0= 21  n=         245  beta=      51  m0=         7  spf5=1 spf7=1
+r0= 15  n=         275  beta=      81  m0=         5  spf5=1 spf7=0
+r0=119  n=         325  beta=     107  m0=         4  spf5=1 spf7=0
+r0=  3  n=         385  beta=       3  m0=       192  spf5=1 spf7=1
+r0=  3  n=         425  beta=     159  m0=         4  spf5=1 spf7=0
+r0= 21  n=         455  beta=      21  m0=        32  spf5=1 spf7=1
+r0=123  n=         539  beta=     249  m0=         3  spf5=0 spf7=1
+r0= 75  n=         595  beta=      57  m0=        15  spf5=1 spf7=1
+r0= 63  n=         605  beta=     219  m0=         4  spf5=1 spf7=0
+r0= 21  n=         637  beta=     315  m0=         3  spf5=0 spf7=1
+r0= 45  n=         665  beta=      75  m0=        13  spf5=1 spf7=1
+r0= 81  n=         715  beta=     129  m0=         8  spf5=1 spf7=0
+r0=285  n=         725  beta=     315  m0=         3  spf5=1 spf7=0
+r0=279  n=         775  beta=     341  m0=         3  spf5=1 spf7=0
+r0=195  n=         805  beta=     111  m0=        10  spf5=1 spf7=1
+r0= 63  n=         847  beta=     413  m0=         3  spf5=0 spf7=1
+r0= 45  n=         875  beta=     129  m0=        10  spf5=1 spf7=1
+r0=261  n=         925  beta=     419  m0=         3  spf5=1 spf7=0
+r0=249  n=         935  beta=     213  m0=         6  spf5=1 spf7=0
+r0= 75  n=        1015  beta=     165  m0=         9  spf5=1 spf7=1
+r0=249  n=        1025  beta=     471  m0=         3  spf5=1 spf7=0
+r0= 75  n=        1045  beta=     255  m0=         6  spf5=1 spf7=0
+r0=243  n=        1075  beta=     497  m0=         3  spf5=1 spf7=0
+r0=231  n=        1175  beta=     549  m0=         3  spf5=1 spf7=0
+r0=  9  n=        1225  beta=     141  m0=        13  spf5=1 spf7=1
+r0=255  n=        1235  beta=     345  m0=         5  spf5=1 spf7=0
+r0= 93  n=        1295  beta=     237  m0=         8  spf5=1 spf7=1
+r0=159  n=        1309  beta=     471  m0=         4  spf5=0 spf7=1
+r0=213  n=        1325  beta=     627  m0=         3  spf5=1 spf7=0
+r0=195  n=        1475  beta=     705  m0=         3  spf5=1 spf7=0
+r0=189  n=        1525  beta=     731  m0=         3  spf5=1 spf7=0
+r0=135  n=        1595  beta=     465  m0=         5  spf5=1 spf7=0
+r0=171  n=        1675  beta=     809  m0=         3  spf5=1 spf7=0
+r0= 45  n=        1705  beta=     507  m0=         5  spf5=1 spf7=0
+r0=159  n=        1775  beta=     861  m0=         3  spf5=1 spf7=0
+r0=153  n=        1825  beta=     887  m0=         3  spf5=1 spf7=0
+r0=231  n=        1855  beta=     381  m0=         7  spf5=1 spf7=1
+r0=135  n=        1975  beta=     965  m0=         3  spf5=1 spf7=0
+r0=105  n=        2065  beta=     435  m0=         7  spf5=1 spf7=1
+r0=123  n=        2075  beta=    1017  m0=         3  spf5=1 spf7=0
+r0= 63  n=        2135  beta=     453  m0=         7  spf5=1 spf7=1
+r0=195  n=        2185  beta=     795  m0=         4  spf5=1 spf7=0
+r0=105  n=        2225  beta=    1095  m0=         3  spf5=1 spf7=0
+r0= 45  n=        2375  beta=     885  m0=         4  spf5=1 spf7=0
+r0= 81  n=        2425  beta=    1199  m0=         3  spf5=1 spf7=0
+r0= 75  n=        2465  beta=     915  m0=         4  spf5=1 spf7=0
+r0= 69  n=        2525  beta=    1251  m0=         3  spf5=1 spf7=0
+r0= 63  n=        2575  beta=    1277  m0=         3  spf5=1 spf7=0
+r0=141  n=        2645  beta=    1299  m0=         3  spf5=1 spf7=0
+r0= 51  n=        2675  beta=    1329  m0=         3  spf5=1 spf7=0
+r0= 45  n=        2725  beta=    1355  m0=         3  spf5=1 spf7=0
+r0= 33  n=        2825  beta=    1407  m0=         3  spf5=1 spf7=0
+r0=195  n=        3059  beta=    1497  m0=         3  spf5=0 spf7=1
+r0= 75  n=        3325  beta=      55  m0=        90  spf5=1 spf7=1
+r0=231  n=        3445  beta=    1263  m0=         4  spf5=1 spf7=0
+r0= 75  n=        3451  beta=    1713  m0=         3  spf5=0 spf7=1
+r0=219  n=        3575  beta=     309  m0=        17  spf5=1 spf7=0
+r0=105  n=        3835  beta=    1425  m0=         4  spf5=1 spf7=0
+r0= 63  n=        3965  beta=    1479  m0=         4  spf5=1 spf7=0
+r0=105  n=        4025  beta=     171  m0=        35  spf5=1 spf7=1
+r0= 51  n=        4165  beta=     183  m0=        34  spf5=1 spf7=1
+r0=285  n=        4655  beta=     285  m0=        24  spf5=1 spf7=1
+r0= 99  n=        4675  beta=     633  m0=        11  spf5=1 spf7=0
+r0=231  n=        4823  beta=    2373  m0=         3  spf5=0 spf7=1
+r0= 45  n=        5075  beta=     345  m0=        22  spf5=1 spf7=1
+r0=105  n=        5369  beta=    2667  m0=         3  spf5=0 spf7=1
+r0=155  n=        5425  beta=     403  m0=        20  spf5=1 spf7=1
+r0= 63  n=        5551  beta=    2765  m0=         3  spf5=0 spf7=1
+r0=279  n=        5635  beta=     489  m0=        17  spf5=1 spf7=1
+r0= 45  n=        5915  beta=     177  m0=        50  spf5=1 spf7=1
+r0=123  n=        7475  beta=    1593  m0=         7  spf5=1 spf7=0
+r0= 45  n=        7525  beta=     751  m0=        15  spf5=1 spf7=1
+r0=291  n=        9295  beta=    1533  m0=         9  spf5=1 spf7=0
+r0=273  n=       10255  beta=    2541  m0=         6  spf5=1 spf7=1
+r0=231  n=       10745  beta=    2667  m0=         6  spf5=1 spf7=1
+r0=219  n=       10885  beta=    2703  m0=         6  spf5=1 spf7=1
+r0=213  n=       10955  beta=    2721  m0=         6  spf5=1 spf7=1
+r0=201  n=       11095  beta=    2757  m0=         6  spf5=1 spf7=1
+r0=147  n=       11395  beta=    5673  m0=         3  spf5=1 spf7=0
+r0=285  n=       11515  beta=    1713  m0=        10  spf5=1 spf7=1
+r0=159  n=       11585  beta=    2883  m0=         6  spf5=1 spf7=1
+r0=141  n=       11795  beta=    2937  m0=         6  spf5=1 spf7=1
+r0= 15  n=       12095  beta=    6045  m0=         3  spf5=1 spf7=0
+r0=111  n=       12145  beta=    3027  m0=         6  spf5=1 spf7=1
+r0=  3  n=       12155  beta=     177  m0=       103  spf5=1 spf7=0
+r0=105  n=       12215  beta=    3045  m0=         6  spf5=1 spf7=1
+r0= 93  n=       12355  beta=    3081  m0=         6  spf5=1 spf7=1
+r0=123  n=       12395  beta=    6177  m0=         3  spf5=1 spf7=0
+r0= 75  n=       12565  beta=    3135  m0=         6  spf5=1 spf7=1
+r0= 51  n=       12845  beta=    3207  m0=         6  spf5=1 spf7=1
+r0=  9  n=       13013  beta=    3903  m0=         5  spf5=0 spf7=1
+r0= 33  n=       13055  beta=    3261  m0=         6  spf5=1 spf7=1
+r0= 15  n=       13265  beta=    3315  m0=         6  spf5=1 spf7=1
+r0=  3  n=       13405  beta=    3351  m0=         6  spf5=1 spf7=1
+r0= 75  n=       13775  beta=    4125  m0=         5  spf5=1 spf7=0
+r0=291  n=       14365  beta=    3567  m0=         6  spf5=1 spf7=0
+r0=267  n=       15035  beta=    7473  m0=         3  spf5=1 spf7=0
+r0= 69  n=       15631  beta=    5853  m0=         4  spf5=0 spf7=1
+r0=183  n=       15655  beta=    7797  m0=         3  spf5=1 spf7=0
+r0=141  n=       15965  beta=    7959  m0=         3  spf5=1 spf7=0
+r0=273  n=       16115  beta=    6009  m0=         4  spf5=1 spf7=0
+r0=255  n=       16225  beta=    4035  m0=         6  spf5=1 spf7=0
+r0= 51  n=       16415  beta=    2733  m0=         9  spf5=1 spf7=1
+r0= 57  n=       16585  beta=    8283  m0=         3  spf5=1 spf7=0
+r0=231  n=       16885  beta=    6303  m0=         4  spf5=1 spf7=0
+r0= 15  n=       16895  beta=    8445  m0=         3  spf5=1 spf7=0
+r0=219  n=       17105  beta=    6387  m0=         4  spf5=1 spf7=0
+r0=213  n=       17215  beta=    6429  m0=         4  spf5=1 spf7=0
+r0=201  n=       17435  beta=    6513  m0=         4  spf5=1 spf7=0
+r0=159  n=       18205  beta=    6807  m0=         4  spf5=1 spf7=0
+r0=255  n=       18415  beta=    9165  m0=         3  spf5=1 spf7=0
+r0= 33  n=       18445  beta=      39  m0=       709  spf5=1 spf7=1
+r0=141  n=       18535  beta=    6933  m0=         4  spf5=1 spf7=0
+r0=195  n=       18995  beta=    9465  m0=         3  spf5=1 spf7=0
+r0=111  n=       19085  beta=    7143  m0=         4  spf5=1 spf7=0
+r0=105  n=       19195  beta=    7185  m0=         4  spf5=1 spf7=0
+r0=225  n=       19285  beta=     255  m0=       113  spf5=1 spf7=1
+r0= 93  n=       19415  beta=    7269  m0=         4  spf5=1 spf7=0
+r0= 75  n=       19745  beta=    7395  m0=         4  spf5=1 spf7=0
+r0=105  n=       19865  beta=    9915  m0=         3  spf5=1 spf7=0
+r0= 87  n=       20125  beta=     471  m0=        64  spf5=1 spf7=1
+r0= 75  n=       20155  beta=   10065  m0=         3  spf5=1 spf7=0
+r0= 51  n=       20185  beta=    7563  m0=         4  spf5=1 spf7=0
+r0= 33  n=       20515  beta=    7689  m0=         4  spf5=1 spf7=0
+r0=285  n=       20615  beta=     405  m0=        76  spf5=1 spf7=1
+r0=105  n=       20735  beta=    1725  m0=        18  spf5=1 spf7=0
+r0= 15  n=       20845  beta=    7815  m0=         4  spf5=1 spf7=0
+r0=  3  n=       21065  beta=    7899  m0=         4  spf5=1 spf7=0
+r0=273  n=       22561  beta=   11235  m0=         3  spf5=0 spf7=1
+r0=231  n=       23639  beta=   11781  m0=         3  spf5=0 spf7=1
+r0=219  n=       23947  beta=   11937  m0=         3  spf5=0 spf7=1
+r0=213  n=       24101  beta=   12015  m0=         3  spf5=0 spf7=1
+r0=105  n=       24395  beta=     609  m0=        60  spf5=1 spf7=1
+r0=201  n=       24409  beta=   12171  m0=         3  spf5=0 spf7=1
+r0=285  n=       24605  beta=     855  m0=        43  spf5=1 spf7=1
+r0=159  n=       25487  beta=   12717  m0=         3  spf5=0 spf7=1
+r0=117  n=       25585  beta=     723  m0=        53  spf5=1 spf7=1
+r0=141  n=       25949  beta=   12951  m0=         3  spf5=0 spf7=1
+r0=111  n=       26719  beta=   13341  m0=         3  spf5=0 spf7=1
+r0=105  n=       26873  beta=   13419  m0=         3  spf5=0 spf7=1
+r0=213  n=       27125  beta=    1503  m0=        27  spf5=1 spf7=1
+r0= 93  n=       27181  beta=   13575  m0=         3  spf5=0 spf7=1
+r0= 75  n=       27643  beta=   13809  m0=         3  spf5=0 spf7=1
+r0=207  n=       27965  beta=     951  m0=        44  spf5=1 spf7=1
+r0= 51  n=       28259  beta=   14121  m0=         3  spf5=0 spf7=1
+r0= 33  n=       28721  beta=   14355  m0=         3  spf5=0 spf7=1
+r0=225  n=       28925  beta=    8655  m0=         5  spf5=1 spf7=0
+r0=135  n=       29155  beta=    1065  m0=        41  spf5=1 spf7=1
+r0= 15  n=       29183  beta=   14589  m0=         3  spf5=0 spf7=1
+r0=  3  n=       29491  beta=   14745  m0=         3  spf5=0 spf7=1
+r0=105  n=       30485  beta=      63  m0=       725  spf5=1 spf7=1
+r0= 45  n=       31175  beta=   11685  m0=         4  spf5=1 spf7=0
+r0= 75  n=       31325  beta=    4695  m0=        10  spf5=1 spf7=1
+r0=291  n=       31603  beta=   15753  m0=         3  spf5=0 spf7=0
+r0=189  n=       32305  beta=     147  m0=       329  spf5=1 spf7=1
+r0=147  n=       33005  beta=    2247  m0=        22  spf5=1 spf7=1
+r0=231  n=       33215  beta=     189  m0=       263  spf5=1 spf7=1
+r0=147  n=       34615  beta=    2469  m0=        21  spf5=1 spf7=1
+r0= 15  n=       35525  beta=     555  m0=        96  spf5=1 spf7=1
+r0=105  n=       35945  beta=     315  m0=       171  spf5=1 spf7=1
+r0= 93  n=       37975  beta=     837  m0=        68  spf5=1 spf7=1
+r0=285  n=       43757  beta=   21831  m0=         3  spf5=0 spf7=1
+r0=213  n=       46375  beta=    4341  m0=        16  spf5=1 spf7=1
+r0= 51  n=       55811  beta=   27897  m0=         3  spf5=0 spf7=1
+r0=213  n=       57505  beta=    6627  m0=        13  spf5=1 spf7=1
+r0=147  n=       61705  beta=    7707  m0=        12  spf5=1 spf7=1
+r0=249  n=       67625  beta=   33771  m0=         3  spf5=1 spf7=0
+r0=231  n=       68375  beta=   34149  m0=         3  spf5=1 spf7=0
+r0=201  n=       69625  beta=   34779  m0=         3  spf5=1 spf7=0
+r0=183  n=       70375  beta=   35157  m0=         3  spf5=1 spf7=0
+r0=165  n=       71125  beta=   35535  m0=         3  spf5=1 spf7=0
+r0=159  n=       71375  beta=   35661  m0=         3  spf5=1 spf7=0
+r0=141  n=       72125  beta=   36039  m0=         3  spf5=1 spf7=0
+r0=111  n=       73375  beta=   36669  m0=         3  spf5=1 spf7=0
+r0= 93  n=       74125  beta=   37047  m0=         3  spf5=1 spf7=0
+r0= 75  n=       74875  beta=   37425  m0=         3  spf5=1 spf7=0
+r0= 69  n=       75125  beta=   37551  m0=         3  spf5=1 spf7=0
+r0= 51  n=       75875  beta=   37929  m0=         3  spf5=1 spf7=0
+r0= 33  n=       76625  beta=   38307  m0=         3  spf5=1 spf7=0
+r0= 21  n=       77125  beta=   38559  m0=         3  spf5=1 spf7=0
+r0= 15  n=       77375  beta=   38685  m0=         3  spf5=1 spf7=0
+r0= 15  n=       77875  beta=    8985  m0=        13  spf5=1 spf7=1
+r0= 75  n=       85025  beta=   31875  m0=         4  spf5=1 spf7=0
+r0=285  n=      100415  beta=    9405  m0=        16  spf5=1 spf7=1
+r0= 87  n=      102235  beta=   11793  m0=        13  spf5=1 spf7=1
+r0= 87  n=      111125  beta=   13887  m0=        12  spf5=1 spf7=1
+r0=195  n=      132275  beta=    1017  m0=       195  spf5=1 spf7=0
+r0= 15  n=      149765  beta=      15  m0=     14976  spf5=1 spf7=1
+r0= 51  n=      152845  beta=      39  m0=      5878  spf5=1 spf7=1
+r0= 75  n=      154385  beta=      51  m0=      4540  spf5=1 spf7=1
+r0= 45  n=      157465  beta=      75  m0=      3149  spf5=1 spf7=1
+r0=105  n=      161315  beta=     105  m0=      2304  spf5=1 spf7=1
+r0= 75  n=      162085  beta=     111  m0=      2190  spf5=1 spf7=1
+r0=285  n=      163835  beta=   24561  m0=        10  spf5=1 spf7=1
+r0= 75  n=      165935  beta=     141  m0=      1765  spf5=1 spf7=1
+r0= 21  n=      166705  beta=     147  m0=      1701  spf5=1 spf7=1
+r0=225  n=      167245  beta=   50151  m0=         5  spf5=1 spf7=0
+r0=165  n=      169015  beta=     165  m0=      1536  spf5=1 spf7=1
+r0=135  n=      170555  beta=     177  m0=      1445  spf5=1 spf7=1
+r0=285  n=      172865  beta=     195  m0=      1329  spf5=1 spf7=1
+r0=273  n=      174265  beta=    6699  m0=        39  spf5=1 spf7=1
+r0= 45  n=      175945  beta=     219  m0=      1205  spf5=1 spf7=1
+r0=231  n=      177485  beta=     231  m0=      1152  spf5=1 spf7=1
+r0= 93  n=      178255  beta=     237  m0=      1128  spf5=1 spf7=1
+r0= 51  n=      179795  beta=     249  m0=      1083  spf5=1 spf7=1
+r0=273  n=      181181  beta=   54327  m0=         5  spf5=0 spf7=1
+r0=105  n=      187495  beta=     309  m0=       910  spf5=1 spf7=1
+r0=219  n=      189035  beta=     321  m0=       883  spf5=1 spf7=1
+r0=249  n=      191015  beta=   47733  m0=         6  spf5=1 spf7=0
+r0=195  n=      192115  beta=     345  m0=       835  spf5=1 spf7=1
+r0= 51  n=      200585  beta=     411  m0=       732  spf5=1 spf7=1
+r0=249  n=      201355  beta=     417  m0=       724  spf5=1 spf7=1
+r0=147  n=      202745  beta=   76011  m0=         4  spf5=1 spf7=0
+r0=213  n=      205375  beta=   76989  m0=         4  spf5=1 spf7=0
+r0=273  n=      206635  beta=     993  m0=       312  spf5=1 spf7=0
+r0= 51  n=      213785  beta=    8907  m0=        36  spf5=1 spf7=0
+r0=147  n=      215033  beta=   80619  m0=         4  spf5=0 spf7=1
+r0= 75  n=      219065  beta=     555  m0=       592  spf5=1 spf7=1
+r0=171  n=      224875  beta=   30657  m0=        11  spf5=1 spf7=1
+r0=153  n=      227885  beta=   20103  m0=        17  spf5=1 spf7=1
+r0=231  n=      228305  beta=     627  m0=       546  spf5=1 spf7=1
+r0=135  n=      230395  beta=   69105  m0=         5  spf5=1 spf7=0
+r0=189  n=      231385  beta=     651  m0=       533  spf5=1 spf7=1
+r0= 15  n=      233975  beta=   23397  m0=        15  spf5=1 spf7=1
+r0= 75  n=      238315  beta=     705  m0=       507  spf5=1 spf7=1
+r0= 15  n=      238525  beta=    1335  m0=       268  spf5=1 spf7=1
+r0=195  n=      246785  beta=     771  m0=       480  spf5=1 spf7=1
+r0= 21  n=      279895  beta=    1029  m0=       408  spf5=1 spf7=1
+r0=147  n=      283843  beta=  141897  m0=         3  spf5=0 spf7=1
+r0=237  n=      293825  beta=     579  m0=       761  spf5=1 spf7=1
+r0=135  n=      335995  beta=  100785  m0=         5  spf5=1 spf7=0
+r0=195  n=      362375  beta=  108693  m0=         5  spf5=1 spf7=0
+r0= 87  n=      365125  beta=  136911  m0=         4  spf5=1 spf7=0
+r0= 75  n=      390005  beta=    1887  m0=       310  spf5=1 spf7=1
+r0= 81  n=      411355  beta=   19281  m0=        32  spf5=1 spf7=1
+r0=231  n=      420035  beta=    2121  m0=       297  spf5=1 spf7=1
+r0=285  n=      444695  beta=  166725  m0=         4  spf5=1 spf7=0
+r0=195  n=      524875  beta=    2145  m0=       367  spf5=1 spf7=0
+r0=249  n=      557095  beta=    3189  m0=       262  spf5=1 spf7=1
+r0= 45  n=      597415  beta=     309  m0=      2900  spf5=1 spf7=1
+r0= 35  n=      601825  beta=      35  m0=     25792  spf5=1 spf7=1
+r0=285  n=      622573  beta=  311239  m0=         3  spf5=0 spf7=1
+r0= 25  n=      641725  beta=     695  m0=      1385  spf5=1 spf7=1
+r0=195  n=      642565  beta=    3855  m0=       250  spf5=1 spf7=1
+r0=231  n=      658385  beta=   29043  m0=        34  spf5=1 spf7=1
+r0= 51  n=      659945  beta=   82491  m0=        12  spf5=1 spf7=0
+r0=105  n=      671671  beta=  167909  m0=         6  spf5=0 spf7=1
+r0=231  n=      711095  beta=    4389  m0=       243  spf5=1 spf7=1
+r0= 45  n=      720895  beta=  135165  m0=         8  spf5=1 spf7=1
+r0= 99  n=      722645  beta=    4479  m0=       242  spf5=1 spf7=1
+r0=189  n=      759605  beta=    4767  m0=       239  spf5=1 spf7=1
+r0=225  n=      767195  beta=    3345  m0=       344  spf5=1 spf7=0
+r0= 81  n=      801955  beta=    5097  m0=       236  spf5=1 spf7=1
+r0=105  n=      900235  beta=   48225  m0=        28  spf5=1 spf7=1
+r0=285  n=     1022945  beta=    6819  m0=       225  spf5=1 spf7=1
+r0=255  n=     1177085  beta=   17655  m0=       100  spf5=1 spf7=1
+r0= 75  n=     1358665  beta=    9435  m0=       216  spf5=1 spf7=1
+r0= 51  n=     1379885  beta=  344967  m0=         6  spf5=1 spf7=0
+r0=195  n=     1390675  beta=  109785  m0=        19  spf5=1 spf7=0
+r0= 45  n=     1414655  beta=  265245  m0=         8  spf5=1 spf7=0
+r0=189  n=     1465135  beta=  274701  m0=         8  spf5=1 spf7=1
+r0=147  n=     1471085  beta=   10311  m0=       214  spf5=1 spf7=1
+r0=279  n=     1502935  beta=  204933  m0=        11  spf5=1 spf7=1
+r0=171  n=     1506155  beta=  205377  m0=        11  spf5=1 spf7=1
+r0=117  n=     1507765  beta=  205599  m0=        11  spf5=1 spf7=1
+r0=  9  n=     1510985  beta=  206043  m0=        11  spf5=1 spf7=1
+r0=105  n=     1535765  beta=   10815  m0=       213  spf5=1 spf7=1
+r0=225  n=     1547875  beta=    1065  m0=      2180  spf5=1 spf7=1
+r0=195  n=     1551475  beta=  775705  m0=         3  spf5=1 spf7=0
+r0=285  n=     1565725  beta=   54615  m0=        43  spf5=1 spf7=1
+r0= 45  n=     1629005  beta=  222135  m0=        11  spf5=1 spf7=1
+r0=183  n=     1659749  beta=  622383  m0=         4  spf5=0 spf7=1
+r0=297  n=     1871485  beta=   13431  m0=       209  spf5=1 spf7=1
+r0=261  n=     1898125  beta=  949019  m0=         3  spf5=1 spf7=0
+r0=195  n=     1898675  beta=  949305  m0=         3  spf5=1 spf7=0
+r0=249  n=     1900625  beta=  950271  m0=         3  spf5=1 spf7=0
+r0=225  n=     1905625  beta=  952775  m0=         3  spf5=1 spf7=0
+r0=189  n=     1913125  beta=  956531  m0=         3  spf5=1 spf7=0
+r0=273  n=     1916005  beta=   87087  m0=        33  spf5=1 spf7=1
+r0=171  n=     1916875  beta=  958409  m0=         3  spf5=1 spf7=0
+r0=147  n=     1918735  beta=   87213  m0=        33  spf5=1 spf7=1
+r0=105  n=     1919645  beta=   87255  m0=        33  spf5=1 spf7=1
+r0=135  n=     1924375  beta=  962165  m0=         3  spf5=1 spf7=0
+r0=123  n=     1926875  beta=  963417  m0=         3  spf5=1 spf7=0
+r0=105  n=     1930625  beta=  965295  m0=         3  spf5=1 spf7=0
+r0= 45  n=     1943125  beta=  971555  m0=         3  spf5=1 spf7=0
+r0= 15  n=     1949375  beta=  974685  m0=         3  spf5=1 spf7=0
+r0=  9  n=     1950625  beta=  975311  m0=         3  spf5=1 spf7=0
+r0=  3  n=     1983905  beta=   14307  m0=       208  spf5=1 spf7=1
+r0=255  n=     2109415  beta=   15285  m0=       207  spf5=1 spf7=1
+r0= 51  n=     2123075  beta= 1061529  m0=         3  spf5=1 spf7=0
+r0=207  n=     2254945  beta=   16419  m0=       206  spf5=1 spf7=1
+r0= 69  n=     2327525  beta= 1163751  m0=         3  spf5=1 spf7=0
+r0=147  n=     2396765  beta=  256791  m0=        14  spf5=1 spf7=1
+r0=255  n=     2624375  beta=     645  m0=      6103  spf5=1 spf7=0
+r0= 75  n=     2767675  beta= 1383825  m0=         3  spf5=1 spf7=0
+r0=105  n=     2797375  beta=    5565  m0=       754  spf5=1 spf7=1
+r0= 51  n=     3035747  beta= 1517865  m0=         3  spf5=0 spf7=0
+r0=231  n=     3141985  beta=   23331  m0=       202  spf5=1 spf7=1
+r0=231  n=     3393215  beta=  727101  m0=         7  spf5=1 spf7=1
+r0=171  n=     3808595  beta=     249  m0=     22943  spf5=1 spf7=1
+r0=195  n=     3958075  beta=  848145  m0=         7  spf5=1 spf7=0
+r0=285  n=     3999725  beta= 1999815  m0=         3  spf5=1 spf7=0
+r0=195  n=     4006675  beta= 2003305  m0=         3  spf5=1 spf7=0
+r0=285  n=     4377695  beta=     285  m0=     23040  spf5=1 spf7=1
+r0=105  n=     4672505  beta= 2336235  m0=         3  spf5=1 spf7=0
+r0=195  n=     4677725  beta= 1169415  m0=         6  spf5=1 spf7=0
+r0=105  n=     5174365  beta=   40215  m0=       193  spf5=1 spf7=1
+r0= 93  n=     5202575  beta=    1581  m0=      4936  spf5=1 spf7=1
+r0=135  n=     5384575  beta=  351165  m0=        23  spf5=1 spf7=1
+r0=231  n=     6301685  beta= 2363103  m0=         4  spf5=1 spf7=0
+r0=183  n=     6843265  beta=   63363  m0=       162  spf5=1 spf7=0
+r0= 93  n=     7183405  beta= 3591687  m0=         3  spf5=1 spf7=0
+r0=111  n=     7640575  beta= 3820269  m0=         3  spf5=1 spf7=0
+r0=105  n=     7660835  beta=     105  m0=    109440  spf5=1 spf7=1
+r0=135  n=     7782395  beta= 2334705  m0=         5  spf5=1 spf7=0
+r0=273  n=     8274035  beta=   63321  m0=       196  spf5=1 spf7=1
+r0=231  n=     8274805  beta=   63327  m0=       196  spf5=1 spf7=1
+r0=105  n=     8277115  beta=   63345  m0=       196  spf5=1 spf7=1
+r0= 21  n=     8278655  beta=   63357  m0=       196  spf5=1 spf7=1
+r0=231  n=     8822359  beta= 4411141  m0=         3  spf5=0 spf7=1
+r0= 15  n=    10379425  beta=  251115  m0=        62  spf5=1 spf7=1
+r0= 21  n=    10687495  beta=      21  m0=    763392  spf5=1 spf7=1
+r0= 63  n=    10786685  beta=   82551  m0=       196  spf5=1 spf7=1
+r0= 81  n=    10830365  beta=  306519  m0=        53  spf5=1 spf7=1
+r0=285  n=    11167345  beta=  670035  m0=        25  spf5=1 spf7=1
+r0= 63  n=    11320715  beta=   81249  m0=       209  spf5=1 spf7=1
+r0= 93  n=    11363495  beta=  608757  m0=        28  spf5=1 spf7=0
+r0= 75  n=    11529595  beta=   88689  m0=       195  spf5=1 spf7=1
+r0= 75  n=    12130555  beta= 6065265  m0=         3  spf5=1 spf7=0
+r0=165  n=    12142075  beta= 3035505  m0=         6  spf5=1 spf7=0
+r0=105  n=    12688585  beta=    3675  m0=      5179  spf5=1 spf7=1
+r0=273  n=    12804155  beta=   92337  m0=       208  spf5=1 spf7=1
+r0=225  n=    13523755  beta=  253569  m0=        80  spf5=1 spf7=1
+r0=105  n=    14496755  beta=  181209  m0=       120  spf5=1 spf7=1
+r0=297  n=    14836283  beta= 5563569  m0=         4  spf5=0 spf7=1
+r0=267  n=    14850913  beta= 5569059  m0=         4  spf5=0 spf7=1
+r0=243  n=    14862617  beta= 5573451  m0=         4  spf5=0 spf7=1
+r0=231  n=    14868469  beta= 5575647  m0=         4  spf5=0 spf7=1
+r0=213  n=    14877247  beta= 5578941  m0=         4  spf5=0 spf7=1
+r0=189  n=    14888951  beta= 5583333  m0=         4  spf5=0 spf7=1
+r0=177  n=    14894803  beta= 5585529  m0=         4  spf5=0 spf7=1
+r0=141  n=    14912359  beta= 5592117  m0=         4  spf5=0 spf7=1
+r0= 87  n=    14938693  beta= 5601999  m0=         4  spf5=0 spf7=1
+r0= 51  n=    14956249  beta= 5608587  m0=         4  spf5=0 spf7=1
+r0=195  n=    15389335  beta= 1775685  m0=        13  spf5=1 spf7=0
+r0=105  n=    16420495  beta=  232365  m0=       106  spf5=1 spf7=1
+r0= 69  n=    16588957  beta=     471  m0=     52831  spf5=0 spf7=1
+r0=267  n=    16703675  beta= 8351793  m0=         3  spf5=1 spf7=0
+r0=159  n=    16741775  beta= 8370861  m0=         3  spf5=1 spf7=0
+r0=105  n=    16760825  beta= 8380395  m0=         3  spf5=1 spf7=0
+r0= 87  n=    16767175  beta= 8383573  m0=         3  spf5=1 spf7=0
+r0=279  n=    19108705  beta=  147747  m0=       194  spf5=1 spf7=1
+r0=225  n=    19111015  beta=  147765  m0=       194  spf5=1 spf7=1
+r0=  9  n=    19120255  beta=  147837  m0=       194  spf5=1 spf7=1
+r0=195  n=    20249125  beta= 3037359  m0=        10  spf5=1 spf7=0
+r0=105  n=    21288995  beta=     105  m0=    304128  spf5=1 spf7=1
+r0=265  n=    21490525  beta= 1896215  m0=        17  spf5=1 spf7=1
+r0=105  n=    21870485  beta=    2751  m0=     11925  spf5=1 spf7=1
+r0= 75  n=    21946645  beta= 5486655  m0=         6  spf5=1 spf7=1
+r0= 99  n=    22138765  beta= 2372007  m0=        14  spf5=1 spf7=0
+r0=195  n=    22631375  beta= 3771885  m0=         9  spf5=1 spf7=0
+r0=231  n=    22643705  beta= 5660907  m0=         6  spf5=1 spf7=1
+r0=105  n=    22945195  beta=  452865  m0=        76  spf5=1 spf7=1
+r0=111  n=    24619615  beta=12309789  m0=         3  spf5=1 spf7=0
+r0=285  n=    25449965  beta=12724935  m0=         3  spf5=1 spf7=0
+r0=147  n=    25747085  beta=   20391  m0=      1894  spf5=1 spf7=1
+r0=285  n=    26357905  beta=     435  m0=     90889  spf5=1 spf7=1
+r0=249  n=    26487335  beta= 6621813  m0=         6  spf5=1 spf7=1
+r0=177  n=    26923265  beta=13461603  m0=         3  spf5=1 spf7=0
+r0=243  n=    28977095  beta=    5973  m0=      7277  spf5=1 spf7=1
+r0=195  n=    29149085  beta= 7287255  m0=         6  spf5=1 spf7=1
+r0=195  n=    29594875  beta= 6341745  m0=         7  spf5=1 spf7=0
+r0=255  n=    31338055  beta=   10965  m0=      4287  spf5=1 spf7=1
+r0=175  n=    34017025  beta= 3644675  m0=        14  spf5=1 spf7=1
+r0= 75  n=    34487585  beta=12932835  m0=         4  spf5=1 spf7=0
+r0=217  n=    35257075  beta=     217  m0=    243712  spf5=1 spf7=1
+r0=231  n=    35582965  beta=13343583  m0=         4  spf5=1 spf7=0
+r0=279  n=    36710975  beta=   44733  m0=      1231  spf5=1 spf7=1
+r0=273  n=    37846375  beta=    6069  m0=      9354  spf5=1 spf7=1
+r0=255  n=    39191035  beta= 6531825  m0=         9  spf5=1 spf7=0
+r0= 63  n=    41447315  beta=   91833  m0=       677  spf5=1 spf7=1
+r0=249  n=    41622955  beta=15608577  m0=         4  spf5=1 spf7=0
+r0=285  n=    41754755  beta=10438665  m0=         6  spf5=1 spf7=1
+r0= 21  n=    44233735  beta=      21  m0=   3159552  spf5=1 spf7=1
+r0=231  n=    44294705  beta=     147  m0=    451986  spf5=1 spf7=1
+r0=231  n=    45209255  beta=    2037  m0=     33291  spf5=1 spf7=1
+r0=195  n=    45805705  beta=17177115  m0=         4  spf5=1 spf7=0
+r0= 75  n=    48282619  beta=24141297  m0=         3  spf5=0 spf7=1
+r0=291  n=    48521875  beta=24260889  m0=         3  spf5=1 spf7=0
+r0=249  n=    48565625  beta=24282771  m0=         3  spf5=1 spf7=0
+r0=219  n=    48596875  beta=24298401  m0=         3  spf5=1 spf7=0
+r0=195  n=    48621875  beta=24310905  m0=         3  spf5=1 spf7=0
+r0=165  n=    48653125  beta=24326535  m0=         3  spf5=1 spf7=0
+r0=129  n=    48690625  beta=24345291  m0=         3  spf5=1 spf7=0
+r0=123  n=    48696875  beta=24348417  m0=         3  spf5=1 spf7=0
+r0= 69  n=    48753125  beta=24376551  m0=         3  spf5=1 spf7=0
+r0= 51  n=    48771875  beta=24385929  m0=         3  spf5=1 spf7=0
+r0= 15  n=    48809375  beta=24404685  m0=         3  spf5=1 spf7=0
+r0=231  n=    49816151  beta=24908037  m0=         3  spf5=0 spf7=1
+r0= 75  n=    53234965  beta=13308735  m0=         6  spf5=1 spf7=1
+r0=225  n=    53260795  beta= 9986385  m0=         8  spf5=1 spf7=1
+r0=285  n=    53946035  beta=   67545  m0=      1198  spf5=1 spf7=0
+r0=255  n=    57033515  beta=  443265  m0=       193  spf5=1 spf7=1
+r0=231  n=    57036595  beta=  443289  m0=       193  spf5=1 spf7=1
+r0=219  n=    57038135  beta=  443301  m0=       193  spf5=1 spf7=1
+r0=213  n=    57038905  beta=  443307  m0=       193  spf5=1 spf7=1
+r0=201  n=    57040445  beta=  443319  m0=       193  spf5=1 spf7=1
+r0=159  n=    57045835  beta=  443361  m0=       193  spf5=1 spf7=1
+r0= 93  n=    57054305  beta=  443427  m0=       193  spf5=1 spf7=1
+r0= 75  n=    57056615  beta=  443445  m0=       193  spf5=1 spf7=1
+r0= 69  n=    57057385  beta=  443451  m0=       193  spf5=1 spf7=1
+r0= 51  n=    57059695  beta=  443469  m0=       193  spf5=1 spf7=1
+r0=249  n=    58272137  beta=29136027  m0=         3  spf5=0 spf7=1
+r0=231  n=    63500255  beta=   39837  m0=      2391  spf5=1 spf7=1
+r0=195  n=    64127987  beta=32063961  m0=         3  spf5=0 spf7=1
+r0=285  n=    65025695  beta=     285  m0=    342240  spf5=1 spf7=1
+r0=285  n=    65614615  beta=24605445  m0=         4  spf5=1 spf7=0
+r0=249  n=    66609545  beta=33304731  m0=         3  spf5=1 spf7=0
+r0= 21  n=    67280395  beta=   47649  m0=      2118  spf5=1 spf7=1
+r0=117  n=    72563095  beta=13605573  m0=         8  spf5=1 spf7=0
+r0=189  n=    81007955  beta= 8679417  m0=        14  spf5=1 spf7=1
+r0= 63  n=    81749605  beta=15328047  m0=         8  spf5=1 spf7=1
+r0= 75  n=    83654945  beta=31370595  m0=         4  spf5=1 spf7=0
+r0=285  n=    91860461  beta=45930183  m0=         3  spf5=0 spf7=1
