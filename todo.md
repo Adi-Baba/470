@@ -739,6 +739,17 @@ No other sublemma is outstanding; every statement in `PROOF_STATUS.md` maps to o
   kernel decide over ℕ/ℤ j-sum form, 4608 instances; ℚ-decide/Nat.log don't reduce).
   **`w14_w8FamCond : w8FamCond` UNCONDITIONAL** (axioms standard-3, coordinator EXIT0).
   H10 row CLOSED.
+- W11 #07/PRES-tails (math+computation, session done): rem≥2 Bx branches COMPLETE (356,875
+  checks/kind, 0 hits, terminating per-strip-bound solver); ω=6 leaves Ic≤1.99 COMPLETE both
+  kinds (106 pres6+27 pres18, 0 hits/resonances); Ic>1.99 remaining 116 leaves exact residual
+  (pres6 41/86 done; pres18 0/71; slowest exceed 540s slices — within-leaf x-slicing needed).
+  T7 ω(s)=5: support bound p4≤2000 PROVED, 875 supports, 445 leaves complete 0 hits,
+  2,012 rem-states exact residual.
+- **USER DIRECTIVE 2026-12-27 ~02:00: NO EXPENSIVE COMPUTATION** — all enumeration cycles
+  paused (strip, sq9 finish, leaf, closure, pattern DFS); launchers killed by coordinator;
+  agents pivoted to math/Lean bounds + idle-reported exact residual lists. Enumerative rows
+  (H8 sq9 341k cores, H9 PRES ω≥6 116 leaves/2 cycles, H11 closure 169 quadruples) remain
+  open finite residuals until directive lifted or math shortcut found.
 - W12 #06/skeptic (math, clean): powerful ω=5: 267 in-window all E∈Σ 0 hits; ω=6 box-empty
   except class-C N>10¹² residual (named). Residue: A* exact at B1(pmax)/B1(10⁶), none >pmax;
   new admissible pure ≡1(3) instance A*=146. Hpre: no ℓ<2152 pressure (sparse A*=88,
