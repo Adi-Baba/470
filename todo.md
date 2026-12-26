@@ -750,6 +750,10 @@ No other sublemma is outstanding; every statement in `PROOF_STATUS.md` maps to o
   `w16_w8FitMain_of_F1 : w8F1 → w9LiftHypCorr → w9StepCostHypCorr → w16RmidEnumProp → w8FitMain`
   (axioms 10/10 standard-3, coordinator EXIT0). Residual = single named Prop `w16RmidEnumProp`
   (Ecap/Edfs/Elarge/Etop/EmarginSmall finite slicings, shapes from wave10/11 reports).
+- W17 #02/T7-rem (math pivot): 2012 → 1764 genuine; 248 proved vacuous (191 by δ/gcd
+  valuation, 25+2 by window, 32 by phase-2 small-band m-interval). Obstruction proved:
+  genuine states have nonempty alive band + gcd-compatible r, so sup/min+gcd cannot kill
+  them — discrete strip equation genuinely needed. Residual exact list (1764 jsonl), unrun.
 - W17 #01/batch-prime (math pivot): mod-p₁ hole obstruction REFUTED (digit decomposition with
   carries; σ(A)≫p so GEND uniqueness fails; holes only below b_{x mod p}). Sparse p₁≥53 case
   (Thm 3/4, two-block identity 2r/(r+1)) reduced to exactly two residuals: (CENTRE-A)
