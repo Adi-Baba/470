@@ -88,6 +88,9 @@ import Erdos470.FamSlack
 import Erdos470.FamSlackBracket
 import Erdos470.FitExc
 import Erdos470.PowGe5
+import Erdos470.BaseEnum
+import Erdos470.GendCentre
+import Erdos470.F1Gen
 import Erdos470.Main
 
 /-!

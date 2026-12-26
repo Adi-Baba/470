@@ -18,7 +18,7 @@ LIB=".lake/build/lib/lean"
 mkdir -p "$LIB/Erdos470"
 
 # dependency order
-MODULES=(Defs Sigma Parity QuasiMiss Fringe Regime2 CentreBridge CentreNecessity BatchSeed ThmR BatchCentre Esymm Assembly AssemblyT2 TopScale TinyLeaves Discharge Sunit74 Disjoint BhvLoc Rmax71 TopJ Base47 ShiftChain Pres L42Cells2 Wiring Rmid71 Cap276 TopShift Final Trichotomy L42A2Rest Rmid71D Base47Prime GendHseg Strip4477 Pres4 PresTails PmaxInst KsumHpre ResidueCore L42A2Rest3 GrowthM GrowthM2 Powerful4 ThreeStrip F2Plug T4Char BoundaryN FamSlack FamSlackBracket FitExc PowGe5 F1F2 F2Rec AdaptiveTop GrowthN KsumStep TwoPrime Rmid71DTail L42A2Rest2 Regime1Base Omega3 Omega4 Lifting Slack Lemma42 MasterEq BetaA1 Qprime L42A2 StripBeta L42A1Bal L42Bal2 PrimDiv PrimForcing L42Next Mirror Rmid RmidBase RmidResid JumpA1 SeedEmergence Rmax RmaxLift Margin1 L42Cells Vacuity T4 T4Tiny T4Leaves Main Contradiction)
+MODULES=(Defs Sigma Parity QuasiMiss Fringe Regime2 CentreBridge CentreNecessity BatchSeed ThmR BatchCentre Esymm Assembly AssemblyT2 TopScale TinyLeaves Discharge Sunit74 Disjoint BhvLoc Rmax71 TopJ Base47 ShiftChain Pres L42Cells2 Wiring Rmid71 Cap276 TopShift Final Trichotomy L42A2Rest Rmid71D Base47Prime GendHseg Strip4477 Pres4 PresTails PmaxInst KsumHpre ResidueCore L42A2Rest3 GrowthM GrowthM2 Powerful4 ThreeStrip F2Plug T4Char BoundaryN FamSlack FamSlackBracket FitExc PowGe5 BaseEnum GendCentre F1Gen F1F2 F2Rec AdaptiveTop GrowthN KsumStep TwoPrime Rmid71DTail L42A2Rest2 Regime1Base Omega3 Omega4 Lifting Slack Lemma42 MasterEq BetaA1 Qprime L42A2 StripBeta L42A1Bal L42Bal2 PrimDiv PrimForcing L42Next Mirror Rmid RmidBase RmidResid JumpA1 SeedEmergence Rmax RmaxLift Margin1 L42Cells Vacuity T4 T4Tiny T4Leaves Main Contradiction)
 
 filter="${1:-}"
 fail=0
