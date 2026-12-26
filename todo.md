@@ -557,6 +557,20 @@ No other sublemma is outstanding; every statement in `PROOF_STATUS.md` maps to o
   X=P_{m+2}^max automatic H-top_{m+3} + chain≥m+3 inheritance over chain-valid core (Lean
   E_le_sum_batch/E_shift_ge/mul_partial3_le_partial4). Bridge3 proved under Hcore3 (m=2 ×40.91,
   m=3 ×1.70). Coordinator rerun PASS.
+- W8 skeptic #10 (coordinator rerun pres6 script PASS, 0 counterexamples): direct71 doubling
+  DFS M≤10¹⁵ min slack71 +4623 (no falsification); Hseg max TRUE A*/G=2.21 admissible (22.4
+  first-fit artifact corrected: A_Y→10145 ratio 2.03 by Y=10007, family inadmissible as built);
+  **GEND independently proved impossible for 2≤d_U≤100** (B<2 kills d=2, B<3 kills d≥3 U≥200,
+  finite U<200 + census ≤3·10⁸) — corroborates #02; PRES6 ω≥4 census M≤3·10⁸ (11 E=6 pairs all
+  5∣M∨q=5) + 81.5M generation trials 0 hits; Fit27a/26b D∈(276,10⁶] minima slack_N 1756/2156
+  ≫ thresholds 77/75.
+- W8 #04 (q-prime a=1 nonsquarefree, INTEGRATED `lean/Erdos470/Strip4477.lean`, build 3176):
+  CLOSED: unique-nonsquare-largest ω=4–7 (Template A DFS 163922 cores@ω7, 0 solutions);
+  5²‖n rest-exp1 ω=4–6 (Templates B/C); squarefree ω=8 reduced to (7,13) branch only (p₁=7
+  forced also ω=9; p₂∈{13,19,31}, 19/31 branches closed). Correction: RE forbids α=2 for
+  p≡1(3). Lean strip formula/interval for largest prime power (axioms ok; DFS rerun PASS).
+  Residual: squarefree ω=8 (7,13) obstruction node δ=234763949; ω≥9; unique-nonsquare ω≥8;
+  5²ω≥7; 5^α α≥4; ≥2-nonsquare general; β≥7 m>100.
 - W8 #02 (Hseg/GEND, INTEGRATED `lean/Erdos470/GendHseg.lean`, build 3175): **(GEND) PROVED
   completely** (admissibility⇒d_U(p+1)<4U; p≥2U−d_U+2 cases d=2,3,≥4 impossible ⇒ d_U=1;
   Lean gend_d_eq_one_int). Conditional counterexample family M=U·p made unconditional given U
