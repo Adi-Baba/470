@@ -596,6 +596,20 @@ No other sublemma is outstanding; every statement in `PROOF_STATUS.md` maps to o
   ℓ(S)≳c(θ)ΣS−Δ_S, hover/budget at θ=0.389 bottleneck = same E1/E2 equidistribution for
   prefix sums. No elementary closure; obstruction stated exactly. Report in SCRATCH_wave10/.
 
+## Wave-11 log (2026-12-26, continuation; compute discipline: ≤1 heavy core, persistent scratch)
+
+- W11 #03 (Hpre-scale, math+exact DP coordinator-rerun PASS): θ=0.389 is ABSOLUTE reciprocal
+  mass from 29 (fraction reading impossible: ΣP≤960<2152); wave10 §C b≈θΣS formulas invalid.
+  ℓ=2152 resolved: S={1}∪primes≤151 (divisor prefix), centred [88,2240], b−a=2152 (primes-only
+  2116). Correction: wave10 "ℓ(S)≳cΣS−Δ_S" false as interval length (residue AP counterex:
+  Δ-dense, ℓ=1); correct content = Theorem U (mixed-k Δ-net, explicit overlap p_{k+1}≤W_k+Δ_P)
+  from integrated exists_kSum_Ioc. Dense case proved modulo E1/E2 (MID_P + block B joint
+  conditions ΣB≥ΣP−2b+2s₀−1, G_B≳P₀/C₀). ℓ≥2152 verified exact DP pmin≥29 classes (full 2153;
+  ≡1(3) 143071@P₀=2029; ≡2(3) 87013); false without pmin≥29 (≡1(3) from 7: ℓ_max=4).
+  **Universal joint hover/budget FALSE**: sparse/huge-segment family (low 29..149 + primes in
+  (X,Y], ΣP~ρ₀X²) empty band (2177,X) forces hover-or-budget failure. Residual: Regime-II
+  split ⇒ joint ΣB/G_B conditions (open hypothesis (MID_P^mix)).
+
 ## Wave-9 log (2026-12-26, continuation)
 
 - W9 #02 (Adaptive Top, INTEGRATED `lean/Erdos470/AdaptiveTop.lean`, build 8734): circularity
