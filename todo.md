@@ -557,6 +557,12 @@ No other sublemma is outstanding; every statement in `PROOF_STATUS.md` maps to o
   X=P_{m+2}^max automatic H-top_{m+3} + chain≥m+3 inheritance over chain-valid core (Lean
   E_le_sum_batch/E_shift_ge/mul_partial3_le_partial4). Bridge3 proved under Hcore3 (m=2 ×40.91,
   m=3 ×1.70). Coordinator rerun PASS.
+- W8 #07 (Base47′/T2b, INTEGRATED `lean/Erdos470/Base47Prime.lean`, build 3174): **Fit27a/Fit26b
+  proved ∀D>47** (βa/βb cap-47 patterns ⇒ q≤61/q=29 via I_hi<2, Branch A vacuous D>276; DFS to
+  10⁸ 0 violations mins 120/137 βa, 145 βb; lift cap-276 trunc; residual step-cost thr53/51
+  μ₀=41/20 Δ-split 2202/2122). T2b: Lean `w807_assemblyN_of_seed_growth_boundary` (ThmR for N +
+  boundary E<A leaf) + `w807_seedN_of_seedM` (B_M∪q·B_M overlap q≤W−2A+1). Residuals GrowthN/
+  BoundaryN (naive E≥24 target false, counterex1-type E∈[24,A) genuine). Axioms ok.
 - W8 #01 (Rmid71-D, INTEGRATED `lean/Erdos470/Rmid71D.lean`, build 3173): **closed for
   e≤10⁸** via stronger Ψ'_M(e)≥2e+47 (non-top e>1081, any co/doubling; 3.83M param values
   0 failures min +356; β=v(e) excluded ∀e sentinel+40-case table; exact DFS 8512 candidates
