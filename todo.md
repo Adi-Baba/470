@@ -551,6 +551,24 @@ No other sublemma is outstanding; every statement in `PROOF_STATUS.md` maps to o
   (pure-small ΣB1≥P_{J+1}^max+2A−2 + chain≥J+1; mixed bridge form; Lean arbitrary-J).
   Bridge3: MID-top+₃ alone ⇏ bridge3 (abstract counterex ratio 0.182); proved under
   core-density Hcore3 (m=2 ×40.91, m=3 ×1.70). Isolated count m<L₀(pmax+1), no absolute bound.
+- W8 #03 (TopShift, INTEGRATED `lean/Erdos470/TopShift.lean`, build 3171): **H-bridge3 general
+  FALSE even admissible** (m=4 seg29∪{7867,5000011,138418649,1123124208048497} ratio 0.078831;
+  MID-top+₃ holds ×543 there). Correct route = Adaptive Top_{m+2} (pure-small, no bridges):
+  X=P_{m+2}^max automatic H-top_{m+3} + chain≥m+3 inheritance over chain-valid core (Lean
+  E_le_sum_batch/E_shift_ge/mul_partial3_le_partial4). Bridge3 proved under Hcore3 (m=2 ×40.91,
+  m=3 ×1.70). Coordinator rerun PASS.
+- W8 #09 (final assembly, INTEGRATED `lean/Erdos470/Final.lean`, build 3171): capstone v2
+  `w8_no_odd_weird_of_all`, 22 thms axioms ok. Ledger 11 hyps: H6-H11 tractable (T4 char,
+  small-t, lemma42_re, PRES-ish, FamSlack, PowGe4)... exact: H1 Base47′ enum, H2 Fit27/26,
+  H3 fit trio, H4 T2b, H5 Centre TopJ data, H6 T4 char, H7 small-t presence, H8 lemma42_re,
+  H9 tiny residual, H10 FamSlack, H11 w7PowGe4. Discharged in-file: Cap276 D≤276, variable-K′
+  band, Rmid71* k1/floor, MID-top range, T4 implications, PRES ω≤2. Corrections: literal
+  Rmid71/band24 false (repairs used); Wiring hFam unconditional false (abundance antecedent).
+- W8 #08 (trichotomy Lean, INTEGRATED `lean/Erdos470/Trichotomy.lean`, build 3171): Rmax71
+  assembly formalized: step-cost ℚ algebra UNCONDITIONAL, w8_trichotomy (lift∨residual),
+  w8_rmax71_of_cap_and_stepcost, w8_Rmax71_forall modulo w8F1/w8F2/w8LiftHyp/w8StepCostHyp.
+  Corrections: lift needs cofactor base ineq (Cap276 can't supply for A since I(A)≤I(M));
+  residual condition σ(D)<2D (Δ=1→F2, Δ≥2→StepCost), valid D>10⁸ only; D∈(276,10⁸] via F1.
 - W7 #09 (assembly Lean, INTEGRATED `lean/Erdos470/Wiring.lean`, build 3167): hdup ELIMINATED
   (pseudoperfect_mul_right inapplicable — deficient⟹¬pp proved; repaired peel w7_pp_aux) →
   single residual w7Powerful; hbase PROVED (ω≤2 never abundant I≤15/8; ω=3 locked to
