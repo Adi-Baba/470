@@ -557,6 +557,11 @@ No other sublemma is outstanding; every statement in `PROOF_STATUS.md` maps to o
   X=P_{m+2}^max automatic H-top_{m+3} + chain≥m+3 inheritance over chain-valid core (Lean
   E_le_sum_batch/E_shift_ge/mul_partial3_le_partial4). Bridge3 proved under Hcore3 (m=2 ×40.91,
   m=3 ×1.70). Coordinator rerun PASS.
+- W8 #01 (Rmid71-D, INTEGRATED `lean/Erdos470/Rmid71D.lean`, build 3173): **closed for
+  e≤10⁸** via stronger Ψ'_M(e)≥2e+47 (non-top e>1081, any co/doubling; 3.83M param values
+  0 failures min +356; β=v(e) excluded ∀e sentinel+40-case table; exact DFS 8512 candidates
+  0 failures — coordinator rerun sentinel PASS, Lean axioms ok). Residual e>10⁸: one explicit
+  gap inequality max(μ₀log(T₀/y),1/23,3(y−1))≥2−y+47/e + cap-276 lift enumeration at T₀.
 - W8 #05 (q-prime a≥2 rest, INTEGRATED `lean/Erdos470/L42A2Rest.lean`, build 3172): dichotomy
   restated exactly (∀ splits gcd(σ(u),q)∣r; q∣σ(u)⇒(4,7,7) general a — brief's either/or was
   inverted, Case-B a=2 selects q∤σ(3²) forcing no split, (i) m≥10 stays open). Closed (ii):
