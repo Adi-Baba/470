@@ -736,10 +736,27 @@ No other sublemma is outstanding; every statement in `PROOF_STATUS.md` maps to o
   (4 values→2); PB1 per-family (βa 24=11+13, 25=1+3+21 modulo E≠26; βb 24=1+23 modulo
   E≠25). Residual: 4 small E-values avoid missing sets (mod-σ forcing) + size
   `(q+1)A≤capM+q`.
-- W12 #01/BaseEnum (scratch `wave12_01_baseenum.lean`, fixes applied, coordinator recompile
-  pending load dip): βa band-27 + βb q=29 band-26 unconditional; generic case isolated in
-  single named decidable Prop `w12EnumProp` (pattern-code B47 determination + band check);
-  Python verification: 1126 pattern-q cases, band-24 failures exactly βa/βb.
+- W12 #01/BaseEnum (INTEGRATED `lean/Erdos470/BaseEnum.lean`, build 8757): compiled EXIT0
+  (coordinator-verified, axioms standard-3 ×9). βa band-27 + βb q=29 band-26 unconditional;
+  generic case isolated in single named decidable Prop `w12EnumProp` (pattern-code B47
+  determination + band check); Python: 1126 filtered pattern-q cases, band-24 failures
+  exactly βa/βb. **H1 reduced to `w12EnumProp`.**
+- W13 #03/GEND (INTEGRATED `lean/Erdos470/GendCentre.lean`, build 8757): **centre_hypothesis
+  (ht88 `A≤pmax` form) is FALSE on GEND instances** (conditional on odd almost-perfect U,
+  the d_U=1 case GEND forces): Σ(U·p^α) is digitwise Minkowski (base-p digits in S0(U)),
+  x≡2 (mod p) always a hole ⇒ 2A ≥ capM−p+2. Proxies verified (d_U=6 family; A*/pmax up to
+  1.3M). **Repaired H5 defined**: `w13CentreTopJ'` (¬GENDend antecedent) + `w13GENDdirect`
+  (R-C: dq∈Σ(M) point membership) + R-B window criterion (full-batch seed, size side proved;
+  prime-in-window existence open). TODO wave-14: capstone restructure — Final `w8CentreTopJ`
+  is false as stated; replace by `w13CentreTopJ'` + GEND-direct hypothesis, case-split adapters.
+- W13 #02/F1 (INTEGRATED `lean/Erdos470/F1Gen.lean`, build 8757): CORRECTIONS — `w8F1` is the
+  M-form slack statement (not σ-form; that's w8F2, closed); deficient count is **8,623**
+  (not 1,843) odd 23-smooth D≤10⁸, all pass DFS replica (5.38M nodes). Proved: generic
+  completeness `w13GenB_complete` (induction), cheap σ `w13SigmaP8_eq`, transports reducing
+  w8F1 to one Bool evaluation (`w13F1_of_checkGen/list/chunks`). Kernel decide infeasible
+  as-is (196s worst D, ~27h projected) ⇒ route (c): accumulator DFS′/certificate-tree
+  equivalent to w9DFS, plugging into proved interfaces. Hypothesis of w9F1_of_w9Check verified
+  TRUE in Python.
 - W13 #01 (powerful ω≥5, INTEGRATED `lean/Erdos470/PowGe5.lean` bandKX lemma, build 8754):
   ω=5 quadruple lock PROVED (exact Fractions EXIT0): R∈{(3,5,11,s≤283),(3,5,13,s≤401),
   (3,5,r≥17≤43,s≤509),(3,7,r,s≤47),(3,11,13,17)} — 292 quadruples; p₁=3 for ω=5,6;
