@@ -827,6 +827,10 @@ No other sublemma is outstanding; every statement in `PROOF_STATUS.md` maps to o
   (4 values→2); PB1 per-family (βa 24=11+13, 25=1+3+21 modulo E≠26; βb 24=1+23 modulo
   E≠25). Residual: 4 small E-values avoid missing sets (mod-σ forcing) + size
   `(q+1)A≤capM+q`.
+- **H1 CLOSED** (INTEGRATED `lean/Erdos470/EnumProp.lean`, build 8765, commit 2a09628):
+  `w14_w8BaseEnum : w8BaseEnum` UNCONDITIONAL (coordinator EXIT0 + axioms standard-3;
+  finite checks propext-only). Route: factorization determination + 768-code kernel decide
+  + analytic prime extension + Nat bitset DP band check. H1 row CLOSED.
 - W12 #01/BaseEnum (INTEGRATED `lean/Erdos470/BaseEnum.lean`, build 8757): compiled EXIT0
   (coordinator-verified, axioms standard-3 ×9). βa band-27 + βb q=29 band-26 unconditional;
   generic case isolated in single named decidable Prop `w12EnumProp` (pattern-code B47
