@@ -713,6 +713,10 @@ No other sublemma is outstanding; every statement in `PROOF_STATUS.md` maps to o
   cores 51051∣M (βa)/2206413∣M (βb), slack transfer D<q, slices slack≥77/75 for 47<D≤276
   D|M D<q (finite decide; unrestricted DFS fails at D=49, core sums supply it), propagation,
   q≤64/29 corollaries. **H2 reduced to single residual Prop `w12StepCostFit`** (276<D ∨ q≤D
+  Alternate route INTEGRATED `lean/Erdos470/FitExcAlt.lean` (build 8762): capped-276
+  classification (8/6 patterns) + kernel-decided D≤276 slice in ALL branches (minima
+  Ψ′−2D=94/120), thr-53/51 lift via w508 at C=−53/−51; residual `w12StepCost53`
+  (D>276 step-cost + sharp excess ≥27/26, python grid minima 29694/694062).
   incl q∣D≤276 + σ-excess ≥27/26; wave8#07 step-cost math). Axioms ok, coordinator EXIT0.
 - W12 #03/FamSlack (INTEGRATED `lean/Erdos470/FamSlack.lean`, build 8752): pairing route —
   μ-dominance (every abundant powerful triple dominates (2,2,2)@7/(3,2,2)@11/(3,3,2)@13/
