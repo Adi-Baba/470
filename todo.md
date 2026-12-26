@@ -642,6 +642,13 @@ No other sublemma is outstanding; every statement in `PROOF_STATUS.md` maps to o
   0 solutions; script rerun PASS). (A) a=2ω≥5 redo NOT closed (correct-direction deficit
   insufficient; needs fixed-ω=5 generation + uniform ω≥6 tail); (C) gcdCK=2·gcd(σ(3^a),q)
   ∈{2,2q} under 3∤m, no a-bound yet. Wave7 ω≥5 flaw reconfirmed.
+- W10 #04 (q-prime a=1 nonsquarefree general, math+computation; coordinator rerun PASS):
+  **Template F CLOSED**: exactly two nonsquare primes, ω=4,5, arbitrary RE exponents
+  (extends wave-9 Template E exp=2 to exp≥3 for p≡1(3) / exp≥4 for p≡2(3), any positions):
+  64 patterns, 0 solutions (prime DFS (Jmin)/(B)/(S)/(X) with effective sup over exponent
+  assignments prefix<21/16; two-prime hyperbola leaves; last-E patterns by t<f(eff) enumeration
+  or divisor bound (16S₁−MV)|Db; boundary cases recorded, none occurred). Residuals:
+  exactly-two ω≥6, ≥3 nonsquare primes, unique-nonsquare ω≥8, 5^α α≥4, β≥7.
 - W9 #05 (q-prime a=1, INTEGRATED `lean/Erdos470/TwoPrime.lean`, build 8734): ω=8 (7,13)
   obstruction node CLOSED exactly (two-prime strip identity Lean; D₀ divisor check 0
   completions, coordinator rerun PASS). Template E closed: exactly-two-squares ω=4,5,6
