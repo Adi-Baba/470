@@ -739,6 +739,19 @@ No other sublemma is outstanding; every statement in `PROOF_STATUS.md` maps to o
   kernel decide over ℕ/ℤ j-sum form, 4608 instances; ℚ-decide/Nat.log don't reduce).
   **`w14_w8FamCond : w8FamCond` UNCONDITIONAL** (axioms standard-3, coordinator EXIT0).
   H10 row CLOSED.
+- W16 #02/Rmid71-D (INTEGRATED `lean/Erdos470/Rmid71D2.lean`, build 8764): e>10⁸ branch q-free
+  proved (lift/step data minus D<q via w508 lift + w12_w8F2), margin47 assembly; headline
+  `w16_w8FitMain_of_F1 : w8F1 → w9LiftHypCorr → w9StepCostHypCorr → w16RmidEnumProp → w8FitMain`
+  (axioms 10/10 standard-3, coordinator EXIT0). Residual = single named Prop `w16RmidEnumProp`
+  (Ecap/Edfs/Elarge/Etop/EmarginSmall finite slicings, shapes from wave10/11 reports).
+- W16 #05/qprime-tails (math pivot, directive-compliant): unified strip U1–U6 all a;
+  β≥7,m>100: ω≤2 CLOSED, ω=3 → 10 triples (5,7,p≤43) with explicit m-ranges; ω=4⇒p₁=5;
+  uniform-ω window obstruction proved. Residuals idle-reported exact lists (no runs).
+- W15 #06/a1-patterns (math pivot): Pattern 19 CLOSED (prior); 18/15 prime-5 complete
+  (residual v-tuples 23.5M/78.1M + 16/61 overflow tuples exact); 9 branch bounds; 16 patterns
+  multi-axis residual; ω=7 untouched. Designed limit-v strip finish smoke-validated, not run.
+- W16 #04/strip (paused per directive): harvest final — rem2 DONE units, OMEGA6LEAF V2 DONE,
+  T7 OMEGA5 DONE (residual 2012), all ckpts hits=0; 2 pres18 cycles resumable, paused.
 - W11 #07/PRES-tails (math+computation, session done): rem≥2 Bx branches COMPLETE (356,875
   checks/kind, 0 hits, terminating per-strip-bound solver); ω=6 leaves Ic≤1.99 COMPLETE both
   kinds (106 pres6+27 pres18, 0 hits/resonances); Ic>1.99 remaining 116 leaves exact residual
