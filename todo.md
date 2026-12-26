@@ -740,7 +740,10 @@ No other sublemma is outstanding; every statement in `PROOF_STATUS.md` maps to o
   (coordinator-verified, axioms standard-3 ×9). βa band-27 + βb q=29 band-26 unconditional;
   generic case isolated in single named decidable Prop `w12EnumProp` (pattern-code B47
   determination + band check); Python: 1126 filtered pattern-q cases, band-24 failures
-  exactly βa/βb. **H1 reduced to `w12EnumProp`.**
+  exactly βa/βb. **H1 reduced to `w12EnumProp`.** Alternate session (same path collision,
+  INTEGRATED `lean/Erdos470/BaseEnumAlt.lean`, build 8760): residual `w12Enum6138`
+  (bounded β × 15 qr-reps × rational I-windows, genuinely finite) + unconditional
+  `w12_B47_eq_pattern`; `w12_w8BaseEnum_of_enum`. W14-C redirected to decidable form.
 - W13 #03/GEND (INTEGRATED `lean/Erdos470/GendCentre.lean`, build 8757): **centre_hypothesis
   (ht88 `A≤pmax` form) is FALSE on GEND instances** (conditional on odd almost-perfect U,
   the d_U=1 case GEND forces): Σ(U·p^α) is digitwise Minkowski (base-p digits in S0(U)),
