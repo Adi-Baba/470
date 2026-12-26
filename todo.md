@@ -592,6 +592,13 @@ No other sublemma is outstanding; every statement in `PROOF_STATUS.md` maps to o
   (651 checks); lift e>10⁸ cap-276 Θ-enumeration 2,612,835 triples crossing max 2205 (wave6
   minimiser cross-check), 61 S≤2 triples all resolved (49 infeasible E₁≤361, 12 β=v crossing
   ≤153, Σ≠∅: 0) — coordinator verified liftTheta EXIT:0.).
+- W9 #07 (tiny PRES tails, INTEGRATED `lean/Erdos470/PresTails.lean`, build 8737): **PRES6/
+  PRES18 ω=4 tails CLOSED** (α=1/α≥2 peel + unique-candidate lemma; (3,7,13,19) q≥10007
+  closed r=3,9 ⇒ PRES ω=4 fully closed) + **T7 ω≤4 tails closed** ((3,5)@13 ω=3, (3,5,11)/
+  (3,5,13) ω=4 large-q, ω=4 tails x≥211). ω≥6 reduced to core4 two-strip peel states (0 hits
+  bounded scan). PRES-t: gcd∣t + mod-P congruences Lean (prest_dvd/prest_modEq), ω≥123 q≥31,
+  segment search 0 candidates t<88. ω=5 strip STILL RUNNING (pres6 core 3/38, pres18 queued).
+  Name collision sigma_prime_pow_ge renamed presT_ (build fix a7dbb26).
 - W9 #06 (q-prime a≥2 rest, INTEGRATED `lean/Erdos470/L42A2Rest2.lean`, build 8736):
   Dichotomy restated (general-a conditional either/or; (B) m≥10 route invalid as briefed;
   ρ=0 excluded by re_small_cases ρ odd). **(7,4) e≥4,a≥6,f≥3 CLOSED completely** (key-E
