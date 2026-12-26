@@ -592,6 +592,21 @@ No other sublemma is outstanding; every statement in `PROOF_STATUS.md` maps to o
   (651 checks); lift e>10⁸ cap-276 Θ-enumeration 2,612,835 triples crossing max 2205 (wave6
   minimiser cross-check), 61 S≤2 triples all resolved (49 infeasible E₁≤361, 12 β=v crossing
   ≤153, Σ≠∅: 0) — coordinator verified liftTheta EXIT:0.).
+- W9 #08 (F1/F2 Lean, INTEGRATED `lean/Erdos470/F1F2.lean`, build 8738): **w8LiftHyp/
+  w8StepCostHyp FALSE as stated** (no admissibility context; M=D counterexamples proved
+  w9_not_w8LiftHyp @3^18, w9_not_w8StepCostHyp generic + D0=3·5·11·13·17⁴). Corrected
+  w9LiftHypCorr/w9StepCostHypCorr with full discharge w9_Rmax71_forall_corr (modulo F1,F2 +
+  2 corrected Props; unconditional lift slice w9_liftBase_of_prodcond 47<d≤276). **F2 support
+  list PROVED** (w9_support_mem_twelve: σ(D)=2D−1,D>10⁸⇒exponents even≥2, support∈explicit12;
+  kernel decide 256 subsets); recursion over 12 supports remains w8F2 debt. F1 infrastructure:
+  w9DFS+w9DFS_sound+w9F1_of_w9Check; w9CheckAll_500 decide passes (~70s); kernel decide to
+  10⁸ infeasible — checker evaluation is honest F1 residue. Axioms ok (coordinator rerun).
+- W9 skeptic #09 (scripts rerun pres6 PASS earlier; reports in outputs): ZERO counterexamples
+  all six searches — direct71 doubling DFS M≤10¹⁵ min +4623; Hseg true A*/G≤2.21 (22.4 was
+  first-fit artifact, inadmissible family); MID-top+ fixed-scale dead (adaptive X* stands:
+  seg29 X*₃=255337 exact); GrowthN 0 failures (margins ≥1.5·10¹⁰, counterex1 exhaustive
+  D≤10¹²); BoundaryN census 82,234 pairs 16,390 in [24,A_N) all E∈Σ(N) 0 hits; PRES6 ω≥5
+  341M trials 0 hits. Freak: 0 hits; recommends ht:LB(pmin)≤t over flat 88.
 - W9 #07 (tiny PRES tails, INTEGRATED `lean/Erdos470/PresTails.lean`, build 8737): **PRES6/
   PRES18 ω=4 tails CLOSED** (α=1/α≥2 peel + unique-candidate lemma; (3,7,13,19) q≥10007
   closed r=3,9 ⇒ PRES ω=4 fully closed) + **T7 ω≤4 tails closed** ((3,5)@13 ω=3, (3,5,11)/
