@@ -543,6 +543,66 @@ No other sublemma is outstanding; every statement in `PROOF_STATUS.md` maps to o
   (max failing D grows with pmin). Late-doubling failures ≤10⁷: only (1,pmin). ω≥150 necessary.
   r0_large/beta_* verified n≤10⁹ (0 hits); mod filters do NOT exclude the counterexample.
 
+## Wave-7 log (2026-12-26, continuation; checkpoint 805be3b)
+
+- W7 #04 (MID-chain J, INTEGRATED `lean/Erdos470/TopJ.lean`, build 3161): **j=4 failure
+  constructed** seg29∪{7867,5000011,138418649} (ratios j=2,3,4: 0.000129/0.010680/0.439124;
+  coordinator rerun PASS) — H-chain≥4 as stated FALSE. General-J Top theorem proved
+  (pure-small ΣB1≥P_{J+1}^max+2A−2 + chain≥J+1; mixed bridge form; Lean arbitrary-J).
+  Bridge3: MID-top+₃ alone ⇏ bridge3 (abstract counterex ratio 0.182); proved under
+  core-density Hcore3 (m=2 ×40.91, m=3 ×1.70). Isolated count m<L₀(pmax+1), no absolute bound.
+- W7 #09 (assembly Lean, INTEGRATED `lean/Erdos470/Wiring.lean`, build 3167): hdup ELIMINATED
+  (pseudoperfect_mul_right inapplicable — deficient⟹¬pp proved; repaired peel w7_pp_aux) →
+  single residual w7Powerful; hbase PROVED (ω≤2 never abundant I≤15/8; ω=3 locked to
+  {3,5,7/11/13}, powerful families via finite decide bands) → w7_hbase exact Assembly shape.
+  Capstone w7_no_odd_weird_of_all = Discharge plug-in + powerful discharge, 18-item ledger
+  (16 wave-6 components + w7FamSlack + w7PowGe4). 20 thms axioms ok (coordinator rerun).
+- W7 #01 (Rmid71, INTEGRATED `lean/Erdos470/Rmid71.lean`, build 3167): literal (Rmid71)∀e≥q
+  FALSE at e≤47 ((135,7,9) slack71=−40) — correct (Rmid71*) restricts e>47. Proved modulo
+  finite computations: propagation71 + ratio≤23 ⇒ first-step e≤1081 (34020 patterns, min +23
+  at (11781,19,51)) + top71 (γδ≤I(co) + extra-divisor/σ(co) cases, F2 exhaustive top min +154)
+  + doubling targets co≤23. SOLE residual (Rmid71-D): direct71 at doubling targets
+  1081<e<M, co>23 (tested min +845). Lean 10 thms axioms ok.
+- W7 skeptic #10 (coordinator rerun pres18/margin scripts PASS): Base47 K=24 FALSE independently
+  (7 certificates, 1801/4608 pattern pairs fail, 2 realized — matches #02); H-chain≥4 FALSE
+  universal (4 triples ratio 0.439@j=4); MID-top+₄@10⁷ short by ~10¹⁰ (adaptive X* stands);
+  top71 min 154@(135,7), effective slack71 min 23 — no falsification; PRES 0 counterexamples;
+  seed A*≤pmax all families (pinned 88…20715). Suggests K=27,B0=49 repair (untested).
+- W7 #07 (tiny PRES, INTEGRATED `lean/Erdos470/Pres.lean`, build 3164): **PRES6/PRES18
+  failures force ω(M)≥4** (proved ω≤3: PRES6 ω=3 via 11 (q,support) pairs emptied by exact
+  bound-propagation; PRES18 ω≤3 via abundancy+pattern failures, 5∧9 disjunct unneeded;
+  coordinator rerun pres18 script PASS). Census M≤3·10⁸: 32 tiny pairs, 0 PRES failures.
+  Residual: ω≥4 PRES (odd-weird strength), T7/T9′/PRES-t open.
+- W7 #06 (q-prime cells, INTEGRATED `lean/Erdos470/L42Cells2.lean`, build 3165): Option A
+  CLOSED: a=2,ω≥4,m=4,pmin=7,q₂≥19 impossible (ω≥5 deficit D*≥0.120727>Σδ≤0.068633;
+  ω=4 generation 75,419 supports/1.5M nodes 0 solutions; peeling lemma I(core)<63/52).
+  Remaining: m≥10, pmin≥11 (m=4), a≥3ω≥3, (7,4)f≥2.
+- W7 #03 (seed emergence, INTEGRATED `lean/Erdos470/ShiftChain.lean`, build 3163): NO
+  unconditional A≤pmax proof, NO admissible counterexample (362 families, max A/pmax=0.1473;
+  geometric non-admissible controls have A>pmax — admissibility load-bearing). Proved squeeze
+  0.639≤s≤0.718, superincreasing σ-gap chain, Mertens δ_G≥¼⇒pmax≥2G; reduction to TWO
+  residuals: (Hseg) dense-cluster k-fold emergence A≤11G, (GEND) σ-gap-at-end ⇒ d_U=1 prefix
+  (conditional B1(pmax) counterexample family M=U·p). Lean shift-chain emergence lemmas
+  (axioms ok). δ_G<¼ traded vs pre-mass leaving finite range.
+- W7 #05 (q-prime a=1 PrimDiv, INTEGRATED `lean/Erdos470/PrimForcing.lean`, build 3162):
+  squarefree (4,7,7) CLOSED ω=4–7 (strip-largest DFS exact: ω=4:1, ω=5:10, ω=6:354,
+  ω=7:213502 cores, 0 solutions; coordinator rerun squarefree script PASS); PrimDiv forcing
+  for EVERY α≥2 in Lean (2-power primitive divisor ∃s∣σ(p^α),s≡1 mod 2^k — covers Φ₄/Φ₈
+  cases PrimDiv.lean missed; odd-ℓ via exists_prime_modEq_one_dvd_sigma_of_odd integrated).
+  Remaining a=1: nonsquarefree ω≥4 (congruences only, e.g. 5²‖n⇒C≡19 mod31), squarefree
+  ω≥8 (DFS explosion), β≥7 m>100 (location forcing only).
+- W7 #02 (Base47, INTEGRATED `lean/Erdos470/Base47.lean`, build 3161): **Base47 (band₂₄)
+  FALSE** — 8 bad-and-necessary cases, 2 patterns: β_a=(1,0,1,1,1,1,0,0) (M=3930927,q=29,
+  26∉Σ(N); pair still pseudoperfect) + β_b=(3,0,0,1,0,1,1,1)@q=29 (missing {25,W0−25}).
+  Repair Base47′: band₂₄ except those (band₂₇/₂₆; Fit27/26 verified D≤276 + 8 completions;
+  #01w7 steer-note (rerun PASS): exceptional tops huge (βa top71=21839960), binding D=49/51
+  never e=M; K(β) parameterization (27/26/24) recorded; D>276 βa/βb Fit = named residual;
+  D>276 general Fit residual). 2363 other band-fails killed by I_hi≤L. Slack276 min=4@D=49.
+  Steered #01 (Rmid71: incl β_a/β_b checks, K-parameterize) + #09 (assembly: Base47′ cases).
+  #09 steer-audit: AssemblyT2 band lemmas are K-general (instantiate K=24/27/26, thresholds
+  71/77/75, margins 47/53/51 — no new glue needed); E=24 direct from S0 both exceptions;
+  β_a E=26,q>26 nonexistence residual flagged.
+
 ## Wave-6 log (2026-12-26, external-theory incorporation)
 
 - W6 #08 (Lean, INTEGRATED `lean/Erdos470/PrimDiv.lean`, build 3152): prime-index primitive
