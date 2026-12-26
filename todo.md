@@ -739,6 +739,12 @@ No other sublemma is outstanding; every statement in `PROOF_STATUS.md` maps to o
   kernel decide over ℕ/ℤ j-sum form, 4608 instances; ℚ-decide/Nat.log don't reduce).
   **`w14_w8FamCond : w8FamCond` UNCONDITIONAL** (axioms standard-3, coordinator EXIT0).
   H10 row CLOSED.
+- W14 #02/F1prime (compiled EXIT0 agent-side, coordinator verify queued behind H1): accumulator
+  DFS′ with w14DFS'_eq_w9DFS (full Bool equality), soundness + transports into w13 interfaces.
+  Honest verdict: ~100× speedup REFUTED (worst-D 180s vs w9CheckD 196s; op-ratios 1.4–3×);
+  full evaluation ≈25h kernel (>24h, chunked-certificate plan ≤25k-node chunks in md §7;
+  w13GenB generator (a) recommended over literal list). Residual = one Bool
+  `w14CheckGen' 100000000 = true` — PAUSED under no-expensive-computation directive.
 - W15 #03/sq9-speed (math pivot, directive-compliant): profiled finish (`any(genexpr)` 42%,
   gcd 10%, check_z 6.5%); proved optimizations (gcd-drop, D₀%A₈ survivor, isqrt ymax);
   honest speedups Python ≈4× / C++ ≈23× matched-contention (uncontended unmeasured).
