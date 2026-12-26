@@ -441,6 +441,408 @@ they are all within reach of the current method set.
    full `{3,5,7}` (`x = 1` tower) → assembly → `{3,5,11}`/`{3,5,13}` → (R).
 No other sublemma is outstanding; every statement in `PROOF_STATUS.md` maps to one of these.
 
+## Wave-1 swarm log (2026-12-26, AGENT-METHODOLOGY protocol; scratch in /tmp/opencode/, debate470.md)
+
+- Agent #11 (literature): Stewart criterion needs p₁=2 (mismatch for odd M); odd almost-perfect
+  still OPEN, no Pollack nonexistence paper; Ford/Maier–Tenenbaum/Hooley mismatch gaps A/B′.
+  ONE exact fit: Tenenbaum max-ratio identity max d_{i+1}/d_i = max_j p_j/∏_{i<j}p_i^α_i.
+  Manuscript k≥21 claim refuted (Fang 2022 finite <10²¹; Liddy–Riedl ω≥6).
+- Agent #06 (Lean, INTEGRATED): `lean/Erdos470/CentreBridge.lean` — enumOfFinset bridge
+  Sumset.complete→properDivisors, GrowthCond/LateDoubling, centre_of_seed_and_growth (+variants)
+  = centre modulo named seed/growth/size hypotheses. CORRECTION proved: late doubling + seed
+  does NOT imply growth (`lateDoubling_not_implies_growth`, a_m=2^m). 19 thms, axioms standard-3.
+  Build 3015 jobs. Remaining: seed + Ψ_M(D)≥2D+A−1 growth + size, on E≥M branch.
+- Agent #10 (reduction): (R)+centre do NOT imply Main Lemma. Minimal targets T1–T9
+  (/tmp/opencode/swarm470_10_reduction.md): T1 (R★) → T2 Regime-I assembly (incl. NEW (R≥)
+  for D≥q steps; M=315,q=103 slack evidence) → L1; T3 corrected centre → L7; T4 Regime-II
+  E<M; T5+T6+T7+T8+T0 tiny leaves. Only `lemma42_re`+corollary_3_3 invoked downstream (18 §5).
+- CORRECTION (from #10, coordinator-rerun VERIFIED): `centre_hypothesis` as previously stated
+  FALSE — admissible Regime-II pair with E<M exists (353 primes ≥29, q=2999, exact rationals;
+  then cap−dq truncates to 0 but 2∉Σ(M)). Statement now carries `hE : dnat M * q ≤ cap M`
+  (E≥M branch); E<M is target T4. Build 3015 jobs, still 10 sorry.
+- Agent #03 (Lean, INTEGRATED): `lean/Erdos470/Slack.lean` — slack M D (ℤ), ConsecutiveDivisors,
+  gFun (ℚ); slack recursion, first-failure lemma, (★)⟺(M:ℚ)·g(M/D)≥d−24 equivalence
+  (`mul_gFun_eq`), g≥0 for y≤11 (odd M). 18 thms, axioms standard-3. Build 3016 jobs.
+  Remaining for (R): quantitative M·g(y)≥d−24 for y>11, d>24 (dip budget vs slack).
+- Agent #01 (math): **(R) under p_min≤23 is FALSE** (coordinator-rerun exact): squarefree
+  M=∏{3,29,…,163}, q=167, slack(29)=−1; second family slack(101)=−53. `inventoryClaim`
+  refuted by same pair (annotated in Contradiction.lean; PROOF_STATUS correction C5 added).
+  Proved components: D=29-failure classification (v₃=1, no prime 5..23), Tenenbaum max-ratio
+  identity (full proof) — tail-localisation REFUTED (n=6,12,87). §1.2a margin qM/3 false
+  (min 2). Corrected Regime-I targets: (R_max) p_max≤23 + (Rmid) q≤e<M + (Rdef) deferral
+  (verified 275 pairs <2·10⁵, min margin+24−deferred ≥5; unproved generally). Build 3016 jobs.
+- Agent #07 (Lemma42 math, INTEGRATED): `lean/Erdos470/MasterEq.lean` — general-a master
+  equation Ks=Cn+2r (`master_general_int`), gcd(C,K)=2·3^{min(v₃m,a)}gcd(σ(3^a),2m−1)∣2r
+  (`gcdCK_dvd_two_r`), RE filters (`re_sigma_not_dvd`: 3∤σ(n) a priori, `re_small_cases`),
+  index bounds I(n)<18/13 (a≥2), <27/20 (a≥3), support exclusions S1–S6. Axioms standard-3.
+  CORRECTION: `lemma42_re` as stated FALSE (missing 3≤m; M=21,m=1,r=11 and M=1971,m=2,r=7,
+  coordinator-verified) — hypothesis `hm3 : 3 ≤ m` added in Lemma42.lean. FLAG: 19 §5.5 identity
+  false (M=315,m=52,r=3); a=2,ω(n)=2 repaired by #07 App.A (292-combo exact check, 0 solutions),
+  so §1.6 "ω≤3 proved on paper" is weakened for that cell pending a parametric proof.
+  Build 3017 jobs. Remaining (RE route): a=1,ω(n)≥4 (β-subgoals, RE needs only r0∉{1,5,7,11});
+  a=2,ω(n)≥3; a≥3,ω(n)≥2.
+- Agent #09 (Lean, INTEGRATED): `lean/Erdos470/BetaA1.lean` — beta_one/beta_five for ω(n)≤2
+  (no base condition needed there), `beta_one_imp_odd` (β=1 forces n odd; the notes'
+  σ(n)≥n+1 argument is invalid and rests on retracted Tool 5.0), `three_pow_dvd_master`,
+  conditional a₁ theorems (`lemma42_a1_conditional_four`, `a1_re_thirteen_conditional`).
+  14 thms, axioms standard-3. Build 3018 jobs. Remaining: beta_one/beta_five for ω≥3, r0_large.
+- Agent #08 (computation): **corrected Lemma 4.2 false without q-prime** (verified above, C6):
+  M=3²·5²·11²·245023, m=32, r=7. Lean statements corrected (+hq prime). Open target is now the
+  q-prime variant; proofs must use primality of 2m−1. Finite evidence: 0 hits M≤10⁹;
+- Agent #04 (centre math, INTEGRATED `lean/Erdos470/CentreNecessity.lean`, build 3019):
+  Sumset.complete PROVED inapplicable in Regime II for every seed index (growth fails i₀=0,1;
+  seed impossible i₀≥2) — CentreBridge complete-route hypotheses are unsatisfiable there;
+  viable route = Theorem R (prime-batch seed + Ψ*-growth Ψ_M(D)+tail(D)≥D+2A−1 via extend;
+  Ψ_M(D)≥2D+A−1 alone false, sparse Ψ(899)=61). Tied late doubling FALSE on sparse families
+  (arbitrarily late bad terms). Segment theorem: admissible M with pmin≥B exists ∀B; forcing
+  is reciprocal squeeze Σp⁻¹≈ln2 (pmax≥673, Σp≥37461). Size A≤dq ⟸ A≤pmax. centre_hypothesis
+  corrected again (+ht: 29≤cap−dq; compiled centre_A_ge_29/no_centre_of_E_lt_M, axioms ok).
+  Remaining centre gaps: batch-seed lemma (A≤pmax), Ψ*-middle subrange, |t|<A leaf.
+- Wave2 #06 (q-prime Lemma42_RE, INTEGRATED `lean/Erdos470/Qprime.lean`, build 3021):
+  subcell a=3,ω(n)=2 proved (no r∈{1,5,7,11}; 524 exact combos, 0 solutions) + uniform Lean
+  components: m≡1 mod3 under RE+q-prime (excludes #08 m=32), gcd(σ(u),2m−1)∣r dichotomy
+  q∣σ(u)⇒(m,r,q)=(4,7,7), Case-B bound 4m≤3^(a+1)+1, extinct a≤4. 15 thms axioms ok.
+  Remaining W-D: a=1 ω≥4; a=2 ω≥3; a≥3 ω≥3; a≥4 ω=2 stubborn families (mod filters provably
+  insufficient there).
+- Wave2 #04 (Rmid, INTEGRATED `lean/Erdos470/Rmid.lean`, build 3021): exact decomposition
+  Ψ_{Mq}(e+1)=Ψ_M(e+1)+qΨ_M(e/q+1) ⟺ (Rmid)⟺slack_{Mq}(e)≥0; predecessor propagation
+  slack_{Mq}(s)+2s−e≤slack_{Mq}(e); subcases e≤25, slack_M(e)≥0, q≤e<2q∧e≤q+25; repaired
+  §1.2a margin identity. Gap reduced to BASE (first divisor e₀≥q) + JUMP (consecutive steps
+  s≥q). Computation: propagation residual 0/80,726; σ-local bounds insufficient (5851 fails).
+- Wave2 #05 (centre seed, INTEGRATED `lean/Erdos470/BatchSeed.lean`, build 3022): Theorem-R
+  batch engine `extend_list` (order-free, no Sumset.complete), `psi_ge_one_add_prime_sum`,
+  j-fold Ψ* lemma (math). Sharp negatives: ω≥149 (not 150) for pmin=29; NO bound A≤F(pmin)
+  (p₂ arbitrary; A≥p₂−2, A≥Gσ). Remaining centre gaps: (E) seed emergence A≤4Gσ after σ-gap,
+  (MID) Ψ*-middle, (BND) t≥A window (ht:29≤t insufficient). Axioms ok.
+- Wave2 #03 (R_max, INTEGRATED `lean/Erdos470/Rmax.lean`, build 3024): first-failure structure
+  (odd composite ≥33, jump 2D′<D, cofactor p≤23) + σ-slices 33/35/39/45; refined truncation
+  relaxation (cap exponents at p^k≤D): min relaxed slack 30 over all odd composite 23-smooth
+  D≤200000 (coordinator rerun; direct-loop PASS at worst D=8925). Residual: D>200000.
+  Tenenbaum route caveated dead (no pair localisation).
+- Wave2 skeptic chair (INTEGRATED `lean/Erdos470/Vacuity.lean`, build 3024): CentreBridge
+  seed+growth PROVED vacuous in Regime II (`seed_growth_vacuous`, axioms ok); Ψ/doubling
+  variants also dead; Slack doubling lemma vacuous for odd M. CORRECTION: `tiny_pair_excess`
+  FALSE as stated — q=2 family M=3p gives E=12 (M=15: σ24,d6,E12; coordinator-verified);
+  statement now carries `hqodd : Odd q`. Searches: (R_max) sup-I exclusion 0 potentials D≤10⁶;
+  (Rmid) min 31; centre at largest q size ok ~400 digits but ht-only form plausibly false
+  (t∈[29,Amin)); q-prime divisor-trick 0 targets (2401 cores ≤5·10⁷ + 60k random).
+- Wave2 #07 (T4, INTEGRATED `lean/Erdos470/T4.lean`, build 3025): E<M leaf reduced modulo
+  interval-only centre H to two micro-leaves: T4-tiny (E<A; iff E or E−1 is a prime-divisor
+  subset sum given A≤841<q) and T4-d1top (d=1, odd-almost-perfect-adjacent). Zone-1/mixed
+  lemmas Lean-compiled; TopRes-small eliminated for A≤4.4·10¹⁶ (ω≥19 ⇒ M≥P19, coordinator
+  rerun of threshold computation PASS). 27/27 constructed pairs: 26 ZONE1 + 1 TOP-MIXED, 0 tiny.
+- Agent #02 (computation, coordinator-verified): (Rdef) FALSE in general (min −744 instance
+  independently recomputed; −18 at least-admissible q) — deferral route dead. (Rmid) holds
+  tested (min 31, 2,018,058 instances). (R_max) p_max≤23: no counterexample (exhaustive
+  M<5·10⁶ min slack 18; DFS M≤10¹⁸ min composite slack 48). §1.2a margin: tested min exactly 2.
+  D=29 failure classification confirmed (v₃=1 ∧ no prime 5..23).
+- Agent #05 (computation, rerun output identical): startup-divisibility conjecture REFUTED
+  (admissible families missing all primes ≤97, pmin=101, ω=1352). centre false twice over
+  without dq≤cap (already corrected). Restricted centre (E≥M, at q0) holds on 16 families:
+  bootstrap 0 failures ≤10⁷, log10(dq/A)≥400. Ψ-startup failures = first 6–7 primes only
+  (max failing D grows with pmin). Late-doubling failures ≤10⁷: only (1,pmin). ω≥150 necessary.
+  r0_large/beta_* verified n≤10⁹ (0 hits); mod filters do NOT exclude the counterexample.
+
+## Wave-6 log (2026-12-26, external-theory incorporation)
+
+- W6 #08 (Lean, INTEGRATED `lean/Erdos470/PrimDiv.lean`, build 3152): prime-index primitive
+  divisor ELEMENTARY (no BHV needed): odd prime ℓ ⇒ σ(p^α) (ℓ∣α+1) has prime divisor
+  q≡1 mod ℓ unconditional (`exists_prime_modEq_one_dvd_sigma_of_odd`); ℓ=2 sole exception
+  p+1=2^k sharp. Mathlib has no Zsigmondy (grep pinned tree). 8 thms axioms ok (rerun).
+  BHV #02 steered: composite index n>30 only if proof needs prime ≡1 mod n itself.
+
+- W6 #04 (MID-top+, INTEGRATED `lean/Erdos470/TopScale.lean`, build 3156): Theorem Top
+  (squarefree) modulo (H-seed)(H-X:ΣB≥X+2A−1)(MID-top+₃)(H-bridge3)(H-chain≥4): trichotomy
+  D≤X automatic under H-X; j≤2 B1-small (no chain input); j=3 partial-E₄ bridge; j≥4 Ψ≥E_j.
+  Lean general-j E_le_Psi_of_primes + two-level sums + centre_of_topScale_growth (axioms ok;
+  scripts rerun PASS: seg29∪{7867} ΣB1 LB reproduced, MID-top+ ×65.3, bridge ×11.90).
+  Residuals: H-seed propagation to X_top, H-bridge3 not implied by MID-top+₃, H-chain≥4
+  predicted false at j=4 with 3 isolated primes (unconstructed).
+- W6 #07 (tiny leaves, INTEGRATED `lean/Erdos470/TinyLeaves.lean`, build 3156): T8-necessity
+  Lean (five_dvd_of_six_mem, eighteen_disj_of_mem) + sufficiency witnesses incl. missing
+  1+17,3+15,5+13; q=5/E=6 CLOSED; square E=0 conditional T7. Residuals PRES6/PRES18/T7/T9′/
+  PRES-t (S-unit-type; abundancy+mod5 forcing insufficient — proved by sup-products/box counts).
+  Census 28 tiny pairs M≤3·10⁷ all presence holds.
+- W6 #06 (assembly discharge, INTEGRATED `lean/Erdos470/Discharge.lean`, build 3156): T2a
+  discharge with full sorted-prefix glue (w606_prefix_sum_eq_Psi, M/q branch fits ⟹
+  ExcessReprN) modulo T2b leaf (¬pmax≤23); hcentre verbatim adapter w606_centre_iff;
+  tiny skeleton w606_htiny_of_lemma42re_and_witnesses (L2 r∈{3,9} genuinely proved).
+  20 thms axioms ok. Ledger: hRegimeI→Base47+Rmax71+Rmid71+margin47+T2b; htiny→42re+W6+W18+T7+T0a/b/c+T6.
+- W6 #03 (S-unit stubborn, INTEGRATED `lean/Erdos470/Sunit74.lean`, build 3156): S-unit route
+  does NOT close (7,4) uniformly (ESS bound 2^336140 per fixed l — astronomically worse than
+  elementary). Elementary pivots: star1 factorisation identity + mod9 f=1 restriction (Lean,
+  axioms ok); a=5 CLOSED (500 combos); e=3 re-verified. Residual a≥6,e≥4,f=1,l≡1(3):
+  genuine exponential Diophantine for BHV angle.
+- W6 #02-steer (BHV): composite index needed for NO current cell (all prime-index Φ_ℓ forcing
+  via PrimDiv.lean); Voutier (p,1) degenerate to Bang — exceptions exactly (2,6),(Mersenne,2);
+  ℓ=2 dead cell p≡1(3),α=1,Mersenne p identified, α≥3 rescued via Φ₄. Main BHV task running.
+
+- W6 #05 ((Rmax71), INTEGRATED `lean/Erdos470/Rmax71.lean`, build 3159): **(Rmax71) PROVED**
+  modulo 3 finite computations (coordinator rerun mu_check 64/64 PASS; Lean quant lemmas
+  w606_* axioms ok): reduction to deficient-relaxed (R71*) via prod_lo≤I(M)<2 (plain relaxed71
+  FALSE at D=8925 — essential); D≤10⁸ DFS 1843 deficient D 0 bad; D>10⁸ lift cap-276 trichotomy
+  at +47 (27 D-values ≤2205); residual step-cost μ₀=41/20 strengthened + Δ-split 1962 + Padé
+  φ≥0.016/h≥0.038; δ=−1 excluded >10⁸ by 12-support recursion. Tight: actual slack_M(49)=75.
+  Lean debt remaining: cap-276 enumeration formalization (computation now in Lean-checked form
+  partially via RmaxLift general-C lift).
+- W6 #02 (BHV cells, INTEGRATED `lean/Erdos470/BhvLoc.lean`, build 3158): a=2,m=4,pmin=7,
+  q≥19,ω≥5 CLOSED (deficit D*≥0.120727 vs Σδ≤0.068633 exact) + ω=4,e₇≥3,q∈{19,23} closed.
+  BHV: n>30 primitive divisors (Crelle 539 (2001) 75–122); for (p,1) classical Zsigmondy
+  suffices (BHV tables never needed; Mathlib 0 hits). Lean location lemmas σ(p^α)∣A·C+B·p +
+  prime-index classification (axioms ok, script rerun PASS). Remaining: ω=4 q≥19 general,
+  (4,7,7) balanced, (7,4) f≥2. (Session may still run background check; deliverables verified.)
+- W6 #01 (Lev centre, INTEGRATED `lean/Erdos470/Disjoint.lean`, build 3157): **Lev/Green–Ruzsa
+  route DEAD** (proved obstruction): density holds (N/√X≥5.07) but Lev start A_L≍l²/N exceeds
+  pmax by 5.24×–110339× and true A by up to 9.86×10⁶×; hA⇒Σ conversion false ({0,1,l});
+  disjoint-partition repair Lean-proved but unusable (N≥2l−2 needed vs N≤l). Seed gap remains
+  ThmE-div remainder (δ_G<¼, Hg/Hlayer/Hwidth, Hpair). Coordinator rerun PASS.
+- W6 #02-steer (BHV): composite index needed for NO current cell; prime-index forcing via
+  PrimDiv.lean suffices (steered; main BHV task still running).
+
+- W6 skeptic #09 (coordinator rerun bhv script PASS): Lev dead corroborated (F1 A_L=4900@X=101
+  vacuous kmin>N; true intervals = emergence not Lev). MID-top+ fixed-scale DEAD (fails X=pmax
+  by 1e-7..1e-3 everywhere; BIGISO ΣB1(4.8·10¹²)≤1.27·10²³≪P₃ᵐᵃˣ=2.2·10²⁹) — adaptive X*_3
+  rescue stands (seg29 255337, seg53 1633909, seg29+7867 1026379 exact). BHV exceptions exactly
+  Mersenne ℓ=2 (3,7,31,127), composite only (2,6). (Rmax71) unrestricted false (D=33/35/39,
+  outside T2a); T2a-range slack71<0 impossible D≤10⁸ (all relaxed hits F-type I(D)>2, no
+  deficient multiple; actual minima slack71 4–8 at D=49). Freak 0 hits; truncated sparse
+  prefixes have no E≥M branch after any C·P extension (Q<2).
+- WAVE-6 FREEZE (2026-12-26): build 3159 jobs, 52 modules, exactly 10 sorry. External-theory
+  verdicts: Lev/Green–Ruzsa DEAD for seed emergence (location+distinctness obstructions proved);
+  BHV prime-index elementarized+Lean (PrimDiv), composite BHV unnecessary for current cells;
+  S-unit bounds useless vs elementary (quantified); (Rmax71) PROVED math-level (T2a range);
+  MID-top+ adaptive-X* rescue (fixed-scale dead). Wave-7 targets: centre seed emergence
+  general proof (ThmE-div discharge: δ_G<¼, Hg/Hlayer/Hwidth, Hpair + H-seed propagation to
+  X_top), MID-chain j≥4 (H-chain) + H-bridge3 general, (Rmid71 incl e=M) + R1**/non-top-A1/
+  direct-at-R general, q-prime remaining cells (a1 balanced ω≥4, a2ω≥4 rest, a≥3ω≥3, (7,4)f≥2),
+  tiny PRES6/PRES18/T7/T9′/PRES-t, T2a assembly (Rmax71 done; Base47+Rmid71 owed), Lean debt
+  cap-276 enumeration formalization.
+
+## Wave-5 log (2026-12-26, continuation)
+
+- W5 #01 (MID-chain, math+Lean INTEGRATED `lean/Erdos470/Esymm.lean`, build 3040): **universal
+  MID-chain thresh-1 FALSE at top scale j=2** (seg29∪{7867}: ratio 0.43673<1; seg53∪{24967}:
+  0.99965<1; holds j≥3 even A=pmax; coordinator rerun PASS). Lemma T localisation (m isolated
+  primes ⇒ only j≤m+1 fail; Lean E_insert/E2_insert). Centre survives via B1-small (MID-top+
+  ΣB1≥P₃^max repair). j≥3 universality open (2-isolated-prime test → skeptic #10).
+- W5 #09 (assembly Lean, INTEGRATED `lean/Erdos470/Assembly.lean`, build 3040): conditional
+  `main_lemma_of_regimes` (case tree E≤22×RegimeI/II×E≷M via RegimeII_mainLemma) +
+  `no_odd_weird_of_mainLemma` (strong induction, expansion step PROVED pseudoperfect_mul_right)
+  + tiny Σ lemmas (6=1+5, 18=1+3+5+9/7+11). 8 thms axioms ok. Remaining hyps ledger:
+  hRegimeI, hcentre(ht88), hT4, hSmallT (E≥M∧t<88 NEW), htiny, hmain, hbase, hdup (q∣M₀ branch:
+  05§4 j≥2 identity false there). Odd-q needed for E-parity (assembly = odd-N regime).
+- W5 #07 (assembly math, INTEGRATED `lean/Erdos470/AssemblyT2.lean`, build 3040): **T2 as
+  previously stated insufficient**: symmetric band needs slack_N(D)≥2K+23=71 (K=24), not ≥0
+  (abstract counterexample S={1,3,5,7,9,15,21,80} slack≥0+low band but gap at 62).
+  Corrected T2a (pmax≤23) = Base47+(Rmax71)+(Rmid71 incl e=M)+(margin47) ⟹ E≥24 (tested mins
+  98/94/92; unproved). T2b (pmin≤23<pmax): false inputs (K(N)>24) → Assembly-N target.
+  Tiny: T8 witness classification PROVED (E=6⟹5∣N; E=18⟹17∣N∨15∣N∨5∧13∨7∧11∨5∧9);
+  T5 needed only L2/L4-via-T6; square leaf T7; q=3 T0a. 315/103 re-verified σ=624,d=6,E=6.
+
+- W5 skeptic #10 (coordinator rerun margin1 script PASS): MID-chain j=3 FAILURE confirmed
+  two-isolated seg29∪{7867,9651361} (ratio₃=0.43793, fails exactly j=2,3); MID-top+ holds at
+  X*=2.589·10⁹ on #01 families (centre survives via partial-level mass, chain route doesn't).
+  margin1: knapsack q≤1913, 44k actual-M patterns to q=10⁶ 0 negatives (min slack 99).
+  (4,7,7): ω(C)≤3 to 10⁷, ω(C)=4 to 10⁶, 0 hits. Freak: 168k+161k trials 0 hits; recommends
+  LB(pmin)≤t over flat ht:88 (adopted as wave-6 restatement candidate).
+- W5 #05 (q-prime a=1, INTEGRATED `lean/Erdos470/L42Bal2.lean`, build 3150): simultaneous-split
+  identities (δ,β>0 on unitary divisors), mod-3 filters, cross-prime p∤σ(n) (p≠7), forbidden
+  pairs at all exponents; ε-product lemma closes ω=4 pmin=11 unconditionally (forced
+  (11,13,19,23) then ε-sum contradiction). Multi-strip resolved NEGATIVELY (k<0 compatible:
+  C=7,X=91,k=−100 example). Remaining: (4,7,7) balanced ω≥4 (116 sets≤500, primes>500, ω≥5),
+  β≥7 m>100 balanced. Axioms ok (coordinator spot rerun).
+- W5 #08 (Rmax Lean debt, INTEGRATED `lean/Erdos470/RmaxLift.lean`, build 3149): relaxation
+  truncation `w508_Psi_eq_capped` (constant-free) + general-constant lift
+  `w508_slackC_lift_general` + 71-instantiation + Ψ'≥2D+47 form; step-cost algebra/Padé.
+  89 thms axioms standard-3 (coordinator rerun). FLAG: wave-3 lift `d_p<12p⇒slack≥0` is the
+  cap-276 pattern enumeration, NOT an (L′) consequence — finite check + wave4 case assembly
+  remain Lean debt (relaxation/lift-algebra now formalized).
+- W5 #02 (seed/boundary, math+scripts coordinator-rerun PASS): boundary freak ⟺ Q=⌊cap/d⌋
+  prime ∧ f=cap mod d∈[88,LB(pmin)) (interval length <1; per-core P≤Bcore finiteness);
+  complete scans seg37/47/41 to Bcore + seg53/61/101 to 2·10⁶: 0 hits; LB(2003)=4259 new.
+  Seed: B1(pmax) emergence A≤pmax verified all tested families (ThmE-div conditional: block
+  hyps+δ_G≥¼+Mertens). Joint (chain j=2)∨MID-top+ adopted; NEW j=3 failure two-isolated
+  seg29∪{7867,5000011} rescued by MID-top+ at X*=4.8·10¹² (×31 margin).
+- W5 #06 (q-prime cells, INTEGRATED `lean/Erdos470/L42Cells.lean`, build 3149): cell (i)
+  a=2,ω≥4,m=4 subcases CLOSED: pmin=5 (absolute deficit Σδ≤1/125+(2/25)(47/403)) and
+  pmin=7,q∈{11,13,17} matched method. script rerun PASS. Remaining: m≥10; m=4 pmin=7 q≥19;
+  m=4 pmin≥11; (ii) a≥3ω≥3 untouched; (iii) only (7,4)e≥4a≥5.
+- W5 #03 (margin1, INTEGRATED `lean/Erdos470/Margin1.lean`, build 3149): margin1 proved
+  q≤1049 (exact-cross knapsack, interval search 0 ambiguous to 1049) + full-pmin q>97
+  (Lemma S/T smooth-pair/tail bounds); K=0 unconditional (Lean); 1≤K<pmin failure ⟺
+  d(M)∈{1,2}∧M=q+2-ish characterizations (Lean). **margin47**: Ψ'_M(q−1)≥q+47 unconditional
+  41≤q≤1049 + full-pmin >997; failures only q<41 patterns (batch-exempt). Residual (R1**):
+  α_{pmin}≤t_{pmin}−1 ∧ ⌊M/q⌋≥pmin. Closes Rmid71 BASE e₀<2q (not e=M: needs R2-top71).
+
+- W5 #04 (Rmid JUMP-A1/block, INTEGRATED `lean/Erdos470/JumpA1.lean`, build 3151):
+  (R2) top case CLOSED in needed form: direct-top qΨ'_M(⌊M/q⌋)≥d(M)−24 proved (complement
+  identity + γδ≤I(co) gap analysis; scan min margin 225 at (135,7)); wave-4 top JUMP form
+  unnecessary (Rmid range e<M). **A1⇒top FALSE** (623 admissible non-top; minimal
+  M=9561123=3²·11·13·17·19·23,q=29,pair (M/9,M/3), margin +12162147) — residual = non-top A1
+  with extras. (R3) canonical JUMP form FALSE (Lean counterexample σ(A)=2A−1,ℓ=4A−3,q=4A−1,
+  R=ℓ², fails by 4A²−11A−18; direct bound holds) — correct residual direct-at-R (Lean
+  rmid_canonical_direct, Psi_ge_sigma_mul_Psi_div; proved R=p²,p^α; general R/C = gap ineq
+  at threshold R/(Aq) resp Cp/q).
+- WAVE-5 FREEZE (2026-12-26): build 3151 jobs, 44 modules, exactly 10 sorry.
+  Wave-6 targets: (i) centre B1-route: MID-top+/partial-level bridge for j=2,3 failures,
+  seed emergence general proof, ht→LB(pmin) restatement + freak existence; (ii) T2a proofs:
+  (Rmax71) Ψ'≥2D+47 under pmax≤23 (71-version of wave-4 closure — NOT implied by 24-grace),
+  (Rmid71 incl e=M; needs R2-top71), Base47/margin47 (margin47 done 41≤q≤1049+full-pmin);
+  (iii) Rmid residuals R1**/non-top-A1/direct-at-R general; (iv) q-prime remaining cells;
+  (v) tiny per-leaf lemmas (T5/T6/T7/T0a) + Assembly.lean hypothesis discharge;
+  (vi) Lean debt: Rmax cap-276 enumeration + wave4 case assembly formalization.
+
+## Wave-4 log (2026-12-26, continuation)
+
+- W4 #04 (Rmid residuals, INTEGRATED `lean/Erdos470/RmidResid.lean`, build 3037): (R1) margin1
+  failure ⇒ Σ_{p|M}p≤q, σ(p^j)≤q+1 ∀pp<q (Lean); margin1 proved all admissible q≤97 (exact-cross
+  knapsack); residual q>97 ω≥3 crossing (large-q failure forces d(M)=1). (R2) JUMP-A1: top case
+  reduces (Lean canonical identity) to qΨ'_M(⌊M/(bq)⌋)≥d(M)−24 + A1⇒top classification.
+  (R3) block decomposition + self-similarity Lean-proved; dichotomy: σ-cap failure + admissibility
+  + p>2A+2 ⇒ d(A)=1 (odd almost-perfect); 0 admissible A>1 hard instances in scans.
+- WAVE-4 FREEZE (2026-12-26): build 3037 jobs, 36 modules, exactly 10 sorry (unchanged set).
+  (R_max) closed at math level (relaxation+lift Lean debt remains). Centre: divisor-batch B1
+  route + MID-chain residual + freak/BND (t≥LB(pmin) restatement candidate). q-prime cells left:
+  a=1 balanced ω≥4 + β≥7 m>100; a=2 ω≥4; a≥3 ω≥3; (7,4)e≥4a≥5. Rmid (R1)(R2)(R3) residuals
+  above. T4-tiny*/d1top leaves. Assembly/tiny T2/T5–T8/T0 untouched this wave.
+- W4 skeptic #08 (coordinator rerun of 477 script PASS; certificates in outputs): centre
+  falsification NONE — segment freak hunt 87 cores/118,198 pairs t∈[88,300] 0 hits; sparse
+  directive hunt 16,804 P-values t∈[88,40000) 0 candidates; F1/F2003 recomputed w/ divisor
+  batch at q_max (holes match #01 exactly; t_q0<0 T4 leaf confirmed). NEW universal floor
+  LB(pmin): 88 (≤31), 94 (≥37), 227 (≥101), 2230 (≥1009) — flat ht:88 understates except
+  pmin≤31 (wave-5 restatement candidate t≥LB(pmin)). (R_max) residual empty to 10¹² (49,832 D,
+  relaxed ≥30, suffix-base prune cross-validated). (4,7,7): 310,598 cores ≤10⁶, α≥2 0 hits.
+- W4 #03 ((R_max) residual cell, math; scripts coordinator-rerun PASS): residual cell closed
+  analytically for D>10⁸ modulo wave-2 relaxation + wave-3 lift (prior verified inputs, math):
+  σ(D) is σ of D itself (δ=σ(D)−2D≤5); step-cost μ=c/(Dx)>2 except adding-3 step-0
+  (μ=9(I−1), closed by I=57/50 split + Padé log bounds). Combined with lift theorem +
+  D≤10⁸ relaxed slack≥30 computation, **no (R_max) cell remains** (math-level; Lean
+  formalization of relaxation+lift still outstanding). Residual D≤10¹⁶ characterised:
+  all δ≤−16254 (closest D=364508991), 0 near-perfect; relaxed slack ≥119196 certified there.
+- W4 #02 (Ψ*-middle, math+scripts coordinator-rerun PASS): restated for divisor batch B1(X)
+  (tail=0 outside B1, Ψ-alone proves (G) there; top scales k'=ω−1,ω absorbed under MID-top
+  ΣB1−2A+2≥P₂^max). Mirror ⟺ exact MID-scale T(y)≤2−2/y−(d+2A−1)/M; H-chain failure at j ⟺
+  thresh-1 failure at co-scale k'=ω−j: e_{k'}Q_{k'−1}≥1+(2A−1)/P^max (exact identity).
+  Residual named **MID-chain** (k'∈[κ−1,ω−2]) — wave-5 target. Verified seg29/seg53 all
+  scales; F1/F2003 satisfy MID-chain via #01 AM–GM; crude C(cnt,r)/X^r insufficient.
+- W4 #01 (sparse centre, INTEGRATED math+`lean/Erdos470/Mirror.lean`, build 3036): corrected
+  centre HOLDS on sparse families (no refutation; coordinator rerun of sparse script PASS):
+  F1/F2003 proved with A=10362/33010 via divisor batch B1={d≤10⁷} (holes ≤10⁶ force
+  A≥2087/4090); size A≤dq,t ∀E-branch q; at q_next>pmax both maximal families have t<0
+  (T4 leaf, outside corrected statement). Ψ* sparse failure = prime-batch artefact
+  (completion-low fills holes to 20714). New: Bridge Lemma (partial pairs), Chain Lemma
+  E_j≥C(ω,j)G^j (AM–GM; margins ≥1.91/4.56, exact 6.96 at j=ω−2), mirror theorem in Lean
+  (`psiStarGrowth_iff_mul_gFun`: (G) at D ⟺ Mg(M/D)≥d+2A−1−tail_B(D)). Residual: H-chain
+  failure = exact middle; 10007-completion not certified.
+- W4 #06 (q-prime a≥2, INTEGRATED `lean/Erdos470/L42Next.lean`, build 3036): **a=4,ω(n)=2
+  CLOSED completely**; uniform a≥4,ω=2 reduced to (7,m=4),e≥4,a≥5 (+a=4 closed there too).
+  General-a t-equation t·B=R + monotonicity of T=R/B (Lean, axioms ok; script rerun PASS).
+  Remaining W-D: a=1 balanced ω≥4; a=2 ω≥4; a≥3 ω≥3; (7,4) e≥4 a≥5.
+- W4 #05 (q-prime a=1 balanced, INTEGRATED `lean/Erdos470/L42A1Bal.lean`, build 3034):
+  (4,7,7) ω=2 excluded unconditionally (sign classification + signed-divisor check, 0 hits);
+  β∈{1,5} ω=3 excluded unconditionally (extends BetaA1 ω≤2; coordinator rerun PASS);
+  strip iteration barrier shown by explicit example (δ(77)=81,δ(1771)=327,k=−246).
+  Remaining a=1: (4,7,7)/β∈{1,5} balanced ω≥4 (cores>3·10⁸), β≥7 m>100.
+- W4 #07 (T4 leaves, INTEGRATED `lean/Erdos470/T4Leaves.lean`, build 3033): T4-tiny* reduced —
+  `gcd_eq_one_of_small_residue` (r<29⇒gcd=1), `tiny_char_lt_sixty` (even E<60 representable
+  ⟺ (E−1)∣M; good E∈{30,32,38,42,44,48,54}, 22 bad E = pair-non-existence); 71,884-pair exact
+  search 0 hits (coordinator rerun PASS). d1top corrected: divisor version (D) unrestricted vs
+  prime version (P) needs pmin≥29 (j=4⟺3∣M, j=6⟺5∣M in Lean); only ℓ=3 excludes (j≡2 mod3).
+  Support forcing: 3∤M⇒ω≥7; abundancy forces no small prime. Axioms ok.
+- W4 #09 (Lean, INTEGRATED `lean/Erdos470/BatchCentre.lean`, build 3032): divisor-batch centre
+  v2 — ThmR PsiStar was already batch-general; added W-form/fit-form
+  `centre_of_divisorBatch_and_growth`, `growth_iff_fit_divisorBatch`, batch monotonicity,
+  `LargeRangeGrowth`/`GrowthBelowThreshold` split + centre corollary, Lemma-3 mirror
+  `psiStarGrowth_of_gFun_coDivisor`, `divisorBatchLE {d|M:d≤X}`. 16 thms axioms ok (rerun).
+  Remaining hyps: (S) batch seed for chosen B, (G) Ψ*_B growth (sparse/middle), (Sz) size.
+
+## Wave-3 log (2026-12-26, continuation)
+
+- W3 #09 (Lean, INTEGRATED `lean/Erdos470/ThmR.lean`, build 3026): Theorem R assembly —
+  `PsiStar M B D = Psi M D + Σ_{s∈B,s≥D}s`, `fit_iff_psiStar` translation to extend_list fit,
+  `interval_of_batch_and_growth`, `centre_of_batch_and_growth` (batch witness A, size hyps),
+  j=2 pairs bound `2e₂=A²−Q`. 16 thms axioms standard-3 (coordinator rerun). Remaining hyps
+  exactly: (S) batch seed, (G/MID) Ψ*-middle, (Sz) size incl. A≤cap−dq (stronger than ht:29≤t).
+
+- W3 #01 (Ψ*-middle math, scripts coordinator-rerun PASS): large range extended D≥M/p₁ →
+  D≥M/μ₁₆ (μ_J=min{f|M:Ω(f)>J}; factor ≥29¹⁶) via Lemma-3 smoothing e_r≥C(19,r)/29^r
+  (bootstrap s>0.6738, exact-checked); prime-mass extension of small range. Remaining middle:
+  D>S_B+P_{<D}−2A+2, D<M/μ₁₆, pairs/j-fold failing; uniform-cap smoothing barrier at r=18.
+- W3 #04 (Rmid BASE/JUMP, INTEGRATED `lean/Erdos470/RmidBase.lean`, build 3028): BASE⟺
+  Ψ'_M(q−1)+qΨ'_M(⌊e₀/q⌋)≥e₀−24; BASE closed for e₀≤2q+26 modulo margin1 Ψ'_M(q−1)≥q+2
+  (margin1 sharp: min 0 at (135,7) — so margin1 as stated is the exact residual (R1));
+  unconditional BASE when ⌊e/q⌋≥2 divides M; JUMP⟺Ψ'_N(s)≥e−24; gcd scaling + reduction to
+  M/g. Residuals: (R1) margin1 prime-power trade-off, (R2) JUMP-A1 (a=1), (R3) block p>2A+2.
+- W3 #02 (seed emergence, INTEGRATED `lean/Erdos470/SeedEmergence.lean`, build 3028):
+  Theorem E: emergence A<3G/2≤4G under explicit block hyps (Hg/Hlayer/Hwidth — discharging
+  for arbitrary admissible support OPEN); interval-merge Lean lemmas (axioms ok). Freak leaf:
+  0 hits in 48 segment cores (16,519 (core,P) pairs, exact); universal A≥88 (87∉Σ ∀pmin≥29,
+  Lemma 3 math) ⇒ centre_hypothesis ht strengthened 29→88 in Regime2.lean. Existence of
+  t∈[88,A*) freak pair over all M remains open.
+
+- W3 #07 (T4 micro-leaves, INTEGRATED `lean/Erdos470/T4Tiny.lean`, build 3029): tiny window
+  E<A ⟺ I−2q/(q+1)<A/(M(q+1)); `gcd_dvd_residue` (tiny ⇒ gcd(M,σM)≤420 for squarefree ≤1
+  witness pair — but gcd=1 admissible pair EXISTS (ω=898), so no contradiction); `tiny_char`
+  (E∈Σ ⟺ E or E−1 prime subset sum), `tiny_E_le_28` (E≤28 never represented);
+  `d1top_equiv` (d=1: representable ⟺ gap j=q−M (or j−1) prime subset sum; NOT equivalent to
+  odd-almost-perfect nonexistence except j≤28 subcase). No tiny counterexample (180 core+q
+  pairs, 0 hits). Axioms ok. Residuals T4-tiny*, d1top j∈{4,6,...,28} mod-3 leaves.
+- W3 skeptic #08 (coordinator rerun EXIT0, certificates in outputs): **seed A≤4Gσ FALSE**
+  (admissible M support {29,101}+segment 1009..582937, ω=47642, Gσ=101, A*>1008 ratio>9.98;
+  band-gap mechanism unbounded); **Ψ*-middle FALSE for sparse-core batches** (slack*−189622
+  at A=1, D=290203=29·10007, Ψ=100582; segment controls pass to 10⁷). Centre route repair
+  needed (wave-4): batch beyond primes / A≤pmax not 4Gσ / segment-density hypothesis is NOT
+  available (segment theorem gives sparse admissible M too). (R_max): relaxed min 42 to 2·10⁶,
+  ≥100 else, no straddle leaf <100. q-prime RE: 4332 cores ≤10⁹ complete m-enum (9.8M) 0 hits.
+  (Rmid) BASE admissible min 31, e₀≥2q rare (15/51072, min 67).
+- W3 #06 (q-prime a≥2, INTEGRATED `lean/Erdos470/L42A2.lean`, build 3030): **a=2,ω(n)=3
+  subcell CLOSED** (756 candidates→109 survivors→m≤2131 bound→23 triples limit class, 16
+  exceptional pairs; exact check script coordinator-rerun PASS, 0 solutions) + (11,17) ω=2
+  stubborn family all a. Lean identities (omega_three_a2_*) axioms ok. Remaining W-D:
+  a=1 ω≥4; a=2 ω≥4; a≥3 ω≥3; a≥4 ω=2 other stubborn families.
+- W3 #03 (R_max large-D): gaps (a)(b)(c) CLOSED as computations+algebra: P_j^trunc≥2−24/(p^j d)
+  all j (235,380 triples, J(pattern)=0); straddle Jlast=−1 (7,616 triples); L<2 ⇒ q<L/(2−L)
+  (Lean `w303_q_lt_of_L_lt_two` appended to Rmax.lean, build 3031; max q-bound 28695);
+  combined lift theorem (some p|D with D/p^{v_p(D)}<12p ⇒ slack≥0); relaxed min ≥30 certified
+  D≤10⁸ (coordinator rerun partial script PASS). Residual: D>10⁸ ∧ σ(D)<2D+6 ∧ d_p≥12p ∀p|D.
+- W3 #05 (q-prime a=1, INTEGRATED `lean/Erdos470/StripBeta.lean`, build 3031): AP route vacuous
+  for β≥7 (m=m₀ forced); correct identity q=(2σ(n)−r)/β. Case-B extinct a=1 ⇒ only (4,7,7)
+  exception (passes mod filters, killed only in searched cores: 3,874,466 cores ≤3·10⁸, 0 hits,
+  e=1∧e≥2; fixed-m≤100 e=1 0 hits). Strip formula β(C)=β(n)+kσ(p^f) (Lean, axioms ok).
+  Remaining: balanced a=1 (all stripped cores >3·10⁸), β≥7 m>100 / e≥2 10≤m≤100 outside
+  cores, β∈{1,5} unconditional ω≥3.
+- WAVE-3 FREEZE: build 3031 jobs, 27 modules, 10 sorry unchanged. Centre route REPAIR needed
+  (sparse Ψ* false, A≤4Gσ false): wave-4 targets = sparse-batch centre reformulation,
+  Ψ*-middle residual (D<M/μ₁₆), R_max residual cell, Rmid (R1)(R2)(R3), q-prime remaining cells,
+  T4-tiny*/d1top mod-3 leaves, assembly/tiny.
+
+Build: `lake build` green, **3025 jobs**, 24 modules in `lean/Erdos470/`. Placeholder scan:
+exactly **10 `sorry`** (Lemma42.lean×6: lemma42, lemma42_re, beta_one, beta_five, r0_large,
+lemma42_a1 — all now q-prime forms; Main.lean×3: tiny_pair_excess (+Odd q), main_lemma,
+no_odd_weird; Regime2.lean×1: centre_hypothesis, E≥M∧t≥29 branch). No new module carries sorry;
+every integrated module axiom-audited (standard 3 only) by coordinator rerun.
+
+Wave-2 chair verdicts (prosecution /tmp/opencode/wave2_01_prosecution.md, coordinator-rerun
+P-A2: min S_trunc = 352/175 > 2 over 2,512,344 triples; skeptic wave2_02_skeptic.md):
+most-reducing single lemma family = Ψ*-growth (BatchSeed+Middle-G) — closes W-C, most of W-E,
+and W-F E≥24 assembly bypassing W-A/W-B there. Believed false: W-C with only ht:29≤t
+(freak leaf t∈[29,A*) construction sketched by prosecution; skeptic concurs plausibly false).
+
+Exact remaining gaps (wave-3 targets, each a named new lemma):
+1. W-A (R_max): large-D sup-I bound (D>200000; prosecution gaps (a) partial sums P_j j≤J,
+   (b) straddle patterns L_lo<2≤L_sup, (c) L<2 bounded-j; P-A2 proved for L_lo≥2,d<12p).
+2. W-B (Rmid): BASE at first divisor ≥q + JUMP consecutive steps (propagation proved).
+3. W-C centre: (E) batch-seed emergence A≤4Gσ after σ-gap, (MID) Ψ*-middle subrange,
+   (BND) t≥A window; ht-only form plausibly false.
+4. W-D q-prime Lemma42_RE: a=1 ω≥4 (β/r0), a=2 ω≥3, a≥3 ω≥3, a≥4 ω=2 stubborn families
+   (mod filters provably insufficient; must use q=2m−1 prime essentially).
+5. W-E/T4: T4-tiny (E<A) + T4-d1top (d=1) modulo interval H.
+6. W-F: assembly T2 ((★_N) via R_max+Rmid+repaired §1.2a) + tiny T5–T8/T0.
+Refuted-and-corrected statements this campaign: (R)@pmin≤23, (Rdef), centre (E<M and t<29
+forms), startup divisibility, B′⇒growth, tied doubling, Tenenbaum localization,
+Lemma42 (q-composite), lemma42_re (m<3 and q-composite), tiny_pair_excess (q=2),
+§1.2a margin, inventoryClaim. Scratch: /tmp/opencode/{debate470.md,swarm470_*,wave2_*}.
+
 ## Method stance
 
 Proof only. No heavy computation and no `native_decide` scaffold may carry a theorem.

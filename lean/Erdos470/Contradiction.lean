@@ -27,6 +27,13 @@ Assume a counterexample exists and take the **first** window divisor `D` at whic
   hypothesis.  (The earlier `ppBelow` form was **false** — counterexample
   `M = 57015 = 3²·5·7·181`, `D = 181`, where `ppBelow = 24 < 157 = D − 24`.)
 
+  **Correction 2026-12-26 (wave-1 swarm #01, exact):** `inventoryClaim` as stated (under
+  `p_min ≤ 23` / residual `25 ≤ D < q`) is **FALSE**: squarefree
+  `M` = product of `3,29,31,…,163`, `q = 167` is admissible but
+  `Ψ'_M(29) = 33 < 34 = 2·29 − 24`.  The conditional theorems below remain proved, but the
+  hypothesis route is vacuous in that regime; the corrected targets are `(R_max)`
+  (`p_max ≤ 23`) and the deferred-divisor assembly `(Rmid)/(Rdef)` (see `PROOF_STATUS.md` C5).
+
 `star_of_inventory` + `no_BadFirst_of_inventory` assemble the contradiction;
 `inv_warm_dvd3` proves the first unconditional slice of the inventory claim
 (`3 ∣ M`, `D = p ≤ 27`).  Everything here is proved with **0 `sorry`**; the open

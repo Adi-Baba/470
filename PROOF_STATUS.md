@@ -605,6 +605,35 @@ For `3 | M`, `M = 3^a n`, `3 ∤ n`: no solution of `mσ(M) = (2m−1)M + r`, `r
 > with `ω = 5`.  Hence "Lemma 4.2 is proved for `3 | M`" is withdrawn; index bounds constrain
 > which small primes divide `n`, never `ω(n)`.
 
+> **(C5) (R)/(★) under `p_min ≤ 23` is FALSE (wave-1 swarm, agent #01; coordinator-rerun exact).**
+> Squarefree `M` = product of `3,29,31,…,163`, `q = 167`: admissible
+> (`I(M) = 1.9951045… < 2`, `d(q+1) < 2M`), but divisors `≤ 29` of `M` are `{1,3,29}`, so
+> `Ψ'_M(29) = 33 < 34 = 2·29 − 24`, `slack = −1`.  Second family `{3,5,101,…,317}`, `q = 331`:
+> slack `−53` at `D = 101`.  Certificates: `/tmp/opencode/verify470_counterex.py`,
+> `verify470_counterex2.py` (exact integer arithmetic).  Consequences: `(R)` as stated in §1.2d/1.3
+> and `inventoryClaim` (`Contradiction.lean`) are false under `p_min ≤ 23` alone; the
+> `p_max ≤ 23` restriction (Prop A, C2) plus a deferred-divisor assembly (`(Rmid)`/`(Rdef)`,
+> wave-1 #01 §8) is the corrected target.  Also §1.2a's printed margin `qM/3` is false
+> (`M=135,q=7`: margin `2`); `h_N(qe)<0` itself is numerically intact.  The Lean equivalences
+> in `Slack.lean` ((★)⟺(R)) are unaffected — both sides fail together on the counterexample.
+> **Addendum (wave-1 #02, coordinator-verified):** the deferral inequality `(Rdef)` of #01 §8.3
+> is **FALSE in general** (min `margin+24−deferred = −744` at `(M,q,e)=(449295,1153,3)`;
+> `−18` already at least-admissible `q`: `(1247103,23,9)`), so deferral does not eliminate
+> `(Rmid)`.  `(Rmid)` itself holds in all tested ranges (min `31` over 2,018,058 exhaustive
+> instances) and `(R_max)` (`p_max≤23`) has no counterexample (exhaustive `M<5·10⁶`, min slack
+> 18; DFS `M≤10¹⁸`, min composite-`D≥33` slack 48).  §1.2a conclusion `h_N(qe)<0` holds with
+> tested margin `≥2` (minimum attained, e.g. `M=135,q=7`).
+
+> **(C6) Corrected Lemma 4.2 (`3∣M`, `Even d`, `m≥3`) is still FALSE without primality of
+> `2m−1` (wave-1 swarm #08; exact).**  `M = 3²·5²·11²·245023 = 6670751175`, `σ = 13133041376`,
+> `d = 208460974` (even), `m = 32`, `r = 7`: `M = 32d + 7`, `ω(M) = 4`, all corrected hypotheses
+> hold incl. `3 ∤ m·d`, but `2m−1 = 63` composite.  In the application `m = (q+1)/2` with `q`
+> prime, so Lean `lemma42`/`lemma42_re`/`lemma42_a1` now carry `hq : (2m−1).Prime`; the
+> **q-prime variant** (the one actually invoked downstream, `18 §5`) remains open, and any
+> proof must use primality of `2m−1` essentially (the mod filters of `20 §6` hold on the
+> counterexample too).  Exhaustive `M ≤ 10⁹`: 0 target hits; `r0_large`/`beta_*` verified
+> `n ≤ 10⁹` (0 hits, smallest `3∤r0` is 25) — finite evidence only.
+
 ## 3. OPEN
 
 ### (A) The tiny-excess regime `E ≤ 23`

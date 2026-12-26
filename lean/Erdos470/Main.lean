@@ -57,8 +57,13 @@ namespace Erdos470
 /-- `18_gap6.md §5`, Theorem 5.1: every tiny pair has excess `6` or `18`.
 
 The oddness and the *tiny* bound `E ≤ 22` are essential: e.g. `M = 4`, `q = 3` has
-`E = 4`, and `M = 135`, `q = 7` has `E = 30`. -/
-theorem tiny_pair_excess (M q : ℕ) (hq : q.Prime) (hqn : ¬ (q ∣ M)) (hM0 : 0 < M)
+`E = 4`, and `M = 135`, `q = 7` has `E = 30`.
+
+**Correction 2026-12-26 (wave-2 skeptic chair, exact):** oddness of `q` is also essential —
+`M = 15, q = 2` satisfies every other hypothesis (`σ = 24, d = 6, 4/3 < I < 2`) but
+`E = 12 ∉ {6, 18}` (in fact `M = 3p, q = 2` gives `E = 12` generally).  In the application
+`N` odd forces `q` odd; hypothesis `hqodd` added. -/
+theorem tiny_pair_excess (M q : ℕ) (hq : q.Prime) (hqodd : Odd q) (hqn : ¬ (q ∣ M)) (hM0 : 0 < M)
     (hM : Odd M) (hM1 : M ≠ 1) (hdef : 0 < deficiency M)
     (hIlo : (2 * q : ℚ) / (q + 1) < I M) (hIhi : I M < 2)
     (hE0 : 0 ≤ 2 * M - (q + 1) * deficiency M)

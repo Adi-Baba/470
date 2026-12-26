@@ -159,18 +159,40 @@ Everything but the last hypotheses is proved; `centre_hypothesis` is the arithme
 Regime II and is the *only* `sorry` of this module.
 -/
 
-/-- **The arithmetic heart of Regime II (OPEN).**  For `M > 1` odd and deficient, with
-`p_min(M) ≥ 29` and `I(M) > 2 − 2/(p_max(M)+1)` (equivalently: `M` is admissible for some prime
-`q > p_max(M)`), the subset sums of the proper divisors of `M` contain a centre interval
+/-- **The arithmetic heart of Regime II (OPEN, `E ≥ M` branch).**  For `M > 1` odd and
+deficient, with `p_min(M) ≥ 29`, `I(M) > 2 − 2/(p_max(M)+1)` (equivalently: `M` is admissible
+for some prime `q > p_max(M)`), and `d·q ≤ cap M` (equivalently `E(Mq) ≥ M`, the complement
+trick range), the subset sums of the proper divisors of `M` contain a centre interval
 `[A, cap M − A]` for some `A` with `A ≤ d·q` and `A ≤ cap M − d·q`.
 
 The index hypothesis forces `M` to have very many distinct prime factors — enough for the
 complete-sequence condition `a m + a i₀ ≤ 1 + ∑_{j<m} a j` of `Sumset.complete` to start — which
 is the Regime-II analogue of the divisor-density lemma (R) of Regime I.  Unlike Regime I a
-*uniformly small* `A` is not expected; `A ≈ p_min(M)²` suffices in all tested cases. -/
+*uniformly small* `A` is not expected; `A ≈ p_min(M)²` suffices in all tested cases.
+
+**Correction (wave-1 swarm, `reduction.md` §5):** the `d·q ≤ cap M` hypothesis is essential.
+Without it the statement is FALSE: the squarefree product of 353 primes `≥ 29` (largest
+`2971`) with `q = 2999` satisfies `2q/(q+1) < I(M) < 2 − 1/(q+1) < 2` (exact rational check),
+so `d·q > cap M`, but then `A ≤ cap M − d·q = 0` in `ℕ` forces `A = 0`, while
+`2 ∉ Σ(M.properDivisors)` (proper divisors are `1` and `≥ 29`).  The `E(Mq) < M` leaf is a
+separate open target (reduction target T4), not part of this statement.
+
+**Correction 2 (2026-12-26, wave-1 #04, compiled `centre_A_ge_29` in
+`CentreNecessity.lean`):** even on the `E ≥ M` branch, `cap M − d·q ≥ 29` is necessary: any
+valid `A` satisfies `A ≥ 29` (subset sums of the proper divisors below `29` are only `0, 1`),
+so `cap M − d·q < 29` (the `|t| < A` leaf, `t = cap M − d·q`) admits no witness.  Hypothesis
+`ht` added; that leaf belongs with T4/tiny.
+
+**Correction 3 (2026-12-26, wave-3 #02):** `ht` strengthened to `88 ≤ cap M − d·q`: universally
+for `p_min(M) ≥ 29`, `87 ∉ Σ(M.properDivisors)` (subset sums `< 88` are `0, 1` and `1 + p`,
+`p + p'` with distinct prime divisors — `87` unattainable; math proof in
+`wave3_02_seed.md` Lemma 3), so any witness has `A ≥ 88`.  The `t < 88` leaf is part of the
+open boundary window (freak-leaf existence over all admissible `M` open; 0 hits in 48-core
+search). -/
 theorem centre_hypothesis (M q : ℕ) (hM1 : 1 < M) (hM : Odd M)
     (hd : 0 < deficiency M) (hmin : ∀ p, p.Prime → p ∣ M → 29 ≤ p) (hq : q.Prime)
-    (hadm : (2 * q : ℚ) / (q + 1) < I M) :
+    (hadm : (2 * q : ℚ) / (q + 1) < I M) (hE : dnat M * q ≤ cap M)
+    (ht : 88 ≤ cap M - dnat M * q) :
     ∃ A : ℕ, Set.Icc A (cap M - A) ⊆ Sumset M.properDivisors ∧
       A ≤ dnat M * q ∧ A ≤ cap M - dnat M * q := by
   sorry

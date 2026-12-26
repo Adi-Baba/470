@@ -123,9 +123,16 @@ The `3 ∣ M` and `Even (deficiency M)` hypotheses are essential: without them t
 statement embeds the open odd-almost-perfect problem (see
 `lemma42_unrestricted_forbids_odd_almost_perfect`).  The `ω ≤ 3` sub-case is proved in
 `19_lemma42b.md §5.2–§5.5`; the `ω ≥ 4` sub-case is the genuine open Diophantine core
-(`20_lemma42_omega4.md §6`). -/
+(`20_lemma42_omega4.md §6`).
+
+**Correction 2026-12-26 (wave-1 swarm #08, exact):** primality of `2m − 1` is also essential.
+Counterexample to the previous form: `M = 3²·5²·11²·245023 = 6670751175`, `σ(M) = 13133041376`,
+`d = 208460974` (even), `m = 32`, `r = 7`: `M = 32d + 7`, `ω(M) = 4`, but `2m − 1 = 63` is
+composite.  In the application `m = (q+1)/2` with `q` prime (`Defs.lean` docstring), so the
+hypothesis `hq : (2m − 1).Prime` is added; the q-prime variant remains open. -/
 theorem lemma42 {M r m : ℕ} (h : QuasiMiss M r m) (hM : Odd M)
-    (hM3 : (3 : ℕ) ∣ M) (hm : 3 ≤ m) (hde : Even (deficiency M)) :
+    (hM3 : (3 : ℕ) ∣ M) (hm : 3 ≤ m) (hde : Even (deficiency M))
+    (hq : Nat.Prime (2 * m - 1)) :
     r ≠ 5 ∧ r ≠ 7 ∧ r ≠ 11 := by
   sorry
 
@@ -139,8 +146,19 @@ non-square core.  Without them the statement embeds the open odd-almost-perfect 
 (`20_lemma42_omega4.md §1`).
 
 The oddness hypothesis cannot be dropped: `M = 4`, `d = 1`, `m = 4`, `r = 0`
-satisfies the quasi-miss equation with `3 ∤ m` and `3 ∤ d`. -/
-theorem lemma42_re {M r m : ℕ} (h : QuasiMiss M r m) (hm : 0 < m) (hdef : 0 ≤ deficiency M)
+satisfies the quasi-miss equation with `3 ∤ m` and `3 ∤ d`.
+
+**Correction 2026-12-26 (wave-1 swarm #07, exact):** the bound `3 ≤ m` is also essential —
+as previously stated (only `0 < m`) the lemma is FALSE: `M = 21, m = 1, r = 11`
+(`σ = 32, d = 10`) and `M = 1971 = 3³·73, m = 2, r = 7` (`σ = 2960, d = 982`) both satisfy
+`3 ∤ m·d` with `r < 13`.  The hypothesis `hm3` below repairs that issue.
+
+**Correction 2026-12-26 (wave-1 swarm #08, exact):** primality of `2m − 1` is essential too:
+`M = 3²·5²·11²·245023`, `m = 32`, `r = 7` satisfies every other hypothesis (incl. `3 ∤ m·d`,
+`3 ≤ m`) with `r < 13`, but `2m − 1 = 63` is composite.  Hypothesis `hq` added; in the
+application `2m − 1 = q` is prime by construction. -/
+theorem lemma42_re {M r m : ℕ} (h : QuasiMiss M r m) (hm : 0 < m) (hm3 : 3 ≤ m)
+    (hq : Nat.Prime (2 * m - 1)) (hdef : 0 ≤ deficiency M)
     (hM : Odd M) (hM3 : (3 : ℕ) ∣ M) (hde : Even (deficiency M)) (h1 : ¬ ((3 : ℕ) ∣ m))
     (h2 : ¬ ((3 : ℕ) ∣ Int.toNat (deficiency M))) : 13 ≤ r := by
   sorry
@@ -181,8 +199,14 @@ theorem r0_large {n : ℕ} (hn : ¬ (3 ∣ n)) (hβ : 7 ≤ beta n) (hn0 : 0 < n
 
 No parity hypothesis is needed here: `deficiency (3n) = 2·beta n` (`a1_deficiency`) is
 automatically *even*, and `3 ∤ n` makes `v₃(M) = 1` odd, so `M = 3n` is never a square.
-Thus this case has no odd-almost-perfect branch, and the `m ≥ 3` form is honest. -/
-theorem lemma42_a1 {n r m : ℕ} (h : QuasiMiss (3 * n) r m) (hm : 3 ≤ m) (hn : ¬ (3 ∣ n)) :
+Thus this case has no odd-almost-perfect branch, and the `m ≥ 3` form is honest.
+
+**Correction 2026-12-26 (wave-1 swarm #08):** hypothesis `hq : (2m − 1).Prime` added to match
+the application (`m = (q+1)/2`, `q` prime) and the corrected `lemma42`/`lemma42_re` above.
+No `a₁ = 1` counterexample is known (β-scans to `10⁹` clean), but the q-prime hypothesis is
+what downstream tiny-pair arguments actually have. -/
+theorem lemma42_a1 {n r m : ℕ} (h : QuasiMiss (3 * n) r m) (hm : 3 ≤ m) (hn : ¬ (3 ∣ n))
+    (hq : Nat.Prime (2 * m - 1)) :
     r ≠ 5 ∧ r ≠ 7 ∧ r ≠ 11 := by
   sorry
 
