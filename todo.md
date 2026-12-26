@@ -607,6 +607,16 @@ No other sublemma is outstanding; every statement in `PROOF_STATUS.md` maps to o
   axioms ok), mod-strip s∣16σ(C)−7, s≤16σ(C)−7 ∀three largest prime powers, fixed-prime-tuple
   exponent theorem + exact solver (0 solutions in window tuples ≤61). Load discipline kept
   (only sub-second probes until load<3.5).
+- W11 #04 (GrowthM assembly, INTEGRATED `lean/Erdos470/GrowthM2.lean`, build 8744): below-q
+  GrowthM DISCHARGED from 4 corrected Props (w8F1/w8F2/w9LiftCorr/w9StepCorr) + admissibility
+  + Base47′ mass (w11_growthM_below_q_of_T2a; D≤47 batch mass, 47<D<q via
+  w9_Rmax71_forall_corr + slack_ge_iff_Psi_ge). Large range q≤D<M: NOT implied by Rmid71*
+  (qΨ' term double-counted in w904 decomp) — residual hlargeSlack (Ψ′-alone/direct71 form)
+  via new explicit hyps w112Direct71Large (>1081 incl >1e8 gap, wave8#01 form) +
+  w112Direct71Cap (T0, q≤D≤1081; Cap276 needs D<q). Exceptional A=27/26: slack71 short by
+  2A−48, transfer w11_slackM_below_q_of_slackMq (Fit77/75 ⟹ exc slack). Full assembly
+  w11_growthM_of_T2a_direct + w11_growthN_of_T2a_direct plug into w904 verbatim. Caught at
+  compile: generalised Ψ′ hyp needs 2D+2A≤Ψ′+1 (D+2A form short by D). 12 thms axioms ok.
 - W11 #02 (residue-skewed seed, math; Lean UNCOMPILED parse error Σ binder): residue skew does
   NOT obstruct emergence via mixed-k union coverage; singleton σ-gap segment is exact boundary.
   Lemma U (union over k gaps≤Δ* unconditional via exists_kSum_Ioc; level gaps≤G pairing,
