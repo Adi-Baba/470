@@ -768,6 +768,13 @@ No other sublemma is outstanding; every statement in `PROOF_STATUS.md` maps to o
   Headline `w16_w8FitExc` modulo exactly 5 sub-Props (ExactSumLift, MidCheckerA/B,
   StepDataExistence, Delta1SquareExclusion, DeltaWindow). Phase-4 relaunched (DeltaWindow
   vacuity via Ihi<2 first).
+- **H2 phase 4 DONE** (INTEGRATED `lean/Erdos470/StepCost53c.lean`, build 8768, commit 248425c):
+  DeltaWindow q∤D vacuity PROVED in Lean (I(D)≤I(M)<2 monotonicity — Ihi shortcut invalid
+  since I(Mq) can exceed 2); q∣D → `w17DeltaWindowQ` (python γ⁺ grid 512 combos: zero hits
+  D>10⁸, sole small hit D′=1683 E=18 ⇒ D≤10⁸ part belongs to MidChecker). μ certificates (15)
+  compiled; Δ=1 slack≥23 proved; ExactSum σ≥2D+53 case proved → `w17ExactSumLiftSmallSigma`;
+  Mid frontier lemma proved (τ-sum bounds βa 85.7M/βb 600M, evaluation paused).
+  Headline modulo 6 sub-Props. Phase-5 relaunched.
 - W14 #04/StepCostFit (compiled EXIT0 agent-side, H2-queue): assembly modulo single residual
   `w14StepCostResidual` (6 components/pattern) via integrated core route; D≤276 incl q∣D
   kernel-decided; KEY FINDING single-cofactor lift base FALSE (15≪75 at D=539; fails
