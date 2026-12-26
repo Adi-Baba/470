@@ -562,6 +562,35 @@ No other sublemma is outstanding; every statement in `PROOF_STATUS.md` maps to o
   m≥10/pmin≥11, a≥3ω≥3, (7,4)f≥2); tiny PRES tails + T7 tails + PRES-t; Lean F1/F2 discharge
   (cap-trichotomy finite checks formalization) + Final ledger reduction H1-H11.
 
+## Wave-9 log (2026-12-26, continuation)
+
+- W9 #02 (Adaptive Top, INTEGRATED `lean/Erdos470/AdaptiveTop.lean`, build 8734): circularity
+  resolved — mass condition ΣB1(X₀)≥X_top+2A−1 retired (false at emergence by ~35 orders,
+  m=4); fit on (P₂^max(C),X_top] from core term alone Ψ_M(D)≥E_k(C)+E_{k−1}(C)≥D+2A−1,
+  k∈[2,|C|−2]; Theorem P: seed@X₀+(C)chain-valid+(Hmass)(H-Acap)(H-Σ)(H-E2jump)(H-corebig)
+  ⟹ seed@X_top=P_{m+2}^max same A; H-top_{m+3} by level mass; chain≥m+3 inheritance.
+  (H-corebig) necessary: failure forces d(C)<4 (σ-gap/GEND regime). Lean 6 thms axioms ok;
+  scripts rerun PASS (seg29 m=0–4, seg53 m=2 corebig ratio 2^4572).
+- W9 #04 (GrowthN/BoundaryN, INTEGRATED `lean/Erdos470/GrowthN.lean`, build 8734): GrowthN
+  PROVED modulo GrowthM+overlap+top: Ψ*_N(D)=Ψ*_M(D)+qΨ*_M(⌈D/q⌉) exact decomposition
+  (Lean w904_growthN_of_growthM); D=M remains ceil-growth (TopJ-at-cutoff; 0 failures/748
+  pairs min slack 101). Correction: SeedN A_N=(q+1)A_M not A_M. BoundaryN reduced: centre-M
+  closes E∈[A,capM−A]; residual PB1/PB2/PB3small/PBw small values + mixed E>capM+q
+  (δ(q−1)<A(q+1)−2q); capM<E<q impossible (proved). 109 hunt cases all centre-closed.
+- W9 #01 (Hseg-tiny, INTEGRATED `lean/Erdos470/KsumStep.lean`, build 8734): **(Hseg-tiny) as
+  stated FALSE whole-range** (Δ^(k)=4–22>2 at k=8..16 every dense segment; 0/2024 exhaustive
+  segments whole-range 2-dense). Correct form MIDDLE 2-density verified exhaustively
+  (central-50% gaps≤2, all k=8..16, 2024+627 segments 0 failures; edge gaps>2 only, trim≤152).
+  Trimmed emergence completed post-gap families (symmetric trim≤36, s₀′≤11G margins 737@1009,
+  9495@10007). δ_G<1/4 closed via segment-extremal S_pre≥2327+Δ_cl≤154 sieve<10⁷. Lean
+  exists_succ_swap (axioms ok). Residuals (Hseg-mid∞) G>20000, (Hpre-int) non-initial pre.
+  NOTE: KsumStep imports full Mathlib (jobs inflated 3179→8733, artifact only).
+- W9 #05 (q-prime a=1, INTEGRATED `lean/Erdos470/TwoPrime.lean`, build 8734): ω=8 (7,13)
+  obstruction node CLOSED exactly (two-prime strip identity Lean; D₀ divisor check 0
+  completions, coordinator rerun PASS). Template E closed: exactly-two-squares ω=4,5,6
+  (31 patterns DFS 0 solutions). Residuals: rest of (7,13) branch (163896 core6 nodes float
+  explorer only), ω≥9, two-squares ω=7 node, exponent≥3/≥4, ≥3 nonsquare primes, β≥7.
+
 ## Wave-7 log (2026-12-26, continuation; checkpoint 805be3b)
 
 - W7 #04 (MID-chain J, INTEGRATED `lean/Erdos470/TopJ.lean`, build 3161): **j=4 failure
