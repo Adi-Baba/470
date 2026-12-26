@@ -598,6 +598,15 @@ No other sublemma is outstanding; every statement in `PROOF_STATUS.md` maps to o
 
 ## Wave-11 log (2026-12-26, continuation; compute discipline: ≤1 heavy core, persistent scratch)
 
+- W11 #02 (residue-skewed seed, math; Lean UNCOMPILED parse error Σ binder): residue skew does
+  NOT obstruct emergence via mixed-k union coverage; singleton σ-gap segment is exact boundary.
+  Lemma U (union over k gaps≤Δ* unconditional via exists_kSum_Ioc; level gaps≤G pairing,
+  ≤G−k(H−G)+Δ_Ck²); Theorem A′ (shift-chain emergence Anew=A0+m_{k0}≤pmax under datum
+  Δ*≤L0+1+size; corollaries A1 k0=1 σ(U) close G, A2 overlap regime); Theorem B (mass
+  propagation to B1(pmax), t≥4 suffices; narrow B1(H)=S⊎C exact); Theorem C (singleton
+  {H>σ(U)+1}: gap⇒A*>pmax counterexample under weak admissibility, intended q>pmax forces
+  d_U=1 by GEND ⇒ reduces to odd-almost-perfect). Residuals: Hpre-scale (W11#03), Δ*≤L0+1 in
+  AP datum, per-family size A0+s0≤pmax. Lean glue uncompiled (Σ token parse error line34).
 - W11 #03 (Hpre-scale, math+exact DP coordinator-rerun PASS): θ=0.389 is ABSOLUTE reciprocal
   mass from 29 (fraction reading impossible: ΣP≤960<2152); wave10 §C b≈θΣS formulas invalid.
   ℓ=2152 resolved: S={1}∪primes≤151 (divisor prefix), centred [88,2240], b−a=2152 (primes-only
