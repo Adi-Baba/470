@@ -754,6 +754,13 @@ No other sublemma is outstanding; every statement in `PROOF_STATUS.md` maps to o
   full evaluation ≈25h kernel (>24h, chunked-certificate plan ≤25k-node chunks in md §7;
   w13GenB generator (a) recommended over literal list). Residual = one Bool
   `w14CheckGen' 100000000 = true` — PAUSED under no-expensive-computation directive.
+- **H2 phase 1 DONE** (INTEGRATED `lean/Erdos470/StepCost53.lean`, build 8766, commit aaa63e3):
+  `w15_excess_betaA/B` proved unconditionally (γ⁺ face-gap → caps → 64-tuple kernel grid;
+  coordinator EXIT0 + axioms standard-3 ×9). Slack modulo decomposed residual
+  `w15ResidualDecomp` (adopted over lumped w15SlackResidual — single-cofactor antecedent
+  false): exact-sum trio + assembly proved; Δ≤0 partial (slack≥24−Δ_G), Δ=1⇒all-even
+  valuations proved. OPEN in decomp: mid (276<D≤10⁸) clause, StepData existence core,
+  Δ=1 square exclusion, full Δ≤0 77/75. Phase-3 attack relaunched.
 - W14 #04/StepCostFit (compiled EXIT0 agent-side, H2-queue): assembly modulo single residual
   `w14StepCostResidual` (6 components/pattern) via integrated core route; D≤276 incl q∣D
   kernel-decided; KEY FINDING single-cofactor lift base FALSE (15≪75 at D=539; fails
