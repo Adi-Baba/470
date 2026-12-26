@@ -36,6 +36,9 @@ import Erdos470.Base47Prime
 import Erdos470.GendHseg
 import Erdos470.Strip4477
 import Erdos470.Pres4
+import Erdos470.AdaptiveTop
+import Erdos470.GrowthN
+import Erdos470.KsumStep
 import Erdos470.Regime1Base
 import Erdos470.Lifting
 import Erdos470.Slack
