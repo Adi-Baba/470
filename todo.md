@@ -580,6 +580,22 @@ No other sublemma is outstanding; every statement in `PROOF_STATUS.md` maps to o
   fixed-ω=5 generation + uniform ω≥6 tail); (C) gcdCK=2·gcd(σ(3^a),q)∈{2,2q} under 3∤m,
   no a-bound yet.
 
+- W10 #01 (PRES ω=5 strip finish, math+computation snapshot 23:04): rem1 Bx solver COMPLETE
+  both kinds (pres6 93 units/488536 checks, pres18 92/486493, 0 hits/anomalies; validated vs
+  brute + 300-case algebra selftest). Residual: 3 rem≥2 Bx branches/kind ((3,7,13,19) units
+  154/169/208, Σπ(Qx)~1–2.4×10⁸ — rem2 solver strip-termination flaw caught+documented, NOT
+  claimed; bounded-scan coverage only). Parallel driver still running background at snapshot
+  (pres6 (3,7,11,29) 82/83 tasks; checkpoints persist in /tmp — RELOCATE to SCRATCH_wave10
+  on resume). ω≥6: exact peel table (pres6 348 states/192 leaves, pres18 138/98, no P1=2
+  resonances, worst Xmax 3830079), leaf solver Ic≤1.99 partial, bounded scan 0 hits.
+- W10 #07-analytic (PRES session pivot): succ-swap proves exactly Δ_C-density (sharp in
+  general); NEW obstruction: fixed-k residue skew (all elements≡a mod ℓ≥3 ⇒ k-sums≡ka ⇒
+  gaps≥ℓ; verified primes≡1(3)≤200,k=8 all sums≡2(3) gap6) — E2-type equidistribution
+  NECESSARY, multiplicity counting alone insufficient. Hseg-mid∞ stands mod E1/E2 (residual:
+  effective constants/G₀ + residue-skewed segments). Hpre-scale reduced: succ-swap gives
+  ℓ(S)≳c(θ)ΣS−Δ_S, hover/budget at θ=0.389 bottleneck = same E1/E2 equidistribution for
+  prefix sums. No elementary closure; obstruction stated exactly. Report in SCRATCH_wave10/.
+
 ## Wave-9 log (2026-12-26, continuation)
 
 - W9 #02 (Adaptive Top, INTEGRATED `lean/Erdos470/AdaptiveTop.lean`, build 8734): circularity
