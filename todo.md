@@ -713,7 +713,10 @@ No other sublemma is outstanding; every statement in `PROOF_STATUS.md` maps to o
   pairing Ψ'_M(D)=σ(M)−M·T interface `w1203_slack71_of_I_T`. Finite/BIG profile checks exact
   (margins ≥629 finite, ≥916 all-d; thresholds Tglob (5,3,3)/(6,4,3)/(7,5,3)). Residual:
   in-kernel formalisation of finite profile list (156 profiles) feeding interface.
-  Bracket route (sibling) complementary, 1 Lean error left (line81 rw), fix round running.
+  Bracket route INTEGRATED `lean/Erdos470/FamSlackBracket.lean` (build 8753): compiled
+  EXIT0 (coordinator-verified), axioms standard-3; `w12_famCond_of_bracket : w12Bracket →
+  w8FamCond` (full-layer contrib lemma correcting the false single-prime w508 lift base);
+  bracket verified exact in Python (64 level-patterns×3r, min slack 141/143/141).
 - W12 #06/skeptic (math, clean): powerful ω=5: 267 in-window all E∈Σ 0 hits; ω=6 box-empty
   except class-C N>10¹² residual (named). Residue: A* exact at B1(pmax)/B1(10⁶), none >pmax;
   new admissible pure ≡1(3) instance A*=146. Hpre: no ℓ<2152 pressure (sparse A*=88,
