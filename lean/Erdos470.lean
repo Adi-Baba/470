@@ -46,6 +46,7 @@ import Erdos470.GrowthM
 import Erdos470.GrowthM2
 import Erdos470.Powerful4
 import Erdos470.ThreeStrip
+import Erdos470.F2Plug
 import Erdos470.F1F2
 import Erdos470.AdaptiveTop
 import Erdos470.GrowthN
