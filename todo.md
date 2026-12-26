@@ -756,6 +756,12 @@ No other sublemma is outstanding; every statement in `PROOF_STATUS.md` maps to o
   the d_U=1 case GEND forces): Σ(U·p^α) is digitwise Minkowski (base-p digits in S0(U)),
   x≡2 (mod p) always a hole ⇒ 2A ≥ capM−p+2. Proxies verified (d_U=6 family; A*/pmax up to
   1.3M). **Repaired H5 defined**: `w13CentreTopJ'` (¬GENDend antecedent) + `w13GENDdirect`
+  (wave14 surgery DONE stages 1–3: defs moved into Final §6; new pp-slot chain
+  `main_lemma_of_regimes_pp` (Assembly) → `w606_main_lemma_of_regimes_pp` (Discharge) →
+  `w14_main_lemma_of_all`/`w14_no_odd_weird_of_all` (Final, hCentrePP hypothesis) composed in
+  `H5Restructure.w14_no_odd_weird_of_H5'` (axioms ok); v2 capstone deprecated, false
+  `w8CentreTopJ` hypothesis retained only for Wiring v1 chain. Open: INT (q>pmax) clause
+  decision (S4 ¬INT leaf if adopted) + w13CentreTopJ' discharge itself (seed emergence).
   (R-C: dq∈Σ(M) point membership) + R-B window criterion (full-batch seed, size side proved;
   prime-in-window existence open). TODO wave-14: capstone restructure — Final `w8CentreTopJ`
   is false as stated; replace by `w13CentreTopJ'` + GEND-direct hypothesis, case-split adapters.
