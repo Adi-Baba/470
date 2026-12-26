@@ -771,6 +771,11 @@ No other sublemma is outstanding; every statement in `PROOF_STATUS.md` maps to o
   the d_U=1 case GEND forces): Σ(U·p^α) is digitwise Minkowski (base-p digits in S0(U)),
   x≡2 (mod p) always a hole ⇒ 2A ≥ capM−p+2. Proxies verified (d_U=6 family; A*/pmax up to
   1.3M). **Repaired H5 defined**: `w13CentreTopJ'` (¬GENDend antecedent) + `w13GENDdirect`
+  W15-D verdict: `w13CentreTopJ'` NOT falsified by W13-D family (¬GENDend, ¬INT, q=3:
+  TopJ data exists with X=pmax, A≈7–11G≪dq≈0.24M — B1 hole kills only A≤pmax, TopJ needs
+  only A≤dq,t; TopJ⇔centre equivalence; INT decision `w13CentreTopJ' ↔ w14CentreTopJ2 ∧
+  w15CentreNotINT`, ¬INT leaf by same skeleton). Skeleton modulo named inputs (AP),(Δ-gap
+  BHP),(E1 VV),(E2 SW),(ΨG) exact Props in wave15_04_centretopj.md; Lean compile gated-pending.
   (wave14 surgery DONE stages 1–3: defs moved into Final §6; new pp-slot chain
   `main_lemma_of_regimes_pp` (Assembly) → `w606_main_lemma_of_regimes_pp` (Discharge) →
   `w14_main_lemma_of_all`/`w14_no_odd_weird_of_all` (Final, hCentrePP hypothesis) composed in
