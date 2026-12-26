@@ -102,6 +102,8 @@ import Erdos470.EnumProp
 import Erdos470.StepCost53
 import Erdos470.StepCost53b
 import Erdos470.StepCost53c
+import Erdos470.StepCost53d
+import Erdos470.StepCost53e
 import Erdos470.Main
 
 /-!
