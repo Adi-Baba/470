@@ -651,6 +651,20 @@ No other sublemma is outstanding; every statement in `PROOF_STATUS.md` maps to o
   w11_growthN_of_T2a_direct plug into w904 verbatim. Compile catch: generalised Ψ′ hyp needs
   2D+2A≤Ψ′+1 (D+2A form short by D). 12 thms axioms ok (coordinator rerun EXIT0 niced).
 
+- W11 #05b (q-prime a=1 three-prime strip, INTEGRATED into `lean/Erdos470/ThreeStrip.lean`
+  appended theorems, build 8748): Pattern 19 (nonsquares=three largest primes, ω=6) CLOSED
+  (δ(prefix)>0 removes C2; prime-5 enumeration 2670 tuples — 1099 A-finite excluded outright,
+  remaining 1,521,371 pair tuples decided by exact §3 solver 0 solutions/boundaries; Lean
+  three-prime strip identities compiled EXIT0 + axioms ok). General ≥3-nonsquare remains
+  open (obstruction: near-boundary gap −3.5×10⁻⁹, tail primes ~10⁸, core exponents unbounded
+  by window alone — finish must be core₄+hyperbola per core, not yet run). Transplant note:
+  scratch file self-imported Erdos470.ThreeStrip (extension design); restored HEAD original +
+  appended 4 new theorems (a4477_three_prime_mod_strip/iter/pow_dvd/prod), build green.
+- W11 #08 (F2 plug, INTEGRATED `lean/Erdos470/F2Plug.lean`, build 8748): w8F2 discharged
+  unconditionally (forms identical Pi-type to w11_f2_recursion, direct application);
+  headline w12_Rmax71_forall plugs into w9_Rmax71_forall_corr ⇒ Rmax71 modulo only w8F1 +
+  w9LiftCorr + w9StepCorr (F2 debt closed). Literal w8_Rmax71_forall also proved (its
+  Lift/Step Props false per F1F2 §1-2, flagged). 6 thms axioms ok.
 - W11 #05 (q-prime a=1 ≥3 nonsquare, INTEGRATED `lean/Erdos470/ThreeStrip.lean`, build 8743):
   ω=6 exactly-three-nonsquare NOT closed — obstruction quantified: near-boundary subset limit
   (5²,19³,367^sup,29179^sq) gap −2075/586006292208≈−3.5×10⁻⁹ to 21/16 (66 primes gap<10⁻⁶);
