@@ -5,6 +5,13 @@ import Mathlib.Tactic
 /-!
 # Wave-12 W12-C: H10 `w8FamCond` (powerful ω=3 family slack)
 
+CORRECTION (wave14#06): `w12Bracket` below is FALSE as stated (missing
+hypotheses `2 ≤ a,b,c` and `276 < D`; counterexample `(r,a,b,c,x,y,z) =
+(7,(2,2,2),(0,0,2))`, `D=49`). `w12_famCond_of_bracket` is therefore vacuous.
+The corrected bracket `w14Bracket` is proved by kernel `decide` (4608
+instances) in `FamCondFull.lean`, giving unconditional `w14_w8FamCond`.
+This file is retained as the (vacuous-hypothesis) cross-check route only.
+
 Target (`Final.lean:767`): for `N = 3^a·5^b·r^c`, `a,b,c ≥ 2`, `r ∈ {7,11,13}`,
 `2N < σ(N)` ⟹ `slack N D ≥ 71` at all proper `D > 47`, and `24 + 2N ≤ σ(N)`.
 
