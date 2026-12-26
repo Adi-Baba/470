@@ -34,6 +34,22 @@ make
 ./verify_paper9
 ```
 
+## Proof status (timestamped record)
+
+**Recorded 2026-12-27 02:53 IST by the author (Aditya Kumar)** as a dated priority record for
+the Lean proof of Erdős Problem 470 developed in this repository:
+
+* A complete conditional Lean capstone is compiled (`lean/Erdos470/Final.lean`,
+  `H5Restructure.lean`; full build 8765 jobs at recording): the listed hypotheses imply that
+  no odd weird number exists.
+* **H1 (BaseEnum) — fully proved unconditionally** (`w14_w8BaseEnum`, `lean/Erdos470/EnumProp.lean`).
+* **H10 (powerful ω=3 family slack, `w8FamCond`) — fully proved unconditionally**
+  (`w14_w8FamCond`, `lean/Erdos470/FamCondFull.lean`).
+* All remaining hypotheses are reduced to named residual propositions under active sequential
+  closure (H2 FitExc current target); see `todo.md` for the dated, itemized ledger.
+* Erdős Problem 470 is **not yet unconditionally proved** as of this timestamp. This record
+  claims only what is stated above, with git history (`git log`) as the verifiable timeline.
+
 ## Author
 *   **Aditya Kumar** (India)
 

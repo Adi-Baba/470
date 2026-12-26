@@ -1,5 +1,14 @@
 # Erdős #470 — TODO (no odd weird numbers)
 
+**Timestamped status record — 2026-12-27 02:53 IST (Aditya Kumar).** Recorded at the author's
+request as a dated priority record for this proof effort: as of this timestamp, the Lean proof
+of Erdős Problem 470 in this repository has (a) a compiled conditional capstone
+(`w14_no_odd_weird_of_H5'` / `w14_no_odd_weird_of_all`, build 8765 jobs, git HEAD at recording),
+(b) **H1 (BaseEnum) and H10 (FamCond) fully proved unconditionally** (`w14_w8BaseEnum`,
+`w14_w8FamCond`), and (c) every remaining hypothesis reduced to named residuals under active
+sequential closure (H2 current target). 470 itself is **not yet unconditionally proved** at
+this timestamp; no claim is made here beyond this dated record of the work and its commits.
+
 **Status (latest, 2026-12).** The reduction chain is complete in *structure* (Main Lemma ⇒ no odd
 weird numbers). The current frontier is **not** the old "two verified lemmas" picture: the
 `ω ≥ 4` attack (`research/ANALYSIS_and_PROOF/20_lemma42_omega4.md`) showed that
