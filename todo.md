@@ -557,6 +557,13 @@ No other sublemma is outstanding; every statement in `PROOF_STATUS.md` maps to o
   X=P_{m+2}^max automatic H-top_{m+3} + chain≥m+3 inheritance over chain-valid core (Lean
   E_le_sum_batch/E_shift_ge/mul_partial3_le_partial4). Bridge3 proved under Hcore3 (m=2 ×40.91,
   m=3 ×1.70). Coordinator rerun PASS.
+- W8 #02 (Hseg/GEND, INTEGRATED `lean/Erdos470/GendHseg.lean`, build 3175): **(GEND) PROVED
+  completely** (admissibility⇒d_U(p+1)<4U; p≥2U−d_U+2 cases d=2,3,≥4 impossible ⇒ d_U=1;
+  Lean gend_d_eq_one_int). Conditional counterexample family M=U·p made unconditional given U
+  (no centred interval for B1(pmax)) — subcase ≡ odd-almost-perfect nonexistence (OPEN;
+  prefix batch must be used there). (Hseg) proved as Thm Hseg-Δ (k-sum Δ lemma + two-interval
+  mirror shift-chain Lean; literal A≤11G FALSE — seg[1009,1153] alone no centred interval);
+  residual (Hseg-tiny) ℓ+1<Δ: k-sum 2-density at k≈10. (Hpair) discharged (Ψ-fit re-proved).
 - W8 #07 (Base47′/T2b, INTEGRATED `lean/Erdos470/Base47Prime.lean`, build 3174): **Fit27a/Fit26b
   proved ∀D>47** (βa/βb cap-47 patterns ⇒ q≤61/q=29 via I_hi<2, Branch A vacuous D>276; DFS to
   10⁸ 0 violations mins 120/137 βa, 145 βb; lift cap-276 trunc; residual step-cost thr53/51
