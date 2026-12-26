@@ -116,47 +116,8 @@ theorem w13_no_centred_of_gap {B : Finset ℕ} {s p A : ℕ}
       exact hno A (by omega) hAp hmem
     · omega
 
-/-! ## Repaired H5 (wave13#03 §5): exclude GENDend, direct branch for GEND -/
-
-/-- **GENDend** (`M = U·p^α`, `p > σ(U)+1` last prime): the σ-gap-at-end
-configuration in which `A ≤ pmax` emergence provably fails (digitwise
-Minkowski argument, `wave13_03_gend.md` Thm B1/F1). -/
-def w13GENDend (M : ℕ) : Prop :=
-  ∃ U p α : ℕ, M = U * p ^ α ∧ 1 ≤ α ∧ p.Prime ∧ Nat.Coprime U p ∧
-    Odd U ∧ sigma U + 1 < p ∧ ∀ r : ℕ, r.Prime → r ∣ M → r ≤ p
-
-/-- **Repaired H5-centre** (`w8CentreTopJ` with `¬GENDend` antecedent):
-the literal `w8CentreTopJ`/`centre_hypothesis` (ht88 form) is FALSE on
-GEND instances with small `q` (conditional on an odd almost-perfect `U`);
-under `¬GENDend` the B1 obstruction disappears. Capstone restructure
-(replacing `w8CentreTopJ` by this + `w13GENDdirect`) is wave-14 work. -/
-def w13CentreTopJ' : Prop :=
-  ∀ (M q : ℕ), 1 < M → Odd M → 0 < deficiency M →
-    (∀ p : ℕ, p.Prime → p ∣ M → 29 ≤ p) → q.Prime →
-    (2 * q : ℚ) / (q + 1) < I M → dnat M * q ≤ cap M →
-    88 ≤ cap M - dnat M * q → ¬ w13GENDend M →
-    ∃ (A X J PJ PJ1 : ℕ) (S : Finset ℕ),
-      M ≠ 0 ∧ (∀ p ∈ S, p.Prime ∧ p ∣ M) ∧
-      Set.Icc A ((∑ s ∈ divisorBatchLE M X, s) - A)
-        ⊆ Sumset (divisorBatchLE M X) ∧
-      2 * A ≤ ∑ s ∈ divisorBatchLE M X, s ∧
-      (∀ D ∈ M.properDivisors \ divisorBatchLE M X, D ≤ PJ →
-        D + 2 * A ≤ PsiStar M (divisorBatchLE M X) D + 1) ∧
-      (∀ D ∈ M.properDivisors \ divisorBatchLE M X, PJ < D → D ≤ PJ1 →
-        (∀ T ∈ S.powersetCard J, (∏ p ∈ T, p) < D) ∧
-        D + 2 * A ≤ E S J
-          + (∑ T ∈ (S.powersetCard (J + 1)).filter
-              (fun T => (∏ p ∈ T, p) ≤ PJ), ∏ p ∈ T, p) + 1) ∧
-      (∀ D ∈ M.properDivisors \ divisorBatchLE M X, PJ1 < D →
-        D + 2 * A ≤ PsiStar M (divisorBatchLE M X) D + 1) ∧
-      A ≤ dnat M * q ∧ A ≤ cap M - dnat M * q
-
-/-- **GEND direct branch** (R-C): for GEND instances with `dq ≤ cap`, the
-Main-Lemma leaf needs the point membership `dq ∈ Σ(M)` (then the
-complement trick closes `Mq`); centre cannot work (F1/F2). -/
-def w13GENDdirect : Prop :=
-  ∀ (M q : ℕ), 1 < M → Odd M → 0 < deficiency M → q.Prime →
-    (2 * q : ℚ) / (q + 1) < I M → dnat M * q ≤ cap M → w13GENDend M →
-    dnat M * q ∈ Sumset M.properDivisors
+/-! ## Repaired H5 Props moved to `Final.lean` (wave14 surgery stage 2):
+`w13GENDend`, `w13CentreTopJ'`, `w13GENDdirect` now live in `Final.lean`
+§6 (imported here via `Erdos470.Final`), avoiding an import cycle. -/
 
 end Erdos470

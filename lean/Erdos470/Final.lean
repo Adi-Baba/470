@@ -375,6 +375,48 @@ theorem w8_hRegimeI (hBaseEnum : w8BaseEnum) (hFitExc : w8FitExc)
 
 /-! ## 6. Centre via TopJ bridge data -/
 
+/-- **GENDend** (`M = U·p^α`, `p > σ(U)+1` last prime): the σ-gap-at-end
+configuration in which `A ≤ pmax` emergence provably fails (digitwise
+Minkowski argument, wave13#03 Thm B1/F1; `GendCentre.lean` gap lemmas).
+Moved here from `GendCentre.lean` (wave14 surgery stage 2) so the capstone
+can reference the repaired H5 without an import cycle. -/
+def w13GENDend (M : ℕ) : Prop :=
+  ∃ U p α : ℕ, M = U * p ^ α ∧ 1 ≤ α ∧ p.Prime ∧ Nat.Coprime U p ∧
+    Odd U ∧ sigma U + 1 < p ∧ ∀ r : ℕ, r.Prime → r ∣ M → r ≤ p
+
+/-- **Repaired H5-centre** (`w8CentreTopJ` with `¬GENDend` antecedent):
+the literal `w8CentreTopJ`/`centre_hypothesis` (ht88 form) is FALSE on
+GEND instances with small `q` (conditional on an odd almost-perfect `U`);
+under `¬GENDend` the B1 obstruction disappears. -/
+def w13CentreTopJ' : Prop :=
+  ∀ (M q : ℕ), 1 < M → Odd M → 0 < deficiency M →
+    (∀ p : ℕ, p.Prime → p ∣ M → 29 ≤ p) → q.Prime →
+    (2 * q : ℚ) / (q + 1) < I M → dnat M * q ≤ cap M →
+    88 ≤ cap M - dnat M * q → ¬ w13GENDend M →
+    ∃ (A X J PJ PJ1 : ℕ) (S : Finset ℕ),
+      M ≠ 0 ∧ (∀ p ∈ S, p.Prime ∧ p ∣ M) ∧
+      Set.Icc A ((∑ s ∈ divisorBatchLE M X, s) - A)
+        ⊆ Sumset (divisorBatchLE M X) ∧
+      2 * A ≤ ∑ s ∈ divisorBatchLE M X, s ∧
+      (∀ D ∈ M.properDivisors \ divisorBatchLE M X, D ≤ PJ →
+        D + 2 * A ≤ PsiStar M (divisorBatchLE M X) D + 1) ∧
+      (∀ D ∈ M.properDivisors \ divisorBatchLE M X, PJ < D → D ≤ PJ1 →
+        (∀ T ∈ S.powersetCard J, (∏ p ∈ T, p) < D) ∧
+        D + 2 * A ≤ E S J
+          + (∑ T ∈ (S.powersetCard (J + 1)).filter
+              (fun T => (∏ p ∈ T, p) ≤ PJ), ∏ p ∈ T, p) + 1) ∧
+      (∀ D ∈ M.properDivisors \ divisorBatchLE M X, PJ1 < D →
+        D + 2 * A ≤ PsiStar M (divisorBatchLE M X) D + 1) ∧
+      A ≤ dnat M * q ∧ A ≤ cap M - dnat M * q
+
+/-- **GEND direct branch** (R-C): for GEND instances with `dq ≤ cap`, the
+Main-Lemma leaf needs the point membership `dq ∈ Σ(M)` (then the
+complement trick closes `Mq`); centre cannot work (F1/F2). -/
+def w13GENDdirect : Prop :=
+  ∀ (M q : ℕ), 1 < M → Odd M → 0 < deficiency M → q.Prime →
+    (2 * q : ℚ) / (q + 1) < I M → dnat M * q ≤ cap M → w13GENDend M →
+    dnat M * q ∈ Sumset M.properDivisors
+
 /-- **(H5) Centre TopJ data**: for every centre-antecedent pair, ∃ data
 `A X J PJ PJ1 S` with seed (Hseed), `2A≤∑B1(X)` (H-X size), MID-top range
 (hsmall, D≤PJ), bridge range (hbridge, PJ<D≤PJ1), chain range (hchain,
