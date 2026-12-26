@@ -750,6 +750,14 @@ No other sublemma is outstanding; every statement in `PROOF_STATUS.md` maps to o
   `w16_w8FitMain_of_F1 : w8F1 → w9LiftHypCorr → w9StepCostHypCorr → w16RmidEnumProp → w8FitMain`
   (axioms 10/10 standard-3, coordinator EXIT0). Residual = single named Prop `w16RmidEnumProp`
   (Ecap/Edfs/Elarge/Etop/EmarginSmall finite slicings, shapes from wave10/11 reports).
+- W15 #05/H4 (compiled EXIT0 agent-side, coordinator integration pending H1 slot): GrowthM
+  large-range dummy-q discharge (`w15_growthM_point_of_dummy` via w12_Rmax71_forall at q:=D+1)
+  + predecessor propagation; exact residual `w15LargeResidual` (q≤D, I(M)≤2(D+1)/(D+2)) with
+  verified counterexample (M=1875) showing BaseEnum richness needed. BoundaryN FULL discharged
+  (`w15_boundaryN_full`: size clause, PB2/PB3/PBw vacuity, βa E≠26 mod-3/13 forcing proved).
+- W16 #01/PRES-resid (written, compile gate-pending): PRES-TOP modulo `2A≤dnat M`; PRES-E/J
+  → support-forcing+mid presence; PRES-t(b) → w12Support88; branch identities + σ-cofactor
+  congruence proved. Headlines modulo CENTRE-M + narrowed residuals.
 - W17 #04/kernel-conv (designs, compile gate-pending): checker+soundness for w12Enum6138
   (11,520 raw / 1,126 necessary instances, band24-failures exactly the 8 exceptional) and
   w16RmidEnumProp components. Key: Edfs 38.4M raw → **250 maximal frontier patterns**
