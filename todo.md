@@ -745,6 +745,11 @@ No other sublemma is outstanding; every statement in `PROOF_STATUS.md` maps to o
   full evaluation ≈25h kernel (>24h, chunked-certificate plan ≤25k-node chunks in md §7;
   w13GenB generator (a) recommended over literal list). Residual = one Bool
   `w14CheckGen' 100000000 = true` — PAUSED under no-expensive-computation directive.
+- W14 #04/StepCostFit (compiled EXIT0 agent-side, H2-queue): assembly modulo single residual
+  `w14StepCostResidual` (6 components/pattern) via integrated core route; D≤276 incl q∣D
+  kernel-decided; KEY FINDING single-cofactor lift base FALSE (15≪75 at D=539; fails
+  2759/5712) ⇒ exact-sum-over-scales residual form (277k python instances, margins ≥1679).
+  At H2-target time: compare w14StepCostResidual vs W15-A w15SlackResidual/w12StepCost53.
 - W15 #03/sq9-speed (math pivot, directive-compliant): profiled finish (`any(genexpr)` 42%,
   gcd 10%, check_z 6.5%); proved optimizations (gcd-drop, D₀%A₈ survivor, isqrt ymax);
   honest speedups Python ≈4× / C++ ≈23× matched-contention (uncontended unmeasured).
