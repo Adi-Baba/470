@@ -679,6 +679,20 @@ No other sublemma is outstanding; every statement in `PROOF_STATUS.md` maps to o
   {H>σ(U)+1}: gap⇒A*>pmax counterexample under weak admissibility, intended q>pmax forces
   d_U=1 by GEND ⇒ reduces to odd-almost-perfect). Residuals: Hpre-scale (W11#03), Δ*≤L0+1 in
   AP datum, per-family size A0+s0≤pmax. Lean glue uncompiled (Σ token parse error line34).
+- W12 #01 (powerful ω≥4 H11, INTEGRATED `lean/Erdos470/Powerful4.lean`, build 8747):
+  **ω=4 divisor-minimal case CLOSED** (modulo verified exact computation): necessary conditions
+  (M6) F2(S∖p)(1+1/p)<2, (M7) 2(p−1)/p<P_{S∖p}<2p/(p+1) ∀p + exponent-finiteness per support
+  (compactness); ω=4 lock triples (3,5,r≤29)/(3,7,r≤13) → 8 triples (145 supports, 126
+  M7-feasible) → closure-distance caps certify all 126 → 64 minimal vectors all K=24 band-pp
+  (slackmin≥106, E≥69490; verified exact rationals). Lean w12_window/triple_lock/f_lt_sup/f_ge
+  (axioms ok, coordinator compile EXIT0). ω≥5 residuals: (R5-batch) p₁≥53 (necessarily ω≥443)/
+  sparse-small-support — w8_bandK inapplicable; (R5-slack) pattern lemma; (R-smallE-pow) +
+  (PRES6-pow)/(PRES18-pow) strip equations (e.g. 5^α(5σ(M)−8M)=σ(M)+24).
+- W11 #08 (F2 recursion, INTEGRATED `lean/Erdos470/F2Rec.lean`, build 8747): **F2 fully proved**
+  (w11_f2_recursion: no odd 23-smooth D>10⁸ with σ(D)=2D−1, citing w9_support_mem_twelve;
+  bootstrap bounds contradict 11 supports, {3,7,13,19} closed by 6-case split on
+  (a₁₉,a₁₃,a₃); 40 product inequalities pre-verified Python exact Fractions — coordinator
+  compile EXIT0 + axiom spot-check). Plugs into w8F2 (Trichotomy discharge).
 - W11 #03 (Hpre-scale, math+exact DP coordinator-rerun PASS): θ=0.389 is ABSOLUTE reciprocal
   mass from 29 (fraction reading impossible: ΣP≤960<2152); wave10 §C b≈θΣS formulas invalid.
   ℓ=2152 resolved: S={1}∪primes≤151 (divisor prefix), centred [88,2240], b−a=2152 (primes-only
