@@ -702,6 +702,27 @@ No other sublemma is outstanding; every statement in `PROOF_STATUS.md` maps to o
   (axioms ok, coordinator compile EXIT0). ω≥5 residuals: (R5-batch) p₁≥53 (necessarily ω≥443)/
   sparse-small-support — w8_bandK inapplicable; (R5-slack) pattern lemma; (R-smallE-pow) +
   (PRES6-pow)/(PRES18-pow) strip equations (e.g. 5^α(5σ(M)−8M)=σ(M)+24).
+- W12 #04 (H6/H7, INTEGRATED `lean/Erdos470/T4Char.lean`, build 8750): **H6 as stated in
+  Final was FALSE** — general-d sliver `cap≤E<M, E≥841, d≥2` refuted all 3 disjuncts
+  (exact cert: 157 primes ≥29 + 101², q₀=16529>pmax=983, Lean `w12_04_H6_disj_false`).
+  Final `w8T4Char` REPAIRED to H6′ (5 disjuncts: +top-mixed, +general sliver `cap−E`
+  presence); adapter `w8_hT4_of_char` extended (`w8_mem_of_gensliver` transplanted,
+  complementation in Σ(M)); `w12_04_w8T4Char_of_residuals` discharges H6′ modulo
+  CENTRE-M/PRES-E/PRES-J/PRES-TOP (axioms ok). H7: compiled parity/classification/
+  24-bad-t nonexistence; `w8SmallTPres` modulo PRES-t(a) bad-t nonexistence +
+  (b) good-t support forcing (exact residuals in T4Char.lean).
+- W12 #05/BoundaryN (INTEGRATED `lean/Erdos470/BoundaryN.lean`, build 8750): PBexcl
+  unconditional (`capM<E<q` impossible), PBmixed from centre-M, PB2⇔E∈Σ(M), PBw⇔E−q∈Σ(M)
+  (4 values→2); PB1 per-family (βa 24=11+13, 25=1+3+21 modulo E≠26; βb 24=1+23 modulo
+  E≠25). Residual: 4 small E-values avoid missing sets (mod-σ forcing) + size
+  `(q+1)A≤capM+q`.
+- W12 #01/BaseEnum (scratch `wave12_01_baseenum.lean`, fixes applied, coordinator recompile
+  pending load dip): βa band-27 + βb q=29 band-26 unconditional; generic case isolated in
+  single named decidable Prop `w12EnumProp` (pattern-code B47 determination + band check);
+  Python verification: 1126 pattern-q cases, band-24 failures exactly βa/βb.
+- W13 launched: A powerful ω≥5, B F1 certificate route, C GEND d_U=1 centre truth test,
+  D (MID_P^mix-B1); W12 #03 FamSlack second compile pending load (bracket verified exact,
+  single-prime lift corrected to full-layer lemma).
 - W11 #08 (F2 recursion, INTEGRATED `lean/Erdos470/F2Rec.lean`, build 8747): **F2 fully proved**
   (w11_f2_recursion: no odd 23-smooth D>10⁸ with σ(D)=2D−1, citing w9_support_mem_twelve;
   bootstrap bounds contradict 11 supports, {3,7,13,19} closed by 6-case split on
