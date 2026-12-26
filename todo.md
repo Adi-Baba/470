@@ -717,6 +717,10 @@ No other sublemma is outstanding; every statement in `PROOF_STATUS.md` maps to o
   classification (8/6 patterns) + kernel-decided D≤276 slice in ALL branches (minima
   Ψ′−2D=94/120), thr-53/51 lift via w508 at C=−53/−51; residual `w12StepCost53`
   (D>276 step-cost + sharp excess ≥27/26, python grid minima 29694/694062).
+  W14-D: `w12StepCost53` strictly weaker (slack domain 276<D only) ⇒ correct target;
+  excess partially closed analytically (E≤26 impossible for βb q∈{5,7,13}, βa q=5 via
+  δ_q vs Σa_p; remaining βa q≥19/βb q=29 reduce to bounded grid by face argument).
+  Slack D>276 = wave8-G assembly (lift compiled-reduced; Δ-split residual open).
   incl q∣D≤276 + σ-excess ≥27/26; wave8#07 step-cost math). Axioms ok, coordinator EXIT0.
 - W12 #03/FamSlack (INTEGRATED `lean/Erdos470/FamSlack.lean`, build 8752): pairing route —
   μ-dominance (every abundant powerful triple dominates (2,2,2)@7/(3,2,2)@11/(3,3,2)@13/
