@@ -543,6 +543,25 @@ No other sublemma is outstanding; every statement in `PROOF_STATUS.md` maps to o
   (max failing D grows with pmin). Late-doubling failures ≤10⁷: only (1,pmin). ω≥150 necessary.
   r0_large/beta_* verified n≤10⁹ (0 hits); mod filters do NOT exclude the counterexample.
 
+- W8 #06 (tiny PRES ω≥4, INTEGRATED `lean/Erdos470/Pres4.lean`, build 3177): **PRES6/PRES18
+  ω=4 finite-support cases all proved impossible** (sound exact solver: abundancy propagation +
+  gcd∣r cross-divisibility + v₃ budget + branching; PRES6 695 small-q supports + 248 large-q
+  pairs + 1478 threshold + 1220 finite-q; PRES18 111+38). Residuals: tail families x≥211
+  (10 PRES6 cores + (3,7,13)@19 PRES18) + (3,7,13,19) q≥10007 — bounded searches 0 hits.
+  T7 square ω≤4 closed (88,979 runs). PRES-t: gcd∣t + mod-P congruences, ω≥123 for q≥31,
+  segment search 0 candidates t<88. Lean cross lemmas axioms ok (coordinator rerun).
+- WAVE-8 FREEZE (2026-12-26, commits 146759d/060039c/b7b25f4/9931286/4788796/db463da/111c0ed/
+  f647d0e): build 3177 jobs, 70 modules, exactly 10 sorry. Wave-8 closures: (Rmid71-D) e≤10⁸,
+  Fit27a/26b ∀D>47, H-bridge3 FALSE→Adaptive Top_{m+2}, GEND proved (≡odd-almost-perfect
+  subcase remains), Lev DEAD, (Rmax71) trichotomy Lean modular F1/F2, Final capstone v2
+  (11-hyp ledger), q-prime: (4,7,7) squarefree ω4-7 + nonsquarefree Templates A/B/C + ω8
+  (7,13)-branch residual, pmin5 cells; PRES ω≤4 (tail ω=4 families + ω≥5 open).
+  Wave-9 targets: centre seed Hseg-tiny (ℓ+1<Δ k-sum 2-density k≈10) + H-bridge3-gen/H-chain
+  reformulation via Adaptive Top; (Rmid71-D) e>10⁸ gap ineq; Base47′/T2b GrowthN+BoundaryN;
+  q-prime residuals (a1 nonsquarefree general, squarefree ω≥8 (7,13) node, β≥7m>100; a2rest
+  m≥10/pmin≥11, a≥3ω≥3, (7,4)f≥2); tiny PRES tails + T7 tails + PRES-t; Lean F1/F2 discharge
+  (cap-trichotomy finite checks formalization) + Final ledger reduction H1-H11.
+
 ## Wave-7 log (2026-12-26, continuation; checkpoint 805be3b)
 
 - W7 #04 (MID-chain J, INTEGRATED `lean/Erdos470/TopJ.lean`, build 3161): **j=4 failure
