@@ -826,6 +826,11 @@ No other sublemma is outstanding; every statement in `PROOF_STATUS.md` maps to o
   only A≤dq,t; TopJ⇔centre equivalence; INT decision `w13CentreTopJ' ↔ w14CentreTopJ2 ∧
   w15CentreNotINT`, ¬INT leaf by same skeleton). Skeleton modulo named inputs (AP),(Δ-gap
   BHP),(E1 VV),(E2 SW),(ΨG) exact Props in wave15_04_centretopj.md; Lean compile gated-pending.
+  **W17-C: `w13GENDdirect` is FALSE as stated** (digit0 criterion: dq∈Σ(M) iff base-p digits
+  in S0(U); q=2,3 families e.g. (1155,7001,2) satisfy all antecedents but digit0=p−Qσ(U)∈(σ(U),p)
+  hole). Repair: conditional digit leaf `w17GENDdirectCond` + mixed leaf `w17GENDmixed`
+  (E=s1+q·s2) + INT variant flagged; surgery list wave17_03 §6.4. ⇒ composed capstone
+  `w14_no_odd_weird_of_H5'` H5-GEND hypothesis must be replaced at H5-target time.
   (wave14 surgery DONE stages 1–3: defs moved into Final §6; new pp-slot chain
   `main_lemma_of_regimes_pp` (Assembly) → `w606_main_lemma_of_regimes_pp` (Discharge) →
   `w14_main_lemma_of_all`/`w14_no_odd_weird_of_all` (Final, hCentrePP hypothesis) composed in
