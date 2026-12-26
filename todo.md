@@ -750,6 +750,11 @@ No other sublemma is outstanding; every statement in `PROOF_STATUS.md` maps to o
   `w16_w8FitMain_of_F1 : w8F1 → w9LiftHypCorr → w9StepCostHypCorr → w16RmidEnumProp → w8FitMain`
   (axioms 10/10 standard-3, coordinator EXIT0). Residual = single named Prop `w16RmidEnumProp`
   (Ecap/Edfs/Elarge/Etop/EmarginSmall finite slicings, shapes from wave10/11 reports).
+- W17 #01/batch-prime (math pivot): mod-p₁ hole obstruction REFUTED (digit decomposition with
+  carries; σ(A)≫p so GEND uniqueness fails; holes only below b_{x mod p}). Sparse p₁≥53 case
+  (Thm 3/4, two-block identity 2r/(r+1)) reduced to exactly two residuals: (CENTRE-A)
+  emergence for ω≥442 deficient powerful A + (SMALL-E-sparse) below-threshold E∈Σ.
+  No counterexample found. Lean digit components written, compile gate-pending.
 - W16 #03/Pow5-closure (math pivot, directive-compliant): ω=6 lock PROVED by hand (exact
   fractions): p₁=3, {3,5,7} excluded, q≤11, 19 cores with s-ranges; t-bounds → named
   δ₄/δ_Q residuals. ω=5 closure remainder inventoried exactly: 169 quadruples (idx123–291,
