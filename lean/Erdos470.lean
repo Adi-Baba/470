@@ -84,6 +84,8 @@ import Erdos470.T4Tiny
 import Erdos470.T4Leaves
 import Erdos470.T4Char
 import Erdos470.BoundaryN
+import Erdos470.FamSlack
+import Erdos470.FitExc
 import Erdos470.Main
 
 /-!
