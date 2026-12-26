@@ -562,6 +562,24 @@ No other sublemma is outstanding; every statement in `PROOF_STATUS.md` maps to o
   m≥10/pmin≥11, a≥3ω≥3, (7,4)f≥2); tiny PRES tails + T7 tails + PRES-t; Lean F1/F2 discharge
   (cap-trichotomy finite checks formalization) + Final ledger reduction H1-H11.
 
+- W10 #03 (Adaptive Top discharge, INTEGRATED `lean/Erdos470/PmaxInst.lean`, build 8741):
+  Theorem P hypotheses NOT dischargeable for arbitrary admissible M as hoped — Nagura
+  sequential thresholds over seg29, m=35 isolates: intended-admissible support with NO
+  decomposition satisfying (C)∧(H-corebig), d(seg29)≈10^397 ⇒ wave9 §4 implication is
+  m=1-only. Corrected dichotomy: m=1+σ-gap⇒d=1 (GEND proved W8#02); m=1+product-gap⇒
+  d∈{1,2,3}; all-G product-gap⇒d<5m+2. Proved: Extension Lemma (chain breaks only k=2),
+  Lemma T localisation (thresh-1 ∀j≥m+2 conditional (C)+(Hmass)), (H-Acap) modulo emergence
+  A≤11p₁, (H-Σ) REFUTED (seg29+{2999} 77038<86971) → (H-ΣB), (H-E2jump) via small-a lemma
+  exact 176 segments. Lean Pmax instantiation (centre_of_propagated_Pmax_J, axioms ok).
+- W10 #05 (q-prime a≥2 rest, INTEGRATED `lean/Erdos470/L42A2Rest2.lean`, build 8740):
+  dichotomy restated (general-a conditional either/or; (B) m≥10 route invalid as briefed;
+  ρ=0 excluded by re_small_cases ρ odd). **(7,4) e≥4,a≥6,f≥3 CLOSED** (key-E identity ⇒
+  S=1,f=3 ⇒ (D−1)(K−1)=3ρ≤33 ⇒ 7^{e+1}≤68<7^5; Lean w905_*). f=2 reduced: parity S≥4 even,
+  sandwich 7^{e+1},3^{a+1}≤l²−2l+34, min=1⇒l≤133 finite-checked (900 combos 0 solutions);
+  residual f=2,l>133. (A) a=2ω≥5 NOT closed (correct-direction deficit insufficient; needs
+  fixed-ω=5 generation + uniform ω≥6 tail); (C) gcdCK=2·gcd(σ(3^a),q)∈{2,2q} under 3∤m,
+  no a-bound yet.
+
 ## Wave-9 log (2026-12-26, continuation)
 
 - W9 #02 (Adaptive Top, INTEGRATED `lean/Erdos470/AdaptiveTop.lean`, build 8734): circularity
