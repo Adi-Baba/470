@@ -41,6 +41,7 @@ import Erdos470.PmaxInst
 import Erdos470.KsumHpre
 import Erdos470.L42A2Rest3
 import Erdos470.GrowthM
+import Erdos470.GrowthM2
 import Erdos470.ThreeStrip
 import Erdos470.F1F2
 import Erdos470.AdaptiveTop
