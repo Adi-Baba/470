@@ -740,6 +740,14 @@ No other sublemma is outstanding; every statement in `PROOF_STATUS.md` maps to o
   pending load dip): βa band-27 + βb q=29 band-26 unconditional; generic case isolated in
   single named decidable Prop `w12EnumProp` (pattern-code B47 determination + band check);
   Python verification: 1126 pattern-q cases, band-24 failures exactly βa/βb.
+- W13 #01 (powerful ω≥5, INTEGRATED `lean/Erdos470/PowGe5.lean` bandKX lemma, build 8754):
+  ω=5 quadruple lock PROVED (exact Fractions EXIT0): R∈{(3,5,11,s≤283),(3,5,13,s≤401),
+  (3,5,r≥17≤43,s≤509),(3,7,r,s≤47),(3,11,13,17)} — 292 quadruples; p₁=3 for ω=5,6;
+  generalised band Lemma G (w13_bandKX, axioms ok), full-layer Lemma F, p-adic small-E
+  Lemma P, {3,5,7} exclusion. Closure chunks 0–123 CERTIFIED (rest pending load).
+  Residuals: (O5-closure/O6-lock) per-quadruple enumeration; (R5-batch-prime) p₁≥53
+  ω≥443 sparse with band obstruction PROVED (needs non-band route); (R-smallE-pow≥6,
+  PRES6/18-pow*) pattern-absent strip equations (pattern-present pp-sufficient).
 - W13 launched: A powerful ω≥5, B F1 certificate route, C GEND d_U=1 centre truth test,
   D (MID_P^mix-B1); W12 #03 FamSlack second compile pending load (bracket verified exact,
   single-prime lift corrected to full-layer lemma).

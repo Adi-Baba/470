@@ -87,6 +87,7 @@ import Erdos470.BoundaryN
 import Erdos470.FamSlack
 import Erdos470.FamSlackBracket
 import Erdos470.FitExc
+import Erdos470.PowGe5
 import Erdos470.Main
 
 /-!
