@@ -732,6 +732,13 @@ No other sublemma is outstanding; every statement in `PROOF_STATUS.md` maps to o
   EXIT0 (coordinator-verified), axioms standard-3; `w12_famCond_of_bracket : w12Bracket →
   w8FamCond` (full-layer contrib lemma correcting the false single-prime w508 lift base);
   bracket verified exact in Python (64 level-patterns×3r, min slack 141/143/141).
+  **CORRECTION + CLOSURE (wave14#06, INTEGRATED `lean/Erdos470/FamCondFull.lean`, build 8763):**
+  `w12Bracket` as integrated is FALSE (missing `276<D`, `2≤a,b,c`; counterexample D=49,
+  exhaustive 807/5103 fail all D≤276) ⇒ `w12_famCond_of_bracket` vacuous (doc-noted in file).
+  Corrected `w14Bracket` proved (argmax-prime strict set — per-prime fails 85 patterns;
+  kernel decide over ℕ/ℤ j-sum form, 4608 instances; ℚ-decide/Nat.log don't reduce).
+  **`w14_w8FamCond : w8FamCond` UNCONDITIONAL** (axioms standard-3, coordinator EXIT0).
+  H10 row CLOSED.
 - W12 #06/skeptic (math, clean): powerful ω=5: 267 in-window all E∈Σ 0 hits; ω=6 box-empty
   except class-C N>10¹² residual (named). Residue: A* exact at B1(pmax)/B1(10⁶), none >pmax;
   new admissible pure ≡1(3) instance A*=146. Hpre: no ℓ<2152 pressure (sparse A*=88,
