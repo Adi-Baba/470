@@ -702,6 +702,13 @@ No other sublemma is outstanding; every statement in `PROOF_STATUS.md` maps to o
   (axioms ok, coordinator compile EXIT0). ω≥5 residuals: (R5-batch) p₁≥53 (necessarily ω≥443)/
   sparse-small-support — w8_bandK inapplicable; (R5-slack) pattern lemma; (R-smallE-pow) +
   (PRES6-pow)/(PRES18-pow) strip equations (e.g. 5^α(5σ(M)−8M)=σ(M)+24).
+- W11 #06/sq9 (math, checkpointed): **exponent correction** — certified ω=9 (7,13) residual is
+  **398,908 core6** (exponent r+4, not wave10's r+3/257,888 uncertified sublist; validator match
+  exact). Exact per-core strip finish: 57,128/398,908 DONE, 0 solutions/0 partial (3 en-route
+  partials closed incl. full D₀ factorisation). Remaining 341,780 cores ≈60 days at Python rate
+  — needs faster finish (interval/Pollard batch solver or Lean strip+decide batches, wave-15).
+  ω=10: certified 548,431 core6, no finish run. ω≥11: depth-46 formal chain satisfies all
+  prefix-local conditions ⇒ no local termination; exact final-step hit required.
 - W12 #02/FitExc (INTEGRATED `lean/Erdos470/FitExc.lean`, build 8752): core-divisor route —
   cores 51051∣M (βa)/2206413∣M (βb), slack transfer D<q, slices slack≥77/75 for 47<D≤276
   D|M D<q (finite decide; unrestricted DFS fails at D=49, core sums supply it), propagation,
