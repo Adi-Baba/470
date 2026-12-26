@@ -95,6 +95,7 @@ import Erdos470.F1Gen
 import Erdos470.T4CharAlt
 import Erdos470.MidMix
 import Erdos470.H5Restructure
+import Erdos470.FitExcAlt
 import Erdos470.Main
 
 /-!
