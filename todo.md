@@ -642,6 +642,15 @@ No other sublemma is outstanding; every statement in `PROOF_STATUS.md` maps to o
   0 solutions; script rerun PASS). (A) a=2ω≥5 redo NOT closed (correct-direction deficit
   insufficient; needs fixed-ω=5 generation + uniform ω≥6 tail); (C) gcdCK=2·gcd(σ(3^a),q)
   ∈{2,2q} under 3∤m, no a-bound yet. Wave7 ω≥5 flaw reconfirmed.
+- W10 #05 (q-prime squarefree ω≥8, math+computation; coordinator rerun check_node PASS):
+  **squarefree ω=8 FULLY CLOSED** (exact core6 generation 342,684 nodes — wave9 float
+  explorer's r+2 break unsound, corrected r+3; two-prime strip finish all cores, certified
+  PARI factorizations (523,285 MR13 + 63,848 APRCL), 7,759,754 divisors tested, 0 completions;
+  wave9 obstruction node cross-checked identical). ω=9: (7,31) 0 cores + (7,19) 442 cores
+  closed; (7,13) OPEN residual 257,888 gcd-filtered core6 (gcd(A,B)=7 necessary proved;
+  u₁-MITM trick caught false & discarded). ω=10: (13,*) 0 cores, (7,19) 19,719 + (7,31) 9
+  cores closed; (7,13) blocked same node. ω≥11: size alone bounds no W (prompt sketch
+  corrected); (7,13) obstruction applies all W≥9.
 - W10 #04 (q-prime a=1 nonsquarefree general, math+computation; coordinator rerun PASS):
   **Template F CLOSED**: exactly two nonsquare primes, ω=4,5, arbitrary RE exponents
   (extends wave-9 Template E exp=2 to exp≥3 for p≡1(3) / exp≥4 for p≡2(3), any positions):
