@@ -637,6 +637,15 @@ No other sublemma is outstanding; every statement in `PROOF_STATUS.md` maps to o
   **Universal joint hover/budget FALSE**: sparse/huge-segment family (low 29..149 + primes in
   (X,Y], ΣP~ρ₀X²) empty band (2177,X) forces hover-or-budget failure. Residual: Regime-II
   split ⇒ joint ΣB/G_B conditions (open hypothesis (MID_P^mix)).
+  **UPDATE (W11 #03 v2, SCRATCH_wave11_03_hprescale2, coordinator rerun PASS 1.6s):** intended
+  S is divisor batch B1 (not prime set P); carrier = integrated fit engine
+  (extend_step_of_fit/coverage_list_of_prefix_fit). Hpre-scale PROVED for full-low-part
+  admissible prefixes in B1-divisor form: regimes R1 (finite low check e₂=2260123 hand-verified),
+  R2a-c (X≥2·10⁷ elementary ΣH≥ρ₀X², pair-product), R3 (X<2·10⁷ exact e₄/e₅/e₆ constants;
+  empty band filled by low pair/mixed products, A₀≤88≤pmax via squeeze pmax≥P_sq). §4 sparse
+  family proved INADMISSIBLE as remaining block (mass→0 by Chebyshev, contradicting squeeze;
+  exchange lemma ⇒ actual remaining block μ∈[0.25,0.329] has ΣB≫Σ𝒫). General case reduced to
+  finite (LOW-SEED)+(LOW-FIT); false for tiny L (L=∅ counterex) leaving exactly (MID_P^mix-B1).
 
 ## Wave-9 log (2026-12-26, continuation)
 
