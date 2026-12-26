@@ -744,6 +744,11 @@ No other sublemma is outstanding; every statement in `PROOF_STATUS.md` maps to o
   `w16_w8FitMain_of_F1 : w8F1 → w9LiftHypCorr → w9StepCostHypCorr → w16RmidEnumProp → w8FitMain`
   (axioms 10/10 standard-3, coordinator EXIT0). Residual = single named Prop `w16RmidEnumProp`
   (Ecap/Edfs/Elarge/Etop/EmarginSmall finite slicings, shapes from wave10/11 reports).
+- W16 #03/Pow5-closure (math pivot, directive-compliant): ω=6 lock PROVED by hand (exact
+  fractions): p₁=3, {3,5,7} excluded, q≤11, 19 cores with s-ranges; t-bounds → named
+  δ₄/δ_Q residuals. ω=5 closure remainder inventoried exactly: 169 quadruples (idx123–291,
+  δ not recorded by W13 stdout-only runs — runner checkpointed, unrun per directive).
+  Lean `wave16_03_lock.lean` (sup antitone, frac checks) compile-pending gate.
 - W16 #05/qprime-tails (math pivot, directive-compliant): unified strip U1–U6 all a;
   β≥7,m>100: ω≤2 CLOSED, ω=3 → 10 triples (5,7,p≤43) with explicit m-ranges; ω=4⇒p₁=5;
   uniform-ω window obstruction proved. Residuals idle-reported exact lists (no runs).
