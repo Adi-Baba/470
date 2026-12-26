@@ -596,6 +596,25 @@ No other sublemma is outstanding; every statement in `PROOF_STATUS.md` maps to o
   ℓ(S)≳c(θ)ΣS−Δ_S, hover/budget at θ=0.389 bottleneck = same E1/E2 equidistribution for
   prefix sums. No elementary closure; obstruction stated exactly. Report in SCRATCH_wave10/.
 
+## Wave-12 log (2026-12-26, continuation; compute discipline: ≤1 heavy core, persistent scratch)
+
+- W12 #02 (residue-skewed emergence, INTEGRATED `lean/Erdos470/ResidueCore.lean`, build 8745):
+  **Theorem D (all ℓ≥3):** all support primes in one narrow skewed segment [G,H]
+  (5H+1<6G, 6H+1<7G, t≥14) ⟹ B1(H)={1}∪C, 6-sum range residue-isolated (j=6 only,
+  residues {6a,6a+1}) ⟹ hole near M₆ in every centred interval with A≤pmax: A*>pmax provably.
+  But I(M)≤e^{0.086}<1.10 by counting (t≤0.151G/ℓ+1 + squeeze) ⟹ inadmissible; squeeze forces
+  prefix reciprocal mass ≥0.553 (ℓ=3). **Theorem E (completed segment):** Lemma U + bound (i)
+  Δ*≤G unconditional ⇒ wave11 A′ at k₀=1 reduces to datum L₀≥G−1 + size A₀≤H−G; exchange
+  lemma reduces datum to initial-segment finite checks. Exact computations (bitset DP
+  cross-validated): pure ≡1(3)/≡1,2(5) first-149/200: A*=302/1192/768≤pmax (inadmissible
+  controls I_sup<1.52); segment-only G=50021,t=345: A*=2,172,519=37.8·pmax (Thm D witness);
+  exactly admissible completed family (full prefix 29..937 + 149 primes ≡1(3) in
+  [20011,23029], I=1.9999132474 exact, q=23039): A₀*=88, Δ*=20011≤L₀+1 (margin ×770),
+  A_new=20099≤pmax, full A*=88; pure ≡1(3) crossing family (pmax=1380889 admissible):
+  A*≤302 via all-fit divisor propagation. Lean arithmetic cores only (hole_near_top3,
+  hole_in_centered, datum_of_L0, anew_le — axioms ok, coordinator compile EXIT0).
+  Residual: closed-form datum L₀≥G−1 arbitrary prefixes (R1), wide segments unchanged.
+
 ## Wave-11 log (2026-12-26, continuation; compute discipline: ≤1 heavy core, persistent scratch)
 
 - W11 #05 (q-prime a=1 ≥3 nonsquare, INTEGRATED `lean/Erdos470/ThreeStrip.lean`, build 8743):
