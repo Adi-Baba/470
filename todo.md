@@ -603,6 +603,19 @@ No other sublemma is outstanding; every statement in `PROOF_STATUS.md` maps to o
   71/77/75, margins 47/53/51 — no new glue needed); E=24 direct from S0 both exceptions;
   β_a E=26,q>26 nonexistence residual flagged.
 
+- W7 #08 (cap-276 Lean, INTEGRATED `lean/Erdos470/Cap276.lean`, build 3168): base slices
+  formalized ZERO native_decide (EXIT0 own rerun; decide thms axioms ⊆[propext,Quot.sound]):
+  `w7_slack71_of_le_276` (47<D≤276⇒slack≥71) + `w7_slack_nonneg_of_le_276` (D≤276⇒slack≥0)
+  under odd pmax≤23 D|M D<q 2q/(q+1)<I(M) (bare ∀M false: M=D=49 slack −17). Method:
+  Ψ'≥σ(D) + kernel-decide classifiers (45 bad-71 D, first 49) + per-D pruned DFS (w7CheckD×45).
+- WAVE-7 FREEZE (2026-12-26, commit a4e9f2d): build 3168 jobs, 61 modules, exactly 10 sorry.
+  Wave-8 targets: (i) centre seed emergence general (Hseg/GEND discharge) + H-bridge3 general
+  + freak/BND restatement t≥LB(pmin); (ii) (Rmid71-D) direct71 doubling targets co>23;
+  (iii) Base47′ D>276 general Fit27/26 + T2b Assembly-N leaf; (iv) q-prime remaining cells
+  (a1 nonsquarefree ω≥4 + squarefree ω≥8 + β≥7m>100; a2ω≥4 rest; a≥3ω≥3; (7,4)f≥2);
+  (v) tiny PRES ω≥4 + T7/T9′/PRES-t; (vi) Lean: Rmax71 cap-trichotomy + wave4 case assembly
+  formalization, Wiring ledger discharge (w7FamSlack/w7PowGe4).
+
 ## Wave-6 log (2026-12-26, external-theory incorporation)
 
 - W6 #08 (Lean, INTEGRATED `lean/Erdos470/PrimDiv.lean`, build 3152): prime-index primitive

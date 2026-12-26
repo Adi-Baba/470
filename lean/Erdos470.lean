@@ -27,6 +27,9 @@ import Erdos470.L42Cells2
 import Erdos470.Wiring
 import Erdos470.Rmid71
 import Erdos470.Cap276
+import Erdos470.TopShift
+import Erdos470.Final
+import Erdos470.Trichotomy
 import Erdos470.Regime1Base
 import Erdos470.Lifting
 import Erdos470.Slack
