@@ -40,6 +40,8 @@ import Erdos470.AdaptiveTop
 import Erdos470.GrowthN
 import Erdos470.KsumStep
 import Erdos470.TwoPrime
+import Erdos470.Rmid71DTail
+import Erdos470.L42A2Rest2
 import Erdos470.Regime1Base
 import Erdos470.Lifting
 import Erdos470.Slack
