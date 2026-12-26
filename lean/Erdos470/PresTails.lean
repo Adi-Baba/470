@@ -57,7 +57,7 @@ theorem strip_den_pos_of {m q C S x r σx : ℤ} {a : ℕ}
   nlinarith
 
 /-- `σ(x^a) ≥ x^a + 1` from `σx * (x-1) = x^(a+1) - 1`, `2 ≤ x`, `1 ≤ a`. -/
-theorem sigma_prime_pow_ge {x σx : ℤ} {a : ℕ}
+theorem presT_sigma_prime_pow_ge {x σx : ℤ} {a : ℕ}
     (hσ : σx * (x - 1) = x ^ (a + 1) - 1) (hx : 2 ≤ x) (ha : 1 ≤ a) :
     x ^ a + 1 ≤ σx := by
   have hxa : x ≤ x ^ a := by
