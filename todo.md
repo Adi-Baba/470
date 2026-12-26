@@ -617,6 +617,40 @@ No other sublemma is outstanding; every statement in `PROOF_STATUS.md` maps to o
 
 ## Wave-11 log (2026-12-26, continuation; compute discipline: ≤1 heavy core, persistent scratch)
 
+- W11 skeptic #09 (coordinator rerun hpre2 PASS): H11 powerful hunt complete-in-box
+  (ω=4,5, N≤10¹², I∈(2,2.2]: 2241 candidates, 0 hits); residue emergence no A*>pmax (exact
+  A* at X=pmax/10⁶ all skewed families + 5 admissible tuned A*=88≤pmax); GrowthM box complete
+  (1169 feasible M, 24280 evals, 0 hits, tightest slack 106@(1125,7,375) A=24);
+  **Hpre HIT (prime-only reading only):** sparse-gap prefixes X=10000 (W=153314) + X=50000
+  (W=3680594): centred-ℓ=0<2152 under S={1}∪primes convention (bitset exact, rerun PASS);
+  ℓ_max survives (2588/17087) and B1(P0) reading NO hit (A*=88, ℓ=1458012/6376132).
+  COORDINATOR RULING: operative Hpre-scale is B1-divisor form (wave11#03 v2 + wave12#02
+  Theorem E datum Δ*≤L0+1) — stands; prime-only centred-ℓ statement false for sparse
+  prefixes (already superseded, cf. wave10#02 residue obstruction). No action needed.
+- W11 #02 (residue-skewed seed, INTEGRATED `lean/Erdos470/ResidueCore.lean`, build 8745):
+  **Theorem D (all ℓ≥3):** narrow skewed segment [G,H] (5H+1<6G, 6H+1<7G, t≥14) ⟹
+  B1(H)={1}∪C, 6-sum residue-isolated ({6a,6a+1}) ⟹ hole in every centred interval A≤pmax:
+  A*>pmax provably — but I(M)≤e^{0.086}<1.10 ⟹ inadmissible; squeeze forces prefix mass
+  ≥0.553 (ℓ=3). **Theorem E (completed segment):** Lemma U + bound (i) Δ*≤G unconditional ⇒
+  wave11 A′ at k₀=1 reduces to datum L₀≥G−1 + size A₀≤H−G; exchange lemma ⇒ datum reduces to
+  initial-segment finite checks. Exact: pure ≡1(3)/≡1,2(5) first-149/200 A*=302/1192/768≤pmax
+  (inadmissible controls I_sup<1.52); segment-only G=50021,t=345: A*=2172519=37.8·pmax (Thm D
+  witness); admissible completed family (prefix 29..937 + 149 primes ≡1(3) in [20011,23029],
+  I=1.9999132474 exact, q=23039): A₀*=88, Δ*=20011≤L₀+1 (×770), A_new=20099≤pmax, full A*=88;
+  pure ≡1(3) crossing (pmax=1380889 admissible): A*≤302. Lean arithmetic cores only
+  (hole_near_top3, hole_in_centered, datum_of_L0, anew_le — coordinator compile EXIT0 +
+  axiom spot-checks). Residual: closed-form datum L₀≥G−1 arbitrary prefixes (R1).
+- W11 #04 (GrowthM assembly, INTEGRATED `lean/Erdos470/GrowthM2.lean`, build 8744): below-q
+  GrowthM DISCHARGED from 4 corrected Props (w8F1/w8F2/w9LiftCorr/w9StepCorr) + admissibility
+  + Base47′ mass (w11_growthM_below_q_of_T2a; D≤47 batch mass, 47<D<q via
+  w9_Rmax71_forall_corr + slack_ge_iff_Psi_ge). Exceptional A=27/26: slack71 short by 2A−48;
+  transfer w11_slackM_below_q_of_slackMq (Fit77/75 ⟹ exc slack). Large range q≤D<M: NOT
+  implied by Rmid71* (qΨ′ term double-counted in w904 decomp) — residual hlargeSlack
+  (Ψ′-alone/direct71 form) via w112Direct71Large (>1081 incl >1e8 gap, wave8#01 form) +
+  w112Direct71Cap (T0, q≤D≤1081; Cap276 needs D<q). Full assembly w11_growthM_of_T2a_direct +
+  w11_growthN_of_T2a_direct plug into w904 verbatim. Compile catch: generalised Ψ′ hyp needs
+  2D+2A≤Ψ′+1 (D+2A form short by D). 12 thms axioms ok (coordinator rerun EXIT0 niced).
+
 - W11 #05 (q-prime a=1 ≥3 nonsquare, INTEGRATED `lean/Erdos470/ThreeStrip.lean`, build 8743):
   ω=6 exactly-three-nonsquare NOT closed — obstruction quantified: near-boundary subset limit
   (5²,19³,367^sup,29179^sq) gap −2075/586006292208≈−3.5×10⁻⁹ to 21/16 (66 primes gap<10⁻⁶);
