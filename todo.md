@@ -557,6 +557,14 @@ No other sublemma is outstanding; every statement in `PROOF_STATUS.md` maps to o
   X=P_{m+2}^max automatic H-top_{m+3} + chain≥m+3 inheritance over chain-valid core (Lean
   E_le_sum_batch/E_shift_ge/mul_partial3_le_partial4). Bridge3 proved under Hcore3 (m=2 ×40.91,
   m=3 ×1.70). Coordinator rerun PASS.
+- W8 #05 (q-prime a≥2 rest, INTEGRATED `lean/Erdos470/L42A2Rest.lean`, build 3172): dichotomy
+  restated exactly (∀ splits gcd(σ(u),q)∣r; q∣σ(u)⇒(4,7,7) general a — brief's either/or was
+  inverted, Case-B a=2 selects q∤σ(3²) forcing no split, (i) m≥10 stays open). Closed (ii):
+  pmin=5,m=4 (all a≥3) + pmin=5,m=7 (a≥5) via I(n)≥31/25 vs ≤189/160 resp ≤3159/2548 (Lean
+  w805_cell_m4/m7_false, axioms ok; script rerun PASS). (iii) f≥2: mod9 eliminates no class;
+  T-lower vacuous; σ(7^e)∣3^a·l^f+r corollaries. **Wave7 flaw:** §2 Π≥ at smallest primes wrong
+  direction (counterexample 7,19,10007,10009,10037: Π≈1.2319<1.3779) — wave7 ω≥5 deficit
+  subcase REOPENED (ω=4 generation unaffected).
 - W8 #09 (final assembly, INTEGRATED `lean/Erdos470/Final.lean`, build 3171): capstone v2
   `w8_no_odd_weird_of_all`, 22 thms axioms ok. Ledger 11 hyps: H6-H11 tractable (T4 char,
   small-t, lemma42_re, PRES-ish, FamSlack, PowGe4)... exact: H1 Base47′ enum, H2 Fit27/26,
@@ -593,6 +601,7 @@ No other sublemma is outstanding; every statement in `PROOF_STATUS.md` maps to o
   Residual: ω≥4 PRES (odd-weird strength), T7/T9′/PRES-t open.
 - W7 #06 (q-prime cells, INTEGRATED `lean/Erdos470/L42Cells2.lean`, build 3165): Option A
   CLOSED: a=2,ω≥4,m=4,pmin=7,q₂≥19 impossible (ω≥5 deficit D*≥0.120727>Σδ≤0.068633;
+  [ω≥5 part REOPENED by W8 #05: Π≥ wrong direction, counterex Π≈1.2319<1.3779; ω=4 stands];
   ω=4 generation 75,419 supports/1.5M nodes 0 solutions; peeling lemma I(core)<63/52).
   Remaining: m≥10, pmin≥11 (m=4), a≥3ω≥3, (7,4)f≥2.
 - W7 #03 (seed emergence, INTEGRATED `lean/Erdos470/ShiftChain.lean`, build 3163): NO
