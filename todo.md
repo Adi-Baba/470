@@ -750,6 +750,12 @@ No other sublemma is outstanding; every statement in `PROOF_STATUS.md` maps to o
   `w16_w8FitMain_of_F1 : w8F1 → w9LiftHypCorr → w9StepCostHypCorr → w16RmidEnumProp → w8FitMain`
   (axioms 10/10 standard-3, coordinator EXIT0). Residual = single named Prop `w16RmidEnumProp`
   (Ecap/Edfs/Elarge/Etop/EmarginSmall finite slicings, shapes from wave10/11 reports).
+- W17 #04/kernel-conv (designs, compile gate-pending): checker+soundness for w12Enum6138
+  (11,520 raw / 1,126 necessary instances, band24-failures exactly the 8 exceptional) and
+  w16RmidEnumProp components. Key: Edfs 38.4M raw → **250 maximal frontier patterns**
+  (monotonicity pivot; feasible only as frontier certificate). Elarge/Etop NOT finite
+  (per-instance parts proved; analytic reduction needed); EmarginSmall split q≤47/q>47.
+  10 small decide samples only; full evaluations not run (directive).
 - W17 #02/T7-rem (math pivot): 2012 → 1764 genuine; 248 proved vacuous (191 by δ/gcd
   valuation, 25+2 by window, 32 by phase-2 small-band m-interval). Obstruction proved:
   genuine states have nonempty alive band + gcd-compatible r, so sup/min+gcd cannot kill
