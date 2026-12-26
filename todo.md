@@ -749,6 +749,19 @@ No other sublemma is outstanding; every statement in `PROOF_STATUS.md` maps to o
   (R-C: dq∈Σ(M) point membership) + R-B window criterion (full-batch seed, size side proved;
   prime-in-window existence open). TODO wave-14: capstone restructure — Final `w8CentreTopJ`
   is false as stated; replace by `w13CentreTopJ'` + GEND-direct hypothesis, case-split adapters.
+- W12 #04-alt (INTEGRATED `lean/Erdos470/T4CharAlt.lean`, build 8759): independent presence
+  taxonomy compiled EXIT0 (coordinator-verified): <88 prime-sum iff (`w12_pres_iff_support88`),
+  pres⇒s=1∨≥29, centre-cover⇒presence; conditional `w12_w8T4Char_of_centre` /
+  `w12_w8SmallTPres_of_centre` from residuals (w12T4CentreResid/w12TinyPresResid/
+  w12D1PresResid/w12SmallTCentreOrSupport). Flags: centre-at-t vacuous for H7 (A≥88 barrier,
+  support form effective); mixed route proves pp not H7-presence. Independently re-ran sliver
+  cert: PASS.
+- W13 #04/MIDmix (INTEGRATED `lean/Erdos470/MidMix.lean` gap lemmas, build 8759): horn (a) —
+  verified counterexample family A*(B1(pmax))>pmax with m_low=0.304 (A*/pmax=14.0) UNDER the
+  integrated admissibility (w606Adm/w8CentreTopJ have NO q>pmax clause). Under strengthened
+  (INT) q>pmax all hunt families pass (A*≤88/336/59). ⇒ repaired H5 also needs (INT) clause
+  (or B1(P0²) seed + TopJ bridge; conditional (SEED)+(DATUM)+(SIZE)+(THR)⇒emergence proved,
+  gap datum σ(U)≥2G−H). Repaired Prop (MID_P^mix-B1-R) in report.
 - W13 #02/F1 (INTEGRATED `lean/Erdos470/F1Gen.lean`, build 8757): CORRECTIONS — `w8F1` is the
   M-form slack statement (not σ-form; that's w8F2, closed); deficient count is **8,623**
   (not 1,843) odd 23-smooth D≤10⁸, all pass DFS replica (5.38M nodes). Proved: generic
