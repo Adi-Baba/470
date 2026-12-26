@@ -598,6 +598,15 @@ No other sublemma is outstanding; every statement in `PROOF_STATUS.md` maps to o
 
 ## Wave-11 log (2026-12-26, continuation; compute discipline: ≤1 heavy core, persistent scratch)
 
+- W11 #05 (q-prime a=1 ≥3 nonsquare, INTEGRATED `lean/Erdos470/ThreeStrip.lean`, build 8743):
+  ω=6 exactly-three-nonsquare NOT closed — obstruction quantified: near-boundary subset limit
+  (5²,19³,367^sup,29179^sq) gap −2075/586006292208≈−3.5×10⁻⁹ to 21/16 (66 primes gap<10⁻⁶);
+  tail primes ~10⁸, core exponents α₁₉,α₃₆₇ unbounded by window alone — prime-to-p₆ DFS
+  explodes; finish must be core₄+hyperbola divisor per core (Template F (S)/(X) reconstruction),
+  not yet run. Proved: generalised two-prime strip arbitrary tail exponents b,c≥1 (Lean,
+  axioms ok), mod-strip s∣16σ(C)−7, s≤16σ(C)−7 ∀three largest prime powers, fixed-prime-tuple
+  exponent theorem + exact solver (0 solutions in window tuples ≤61). Load discipline kept
+  (only sub-second probes until load<3.5).
 - W11 #02 (residue-skewed seed, math; Lean UNCOMPILED parse error Σ binder): residue skew does
   NOT obstruct emergence via mixed-k union coverage; singleton σ-gap segment is exact boundary.
   Lemma U (union over k gaps≤Δ* unconditional via exists_kSum_Ioc; level gaps≤G pairing,
