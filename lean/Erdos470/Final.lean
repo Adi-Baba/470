@@ -936,4 +936,56 @@ theorem w8_no_odd_weird_of_all
       hT4Char hSmallTPres hL42 hTinyRes)
     (w8_powerful_all hFamCond hPowGe4) n hn hw
 
+/-- **Wave-14 main lemma (pp-slot H5′)**: like `w8_main_lemma_of_all` but the
+centre slot is the direct pseudoperfectness leaf (supplied downstream by
+`w14_pp_of_w13_or_GEND` in `H5Restructure.lean` from `w13CentreTopJ'` +
+`w13GENDdirect`), bypassing the false `centre_hypothesis` ht88 form. -/
+theorem w14_main_lemma_of_all
+    (hBaseEnum : w8BaseEnum) (hFitExc : w8FitExc) (hFit : w8FitMain)
+    (hT2b : ∀ (M q : ℕ), q.Prime → ¬ q ∣ M → Odd q → 0 < M → Odd M →
+      0 < deficiency M → (2 * q : ℚ) / (q + 1) < I M → I M < 2 →
+      RegimeI M → ¬ w606PmaxLE23 M →
+      (24 : ℤ) ≤ 2 * (M : ℤ) - ((q : ℤ) + 1) * deficiency M →
+      ExcessReprN (M * q))
+    (hCentrePP : ∀ (M q : ℕ), 1 < M → Odd M → 0 < deficiency M →
+      (∀ p : ℕ, p.Prime → p ∣ M → 29 ≤ p) → q.Prime → ¬ q ∣ M →
+      (2 * q : ℚ) / (q + 1) < I M → dnat M * q ≤ cap M →
+      88 ≤ cap M - dnat M * q → Pseudoperfect (M * q))
+    (hT4Char : w8T4Char) (hSmallTPres : w8SmallTPres)
+    (hL42 : w606Lemma42RE) (hTinyRes : w8TinyResidual) :
+    ∀ (M q : ℕ), q.Prime → ¬ q ∣ M → Odd q → 0 < M → Odd M →
+      0 < deficiency M → (2 * q : ℚ) / (q + 1) < I M → I M < 2 →
+      Pseudoperfect (M * q) :=
+  w606_main_lemma_of_regimes_pp
+    (w8_hRegimeI hBaseEnum hFitExc hFit hT2b)
+    hCentrePP
+    (w8_hT4_of_char hT4Char)
+    (w8_hSmallT_of_pres hSmallTPres)
+    (w8_htiny_of_residual hL42 hTinyRes)
+
+/-- **Capstone v3 (wave-14): no odd weird number**, modulo the ledger with
+H5 replaced by the pp-leaf (H5′ from `w13CentreTopJ'` + `w13GENDdirect`
+via `H5Restructure.w14_pp_of_w13_or_GEND`; composition theorem there).
+The v2 capstone above retains the FALSE `w8CentreTopJ` hypothesis and is
+deprecated (kept for the Wiring v1 chain). -/
+theorem w14_no_odd_weird_of_all
+    (hBaseEnum : w8BaseEnum) (hFitExc : w8FitExc) (hFit : w8FitMain)
+    (hT2b : ∀ (M q : ℕ), q.Prime → ¬ q ∣ M → Odd q → 0 < M → Odd M →
+      0 < deficiency M → (2 * q : ℚ) / (q + 1) < I M → I M < 2 →
+      RegimeI M → ¬ w606PmaxLE23 M →
+      (24 : ℤ) ≤ 2 * (M : ℤ) - ((q : ℤ) + 1) * deficiency M →
+      ExcessReprN (M * q))
+    (hCentrePP : ∀ (M q : ℕ), 1 < M → Odd M → 0 < deficiency M →
+      (∀ p : ℕ, p.Prime → p ∣ M → 29 ≤ p) → q.Prime → ¬ q ∣ M →
+      (2 * q : ℚ) / (q + 1) < I M → dnat M * q ≤ cap M →
+      88 ≤ cap M - dnat M * q → Pseudoperfect (M * q))
+    (hT4Char : w8T4Char) (hSmallTPres : w8SmallTPres)
+    (hL42 : w606Lemma42RE) (hTinyRes : w8TinyResidual)
+    (hFamCond : w8FamCond) (hPowGe4 : w7PowGe4)
+    (n : ℕ) (hn : Odd n) (hw : Weird n) : False :=
+  w7_no_odd_weird_aux
+    (w14_main_lemma_of_all hBaseEnum hFitExc hFit hT2b hCentrePP
+      hT4Char hSmallTPres hL42 hTinyRes)
+    (w8_powerful_all hFamCond hPowGe4) n hn hw
+
 end Erdos470

@@ -427,6 +427,36 @@ theorem w606_main_lemma_of_regimes_with_regime2_centre
   exact main_lemma_of_regimes hRegimeI (w606_centre_iff.mpr hcentreR2)
     hT4 hSmallT htiny M q hq hqn hqodd hM0 hM hdef hIlo hIhi
 
+/-- **Wave-14 pp-slot plug-in**: `main_lemma_of_regimes_pp` with the centre
+slot supplied as a direct pseudoperfectness leaf (bypassing the false
+`centre_hypothesis` ht88 form on GEND instances). -/
+theorem w606_main_lemma_of_regimes_pp
+    (hRegimeI : ∀ (M q : ℕ), q.Prime → ¬ q ∣ M → Odd q → 0 < M → Odd M →
+      0 < deficiency M → (2 * q : ℚ) / (q + 1) < I M → I M < 2 → RegimeI M →
+      (24 : ℤ) ≤ 2 * (M : ℤ) - ((q : ℤ) + 1) * deficiency M → ExcessReprN (M * q))
+    (hcentrePP : ∀ (M q : ℕ), 1 < M → Odd M → 0 < deficiency M →
+      (∀ p : ℕ, p.Prime → p ∣ M → 29 ≤ p) → q.Prime → ¬ q ∣ M →
+      (2 * q : ℚ) / (q + 1) < I M → dnat M * q ≤ cap M →
+      88 ≤ cap M - dnat M * q → Pseudoperfect (M * q))
+    (hT4 : ∀ (M q : ℕ), q.Prime → ¬ q ∣ M → Odd q → 0 < M → Odd M →
+      0 < deficiency M → (2 * q : ℚ) / (q + 1) < I M → I M < 2 → RegimeII M →
+      2 * (M : ℤ) - ((q : ℤ) + 1) * deficiency M < (M : ℤ) →
+      Pseudoperfect (M * q))
+    (hSmallT : ∀ (M q : ℕ), q.Prime → ¬ q ∣ M → Odd q → 0 < M → Odd M →
+      0 < deficiency M → (2 * q : ℚ) / (q + 1) < I M → I M < 2 → RegimeII M →
+      (M : ℤ) ≤ 2 * (M : ℤ) - ((q : ℤ) + 1) * deficiency M →
+      cap M - dnat M * q < 88 → Pseudoperfect (M * q))
+    (htiny : ∀ (M q : ℕ), q.Prime → ¬ q ∣ M → Odd q → 0 < M → Odd M →
+      0 < deficiency M → (2 * q : ℚ) / (q + 1) < I M → I M < 2 →
+      2 * (M : ℤ) - ((q : ℤ) + 1) * deficiency M ≤ 22 →
+      Pseudoperfect (M * q)) :
+    ∀ (M q : ℕ), q.Prime → ¬ q ∣ M → Odd q → 0 < M → Odd M →
+      0 < deficiency M → (2 * q : ℚ) / (q + 1) < I M → I M < 2 →
+      Pseudoperfect (M * q) := by
+  intro M q hq hqn hqodd hM0 hM hdef hIlo hIhi
+  exact main_lemma_of_regimes_pp hRegimeI hcentrePP
+    hT4 hSmallT htiny M q hq hqn hqodd hM0 hM hdef hIlo hIhi
+
 /-! ## 3. Tiny discharge skeleton -/
 
 /-- Tiny admissibility bundle: `w606Adm` + Assembly `htiny` bound `E ≤ 22`. -/

@@ -230,6 +230,25 @@ theorem w14_pp_of_w14INT_or_GEND (hC : w14CentreTopJ2) (hG : w13GENDdirect) :
       (w14_exists_centre_of_w14CentreTopJ2 hC h1M hOdd hdef hpmin hq hIlo
         hdqcap ht88 hint hGEND)
 
+/-- **Composed capstone (wave-14 surgery stage 3)**: Final's
+`w14_no_odd_weird_of_all` (pp-slot H5′) with the leaf supplied from
+`w13CentreTopJ'` + `w13GENDdirect`. Replaces the deprecated v2 capstone
+whose `w8CentreTopJ` hypothesis is false on GEND instances. -/
+theorem w14_no_odd_weird_of_H5' (hC : w13CentreTopJ') (hG : w13GENDdirect)
+    (hBaseEnum : w8BaseEnum) (hFitExc : w8FitExc) (hFit : w8FitMain)
+    (hT2b : ∀ (M q : ℕ), q.Prime → ¬ q ∣ M → Odd q → 0 < M → Odd M →
+      0 < deficiency M → (2 * q : ℚ) / (q + 1) < I M → I M < 2 →
+      RegimeI M → ¬ w606PmaxLE23 M →
+      (24 : ℤ) ≤ 2 * (M : ℤ) - ((q : ℤ) + 1) * deficiency M →
+      ExcessReprN (M * q))
+    (hT4Char : w8T4Char) (hSmallTPres : w8SmallTPres)
+    (hL42 : w606Lemma42RE) (hTinyRes : w8TinyResidual)
+    (hFamCond : w8FamCond) (hPowGe4 : w7PowGe4)
+    (n : ℕ) (hn : Odd n) (hw : Weird n) : False :=
+  w14_no_odd_weird_of_all hBaseEnum hFitExc hFit hT2b
+    (w14_pp_of_w13_or_GEND hC hG) hT4Char hSmallTPres hL42 hTinyRes
+    hFamCond hPowGe4 n hn hw
+
 end Erdos470
 
 -- Axiom audit (expected: standard-3 only for every entry).

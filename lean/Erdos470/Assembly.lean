@@ -218,6 +218,54 @@ theorem main_lemma_of_regimes
       · have hEM' : 2 * (M : ℤ) - ((q : ℤ) + 1) * deficiency M < (M : ℤ) := by omega
         exact hT4 M q hq hqn hqodd hM0 hM hdef hIlo hIhi hRII hEM'
 
+/-- **Wave-14 pp-slot variant** of `main_lemma_of_regimes`: the centre
+slot is replaced by a direct pseudoperfectness leaf (`hcentrePP`), because
+`Regime2.centre_hypothesis` (ht88 form) is FALSE on GEND instances
+(wave13#03). Supplied by `w14_pp_of_w13_or_GEND` (`H5Restructure.lean`)
+from `w13CentreTopJ'` + `w13GENDdirect`. -/
+theorem main_lemma_of_regimes_pp
+    (hRegimeI : ∀ (M q : ℕ), q.Prime → ¬ q ∣ M → Odd q → 0 < M → Odd M →
+      0 < deficiency M → (2 * q : ℚ) / (q + 1) < I M → I M < 2 → RegimeI M →
+      (24 : ℤ) ≤ 2 * (M : ℤ) - ((q : ℤ) + 1) * deficiency M → ExcessReprN (M * q))
+    (hcentrePP : ∀ (M q : ℕ), 1 < M → Odd M → 0 < deficiency M →
+      (∀ p : ℕ, p.Prime → p ∣ M → 29 ≤ p) → q.Prime → ¬ q ∣ M →
+      (2 * q : ℚ) / (q + 1) < I M → dnat M * q ≤ cap M →
+      88 ≤ cap M - dnat M * q → Pseudoperfect (M * q))
+    (hT4 : ∀ (M q : ℕ), q.Prime → ¬ q ∣ M → Odd q → 0 < M → Odd M →
+      0 < deficiency M → (2 * q : ℚ) / (q + 1) < I M → I M < 2 → RegimeII M →
+      2 * (M : ℤ) - ((q : ℤ) + 1) * deficiency M < (M : ℤ) →
+      Pseudoperfect (M * q))
+    (hSmallT : ∀ (M q : ℕ), q.Prime → ¬ q ∣ M → Odd q → 0 < M → Odd M →
+      0 < deficiency M → (2 * q : ℚ) / (q + 1) < I M → I M < 2 → RegimeII M →
+      (M : ℤ) ≤ 2 * (M : ℤ) - ((q : ℤ) + 1) * deficiency M →
+      cap M - dnat M * q < 88 → Pseudoperfect (M * q))
+    (htiny : ∀ (M q : ℕ), q.Prime → ¬ q ∣ M → Odd q → 0 < M → Odd M →
+      0 < deficiency M → (2 * q : ℚ) / (q + 1) < I M → I M < 2 →
+      2 * (M : ℤ) - ((q : ℤ) + 1) * deficiency M ≤ 22 →
+      Pseudoperfect (M * q))
+    (M q : ℕ) (hq : q.Prime) (hqn : ¬ q ∣ M) (hqodd : Odd q) (hM0 : 0 < M)
+    (hM : Odd M) (hdef : 0 < deficiency M)
+    (hIlo : (2 * q : ℚ) / (q + 1) < I M) (hIhi : I M < 2) :
+    Pseudoperfect (M * q) := by
+  have hM1 : 1 < M := one_lt_of_admissible hq hM0 hIlo
+  by_cases htinyCase : 2 * (M : ℤ) - ((q : ℤ) + 1) * deficiency M ≤ 22
+  · exact htiny M q hq hqn hqodd hM0 hM hdef hIlo hIhi htinyCase
+  · have hE24 : (24 : ℤ) ≤ 2 * (M : ℤ) - ((q : ℤ) + 1) * deficiency M := by
+      obtain ⟨k, hk⟩ := even_excessInt hq hqodd hqn
+      omega
+    rcases regimeI_or_regimeII M with hRI | hRII
+    · exact pseudoperfect_of_excessReprN
+        (hRegimeI M q hq hqn hqodd hM0 hM hdef hIlo hIhi hRI hE24)
+    · by_cases hEM : (M : ℤ) ≤ 2 * (M : ℤ) - ((q : ℤ) + 1) * deficiency M
+      · have hdqle : dnat M * q ≤ cap M := dnat_mul_le_cap_of_excess_ge hdef hEM
+        by_cases ht88 : 88 ≤ cap M - dnat M * q
+        · exact hcentrePP M q hM1 hM hdef hRII hq hqn hIlo hdqle ht88
+        · have ht88' : cap M - dnat M * q < 88 := by omega
+          exact hSmallT M q hq hqn hqodd hM0 hM hdef hIlo hIhi hRII hEM ht88'
+      · have hEM' : 2 * (M : ℤ) - ((q : ℤ) + 1) * deficiency M < (M : ℤ) := by omega
+        exact hT4 M q hq hqn hqodd hM0 hM hdef hIlo hIhi hRII hEM'
+
+
 /-! ## (2) The reduction `Main Lemma ⟹ no odd weird` (05 §4) -/
 
 /-- **Scaling (05 Lemma 1.1), proved for every multiplier** `k ≥ 1`:
