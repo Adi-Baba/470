@@ -702,6 +702,23 @@ No other sublemma is outstanding; every statement in `PROOF_STATUS.md` maps to o
   (axioms ok, coordinator compile EXIT0). ω≥5 residuals: (R5-batch) p₁≥53 (necessarily ω≥443)/
   sparse-small-support — w8_bandK inapplicable; (R5-slack) pattern lemma; (R-smallE-pow) +
   (PRES6-pow)/(PRES18-pow) strip equations (e.g. 5^α(5σ(M)−8M)=σ(M)+24).
+- W12 #02/FitExc (INTEGRATED `lean/Erdos470/FitExc.lean`, build 8752): core-divisor route —
+  cores 51051∣M (βa)/2206413∣M (βb), slack transfer D<q, slices slack≥77/75 for 47<D≤276
+  D|M D<q (finite decide; unrestricted DFS fails at D=49, core sums supply it), propagation,
+  q≤64/29 corollaries. **H2 reduced to single residual Prop `w12StepCostFit`** (276<D ∨ q≤D
+  incl q∣D≤276 + σ-excess ≥27/26; wave8#07 step-cost math). Axioms ok, coordinator EXIT0.
+- W12 #03/FamSlack (INTEGRATED `lean/Erdos470/FamSlack.lean`, build 8752): pairing route —
+  μ-dominance (every abundant powerful triple dominates (2,2,2)@7/(3,2,2)@11/(3,3,2)@13/
+  (4,2,2)@13), excess E≥921≥24 FULL, D≤276 via Cap276 q=277 FULL, D>276 via M-truncation +
+  pairing Ψ'_M(D)=σ(M)−M·T interface `w1203_slack71_of_I_T`. Finite/BIG profile checks exact
+  (margins ≥629 finite, ≥916 all-d; thresholds Tglob (5,3,3)/(6,4,3)/(7,5,3)). Residual:
+  in-kernel formalisation of finite profile list (156 profiles) feeding interface.
+  Bracket route (sibling) complementary, 1 Lean error left (line81 rw), fix round running.
+- W12 #06/skeptic (math, clean): powerful ω=5: 267 in-window all E∈Σ 0 hits; ω=6 box-empty
+  except class-C N>10¹² residual (named). Residue: A* exact at B1(pmax)/B1(10⁶), none >pmax;
+  new admissible pure ≡1(3) instance A*=146. Hpre: no ℓ<2152 pressure (sparse A*=88,
+  ℓ≥1.45M); ≡1(5)≥29 prefix incomplete at 400k flagged open (mass 0.3396). GrowthM: M≤10¹⁰
+  complete 114,236 pairs 0 negative.
 - W12 #04 (H6/H7, INTEGRATED `lean/Erdos470/T4Char.lean`, build 8750): **H6 as stated in
   Final was FALSE** — general-d sliver `cap≤E<M, E≥841, d≥2` refuted all 3 disjuncts
   (exact cert: 157 primes ≥29 + 101², q₀=16529>pmax=983, Lean `w12_04_H6_disj_false`).
