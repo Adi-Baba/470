@@ -622,6 +622,26 @@ No other sublemma is outstanding; every statement in `PROOF_STATUS.md` maps to o
   (900 combos 0 solutions, script rerun PASS); residual f=2,l>133. (A) a=2ω≥5 redo NOT closed
   (correct-direction deficit insufficient; needs fixed-ω=5 generation + uniform ω≥6 tail);
   (C) gcdCK=2·gcd(σ(3^a),q)∈{2,2q} under 3∤m, no a-bound yet.
+- W10 #02 (Hseg-mid/Hpre-int, INTEGRATED `lean/Erdos470/KsumHpre.lean`, build 8741):
+  **(Hseg-mid∞) PROVED for full segments** modulo E1 (Vinogradov–Vaughan) + E2
+  (Siegel–Walfisz) named inputs: major arcs R_k(n)≥c'_k t^k/G (singular series 𝔖_k≥2c_k>0,
+  σ_ℓ≥1−(ℓ−1)^{1−k}), minor arcs sup^{k-2}t; distinctness transfer via uniform
+  R_{k-2}≤C_{k-2}t^{k-2}/G. Retained start 10.15G, trim E≤0.15G, A≤11G when a≤0.85G.
+  Exhaustive G∈(20000,30000]: 983/983 central gap=2 all k=8..16 (coordinator rerun PASS);
+  sampled to G=999983 pass. Sparse/refutation: mod-3 residue clusters fail (fixed-k gap 6,
+  combined >2 to ~78G) — fullness/equidistribution is right hypothesis; residue-skewed
+  clusters residual (A≤pmax size-route remark). (Hpre-int): Lean corollaries package
+  non-initial form (emergence_centered_of_noninitial_pre, exists_kSum_Ioc iterated Lemma 2.1);
+  ℓ=2152 proved when mass-0.389 prefix ends ≤151; general reduced to (Hpre-scale).
+  Residuals: effective G₀ vs (10⁶,G₀), (Hpre-scale), residue-skewed clusters.
+- W10 #06 (q-prime a≥2 rest, INTEGRATED `lean/Erdos470/L42A2Rest2.lean`, build 8740):
+  Dichotomy restated exactly (general-a conditional either/or; (B) m≥10 route invalid as
+  briefed; ρ=0 excluded by re_small_cases ρ odd). **(7,4) e≥4,a≥6,f≥3 CLOSED completely**
+  (key-E identity ⇒ S=1,f=3 ⇒ (D−1)(K−1)=3ρ≤33 ⇒ 7^{e+1}≤68<7^5; Lean w905_*). f=2 reduced:
+  parity S≥4 even, sandwich 7^{e+1},3^{a+1}≤l²−2l+34, min=1⇒l≤133 finite-checked (900 combos
+  0 solutions; script rerun PASS). (A) a=2ω≥5 redo NOT closed (correct-direction deficit
+  insufficient; needs fixed-ω=5 generation + uniform ω≥6 tail); (C) gcdCK=2·gcd(σ(3^a),q)
+  ∈{2,2q} under 3∤m, no a-bound yet. Wave7 ω≥5 flaw reconfirmed.
 - W9 #05 (q-prime a=1, INTEGRATED `lean/Erdos470/TwoPrime.lean`, build 8734): ω=8 (7,13)
   obstruction node CLOSED exactly (two-prime strip identity Lean; D₀ divisor check 0
   completions, coordinator rerun PASS). Template E closed: exactly-two-squares ω=4,5,6
