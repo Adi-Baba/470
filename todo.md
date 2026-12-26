@@ -775,6 +775,14 @@ No other sublemma is outstanding; every statement in `PROOF_STATUS.md` maps to o
   compiled; Δ=1 slack≥23 proved; ExactSum σ≥2D+53 case proved → `w17ExactSumLiftSmallSigma`;
   Mid frontier lemma proved (τ-sum bounds βa 85.7M/βb 600M, evaluation paused).
   Headline modulo 6 sub-Props. Phase-5 relaunched.
+- **H2 phase 5 DONE (descoped grid)** (INTEGRATED `lean/Erdos470/StepCost53d.lean` caps +
+  `StepCost53e.lean` rest, build 8770, commit 4eb869c): generic caps assembly proved
+  (w18_cap_gen bound-52 transform, combo_false, window_false_of_thr — no grid generation);
+  StepData two-step construction modulo `w18StepGap` (probe: gap ≥2.2× incl worst shapes
+  βa 7⁸/βb 3¹⁰); Δ=1 q∤D vacuity PROVED (I-bound), q∣D → `w18Delta1QD`; ExactSumCore isolated
+  + assembly proved. Headline modulo 6 Props (DeltaWindowQ, ExactSumCore, MidCheckerA/B,
+  StepGap, Delta1QD). Corrected python (c₃ bug fixed): 512 combos = 437 thr≥1 + 52 cap<LB +
+  23 grids, zero hits D>10⁸. Phase-6 relaunched.
 - W14 #04/StepCostFit (compiled EXIT0 agent-side, H2-queue): assembly modulo single residual
   `w14StepCostResidual` (6 components/pattern) via integrated core route; D≤276 incl q∣D
   kernel-decided; KEY FINDING single-cofactor lift base FALSE (15≪75 at D=539; fails
