@@ -436,7 +436,35 @@ def w8T4Char : Prop :=
         w8ENat M q - 1 ∈ Sumset M.primeFactors)) ∨
     (sigma M = 2 * M - 1 ∧ M < q ∧ q < 2 * M - 1 ∧ q - M < 841 ∧
       ((q - M) ∈ Sumset M.primeFactors ∨
-        (q - M) - 1 ∈ Sumset M.primeFactors))
+        (q - M) - 1 ∈ Sumset M.primeFactors)) ∨
+    (∃ A s1 s2 : ℕ, Set.Icc A (cap M - A) ⊆ Sumset M.properDivisors ∧
+      s1 ∈ Set.Icc A (cap M - A) ∧ s2 ∈ Set.Icc A (cap M - A) ∧
+      w8ENat M q = s1 + q * s2) ∨
+    (w8ENat M q ≤ cap M ∧ cap M - w8ENat M q < 841 ∧ w8ENat M q < M ∧
+      (cap M - w8ENat M q ∈ Sumset M.primeFactors ∨
+        cap M - w8ENat M q - 1 ∈ Sumset M.primeFactors))
+
+/-- **General-d sliver membership** (transplanted from `T4Char.lean`
+`w12_04_mem_of_gensliver`, wave12#04): prime presence at `cap − E`
+implies `E ∈ Σ((M*q).properDivisors)` by complementation in `Σ(M)`. -/
+theorem w8_mem_of_gensliver {M q E : ℕ} (hMpos : 0 < M) (hqpos : 0 < q)
+    (hpmin : ∀ p : ℕ, p.Prime → p ∣ M → 29 ≤ p)
+    (hEcap : E ≤ cap M) (hcapM : cap M < M) (hj841 : cap M - E < 841)
+    (hpres : cap M - E ∈ Sumset M.primeFactors ∨
+      cap M - E - 1 ∈ Sumset M.primeFactors) :
+    E ∈ Sumset (M * q).properDivisors := by
+  have hjM : cap M - E < M := by omega
+  have hjmem : cap M - E ∈ Sumset M.properDivisors := by
+    by_cases hj0 : cap M - E = 0
+    · rw [hj0]
+      exact Sumset.zero _
+    · exact (small_char_M hMpos (by omega) hj841 hjM hpmin).mpr hpres
+  have hEmem : E ∈ Sumset M.properDivisors := by
+    have hiff := (Sumset.compl_iff (S := M.properDivisors) (t := E)
+      (by rw [sum_properDivisors]; exact hEcap))
+    apply hiff.mpr
+    rwa [sum_properDivisors]
+  exact Sumset.mono (properDivisors_subset_mul hqpos) hEmem
 
 /-- **hT4 adapter**: H6 ⟹ Assembly `hT4` ∀-shape, via integrated
 `zone1` / `tiny_char` / `d1top_prime_char`. -/
@@ -453,7 +481,7 @@ theorem w8_hT4_of_char (hT4 : w8T4Char) :
     have h1 : (1 : ℤ) ≤ ((w8ENat M q : ℕ) : ℤ) := by
       rw [hcast]; unfold w8EInt at hpos ⊢; omega
     exact_mod_cast h1
-  rcases hT4 M q hadm hRII hElt with hzone | htiny | hd1
+  rcases hT4 M q hadm hRII hElt with hzone | htiny | hd1 | htop | hsliver
   · obtain ⟨A, hc, hA1, hA2⟩ := hzone
     have hmem : w8ENat M q ∈ Sumset (M * q).properDivisors :=
       zone1 hq.pos hc ⟨hA1, hA2⟩
@@ -486,6 +514,23 @@ theorem w8_hT4_of_char (hT4 : w8T4Char) :
       exact_mod_cast h2
     rw [← hEeq] at hmem
     exact w8_pp_of_ENat_mem hq hqn hadm hmem
+  · obtain ⟨A, s1, s2, hc, hs1, hs2, hEeq⟩ := htop
+    have hmem : w8ENat M q ∈ Sumset (M * q).properDivisors :=
+      top_mixed hq.pos hqn hM0 hc hs1 hs2 hEeq
+    exact w8_pp_of_ENat_mem hq hqn hadm hmem
+  · obtain ⟨hEcap, hj841, hEM, hpres⟩ := hsliver
+    have hcapM : cap M < M := by
+      have hσlt : sigma M < 2 * M := by
+        have h1 : (sigma M : ℤ) < 2 * (M : ℤ) := by
+          have hd := hdef
+          unfold deficiency at hd
+          linarith
+        exact_mod_cast h1
+      unfold cap
+      omega
+    have hpmin : ∀ p : ℕ, p.Prime → p ∣ M → 29 ≤ p := hRII
+    exact w8_pp_of_ENat_mem hq hqn hadm
+      (w8_mem_of_gensliver hM0 hq.pos hpmin hEcap hcapM hj841 hpres)
 
 /-- **(H7) Small-t prime-presence residual** (Regime-II, `E≥M`, `t<88`):
 `t = 0`, or `1≤t<M` and `t`/`t−1` is a prime-factor subset sum. -/

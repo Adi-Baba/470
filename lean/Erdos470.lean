@@ -82,6 +82,8 @@ import Erdos470.Vacuity
 import Erdos470.T4
 import Erdos470.T4Tiny
 import Erdos470.T4Leaves
+import Erdos470.T4Char
+import Erdos470.BoundaryN
 import Erdos470.Main
 
 /-!
