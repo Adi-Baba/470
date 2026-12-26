@@ -761,6 +761,13 @@ No other sublemma is outstanding; every statement in `PROOF_STATUS.md` maps to o
   false): exact-sum trio + assembly proved; Δ≤0 partial (slack≥24−Δ_G), Δ=1⇒all-even
   valuations proved. OPEN in decomp: mid (276<D≤10⁸) clause, StepData existence core,
   Δ=1 square exclusion, full Δ≤0 77/75. Phase-3 attack relaunched.
+- **H2 phase 3 DONE** (INTEGRATED `lean/Erdos470/StepCost53b.lean`, build 8767, commit 4001a55):
+  StepData algebra assembled (discreteness+Δ-split+φ/h forms, norm_num certs (53,2202)/(51,2122);
+  existence core remains named), Δ≤0 reduced to σ-window `w16DeltaWindow`, Δ=1 assembled modulo
+  `w16Delta1SquareExclusion`, mid clause exact-form checkers A/B stated+sound (evaluation paused).
+  Headline `w16_w8FitExc` modulo exactly 5 sub-Props (ExactSumLift, MidCheckerA/B,
+  StepDataExistence, Delta1SquareExclusion, DeltaWindow). Phase-4 relaunched (DeltaWindow
+  vacuity via Ihi<2 first).
 - W14 #04/StepCostFit (compiled EXIT0 agent-side, H2-queue): assembly modulo single residual
   `w14StepCostResidual` (6 components/pattern) via integrated core route; D≤276 incl q∣D
   kernel-decided; KEY FINDING single-cofactor lift base FALSE (15≪75 at D=539; fails
