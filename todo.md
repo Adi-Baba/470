@@ -585,6 +585,21 @@ No other sublemma is outstanding; every statement in `PROOF_STATUS.md` maps to o
   9495@10007). δ_G<1/4 closed via segment-extremal S_pre≥2327+Δ_cl≤154 sieve<10⁷. Lean
   exists_succ_swap (axioms ok). Residuals (Hseg-mid∞) G>20000, (Hpre-int) non-initial pre.
   NOTE: KsumStep imports full Mathlib (jobs inflated 3179→8733, artifact only).
+- W9 #03 (Rmid71-D tail, INTEGRATED `lean/Erdos470/Rmid71DTail.lean`, build 8736): **(Rmid71-D)
+  CLOSED modulo finite enumerations + cited wave4/wave6 step-cost components** (final: pure gap
+  inequality FALSE as stated (Lean counterexamples); corrected by support split Se⊊Sb β₀-block
+  Pareto descent (5730 checks min margin 2965/57967) + Se=Sb μ₀-log/Padé + first-step F_Q
+  (651 checks); lift e>10⁸ cap-276 Θ-enumeration 2,612,835 triples crossing max 2205 (wave6
+  minimiser cross-check), 61 S≤2 triples all resolved (49 infeasible E₁≤361, 12 β=v crossing
+  ≤153, Σ≠∅: 0) — coordinator verified liftTheta EXIT:0.).
+- W9 #06 (q-prime a≥2 rest, INTEGRATED `lean/Erdos470/L42A2Rest2.lean`, build 8736):
+  Dichotomy restated (general-a conditional either/or; (B) m≥10 route invalid as briefed;
+  ρ=0 excluded by re_small_cases ρ odd). **(7,4) e≥4,a≥6,f≥3 CLOSED completely** (key-E
+  identity ⇒ S=1,f=3 ⇒ (D−1)(K−1)=3ρ≤33 ⇒ 7^{e+1}≤68<7^5 contradiction; Lean w905_*).
+  f=2 reduced: parity S≥4 even, sandwich 7^{e+1},3^{a+1}≤l²−2l+34, min=1⇒l≤133 finite-checked
+  (900 combos 0 solutions, script rerun PASS); residual f=2,l>133. (A) a=2ω≥5 redo NOT closed
+  (correct-direction deficit insufficient; needs fixed-ω=5 generation + uniform ω≥6 tail);
+  (C) gcdCK=2·gcd(σ(3^a),q)∈{2,2q} under 3∤m, no a-bound yet.
 - W9 #05 (q-prime a=1, INTEGRATED `lean/Erdos470/TwoPrime.lean`, build 8734): ω=8 (7,13)
   obstruction node CLOSED exactly (two-prime strip identity Lean; D₀ divisor check 0
   completions, coordinator rerun PASS). Template E closed: exactly-two-squares ω=4,5,6
