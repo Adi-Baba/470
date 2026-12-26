@@ -673,6 +673,13 @@ No other sublemma is outstanding; every statement in `PROOF_STATUS.md` maps to o
   seg29 X*₃=255337 exact); GrowthN 0 failures (margins ≥1.5·10¹⁰, counterex1 exhaustive
   D≤10¹²); BoundaryN census 82,234 pairs 16,390 in [24,A_N) all E∈Σ(N) 0 hits; PRES6 ω≥5
   341M trials 0 hits. Freak: 0 hits; recommends ht:LB(pmin)≤t over flat 88.
+- W9/W11 #06-07 (PRES tails FINAL, Lean = integrated `PresTails.lean` modulo rename):
+  **PRES6/PRES18 ω=5 FULLY CLOSED** (52/52 cores clean via sup-peel + rem1 solvers, recreated
+  post-wipe and rerun identical results, backups in /home/aditya/wave9_06_backup/);
+  ω=4 tails + (3,7,13,19) q≥10007 closed; T7 ω≤4 tails/large-q closed incl (3,5,t)@11,13
+  analytic bounds; ω≥6 reduced to two-strip peel states (0-hit bounded scan, residual stated);
+  PRES-t forcing lemmas + ω≥149 + 0-hit search primes≤10000 (residual unchanged form).
+  No PRES counterexample (odd weird) anywhere.
 - W9 #07 (tiny PRES tails, INTEGRATED `lean/Erdos470/PresTails.lean`, build 8737): **PRES6/
   PRES18 ω=4 tails CLOSED** (α=1/α≥2 peel + unique-candidate lemma; (3,7,13,19) q≥10007
   closed r=3,9 ⇒ PRES ω=4 fully closed) + **T7 ω≤4 tails closed** ((3,5)@13 ω=3, (3,5,11)/
