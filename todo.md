@@ -739,6 +739,12 @@ No other sublemma is outstanding; every statement in `PROOF_STATUS.md` maps to o
   kernel decide over ℕ/ℤ j-sum form, 4608 instances; ℚ-decide/Nat.log don't reduce).
   **`w14_w8FamCond : w8FamCond` UNCONDITIONAL** (axioms standard-3, coordinator EXIT0).
   H10 row CLOSED.
+- W15 #03/sq9-speed (math pivot, directive-compliant): profiled finish (`any(genexpr)` 42%,
+  gcd 10%, check_z 6.5%); proved optimizations (gcd-drop, D₀%A₈ survivor, isqrt ymax);
+  honest speedups Python ≈4× / C++ ≈23× matched-contention (uncontended unmeasured).
+  Lean strip residual identity written (2 compile errors fixed by inspection, recompile
+  gate-pending). Residual idle-reported: DONE 57,158 cores, remaining 341,750 exact list
+  + resume command, NOT run per directive.
 - W16 #02/Rmid71-D (INTEGRATED `lean/Erdos470/Rmid71D2.lean`, build 8764): e>10⁸ branch q-free
   proved (lift/step data minus D<q via w508 lift + w12_w8F2), margin47 assembly; headline
   `w16_w8FitMain_of_F1 : w8F1 → w9LiftHypCorr → w9StepCostHypCorr → w16RmidEnumProp → w8FitMain`
