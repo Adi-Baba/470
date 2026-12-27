@@ -814,6 +814,8 @@ No other sublemma is outstanding; every statement in `PROOF_STATUS.md` maps to o
   DeltaWindowQ (21 grid combos Σ-intervals). Wave18_04/13/15/16 compile errors reported to
   owning agents (fix rounds running); wave18_05 EXIT0 but abstract shape REFUTED (p>51051)
   — superseded by A1-native, do not integrate.
+- **Sequential reorder (2026-12-28, user):** after H2, blocker H5′ Centre goes FIRST
+  (emergence + E1/E2 analytic inputs + mixed GEND leaf), then H3/H6′/H7/H4/H8/H9/H11.
 - **H2 phase 6 DONE** (INTEGRATED `lean/Erdos470/StepCost53f1–f8.lean` cap<LB chunks +
   `StepCost53g.lean` rest, build 8779, commit 9a51bc9; coordinator sequential builds EXIT0,
   duplicate `w19GridResidualA/B` abbrevs disambiguated per chunk): 52 cap<LB window combos
