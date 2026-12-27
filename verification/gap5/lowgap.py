@@ -1,3 +1,4 @@
+# AUDIT BANNER 2026-12-27: FALSE CLAIM (scope+definition): q≥11 only (q=5,7 excluded); K computed from gaps <24 only, so K≤24 by construction ('K>23' can only mean gap at 23). Audit B6.
 """GAP 5, step 1: the low-gap table over ALL configurations (not just 5 | M).
 
 K(N) = 1 + (largest gap of Sigma(N) below 24), and the subset sums below 24 use only

@@ -20,7 +20,7 @@ def fringe(ds):
     while W + 1 in S: W += 1
     for d in ds:
         if d <= 23: continue
-        if d > W + 1: return K, (d, W)
+        if K + d > W + 1: return K, (d, W)  # AUDIT FIX 2026-12-27: K-shifted condition (was d>W+1)
         W += d
     return K, None
 
@@ -59,7 +59,7 @@ for (T, exps, va, q) in cases:
         if viol <= 8:
             print("VIOLATION T=%s exps=%s v3=%d q=%d K=%d first bad d=%d below=%d" % (T, exps, va, q, K, bad[0], bad[1]))
     key = (T, q)
-    if key not in worstK or K < worstK[key][0]: worstK[key] = (K, exps, va)
+    if key not in worstK or K > worstK[key][0]: worstK[key] = (K, exps, va)  # AUDIT FIX: worst=max, not min
 print("admissible pairs tested:", tested, " fringe violations:", viol)
 print("min K per (T,q):")
-for k in sorted(worstK, key=str): print("   T=%-14s q=%-4d  min K = %d   (attained at exps=%s v3=%d)" % (k[0], k[1], worstK[k][0], worstK[k][1], worstK[k][2]))
+for k in sorted(worstK, key=str): print("   T=%-14s q=%-4d  worst(max) K = %d   (attained at exps=%s v3=%d)" % (k[0], k[1], worstK[k][0], worstK[k][1], worstK[k][2]))

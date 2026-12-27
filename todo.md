@@ -11,7 +11,13 @@ this timestamp; no claim is made here beyond this dated record of the work and i
 *(Updated same day: build 8779; H2 modulo 5 Props — ExactSumCore (false as stated, restate),
 MidCheckerA/B, Delta1QD, DeltaWindowQ; Phase 7 analytic attack in progress.)*
 
-**Status (latest, 2026-12).** The reduction chain is complete in *structure* (Main Lemma ⇒ no odd
+> **Historical wave logs below.** Entries after this header are dated research logs. Individual
+> entries contain claims that were later corrected, retracted, or superseded (see
+> `research/SCRATCH_wave10/audit_analysis.md`, `audit_lean.md`, `audit_docs.md` for the
+> itemized tables). The canonical current status is the timestamped block at the top of this
+> file; do not cite superseded in-entry claims as current.
+
+**Status (latest, 2026-12) — SUPERSEDED by the timestamped block above; retained for the record.** The reduction chain is complete in *structure* (Main Lemma ⇒ no odd
 weird numbers). The current frontier is **not** the old "two verified lemmas" picture: the
 `ω ≥ 4` attack (`research/ANALYSIS_and_PROOF/20_lemma42_omega4.md`) showed that
 

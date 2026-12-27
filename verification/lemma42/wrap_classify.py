@@ -1,3 +1,4 @@
+# AUDIT BANNER 2026-12-27: FALSE CLAIM (proof structure): Prop 5.1(a) ω≤3 step is Tool-5.0 error (FALSE); k=1 loop omits β=3; caps unjustified. Brute force to 3·10⁶ part OK. Audit C9.
 """Classification of  2*sigma(n) = 3*n - beta  for n odd, 3 |/ n, beta >= 1.
 
 Proposition (19_lemma42b.md 5.1):  (n, beta) in {(1,1), (5,3), (7,5), (385,3)} for beta <= 6,

@@ -57,9 +57,12 @@ namespace nt {
         return aliquot_sum(n) > n;
     }
 
-    // Get the excess E(N) = sigma(N) - 2N = aliquot_sum(N) - N
-    uint64_t excess(uint64_t n) {
-        return aliquot_sum(n) - n;
+    // Get the excess E(N) = sigma(N) - 2N = aliquot_sum(N) - N.
+    // AUDIT FIX (2026-12-27): previously returned uint64_t, underflowing to a
+    // huge positive value for deficient n. Now signed (negative = deficient).
+    long long excess(uint64_t n) {
+        __int128 e = static_cast<__int128>(aliquot_sum(n)) - static_cast<__int128>(n);
+        return static_cast<long long>(e);
     }
 }
 

@@ -1,3 +1,4 @@
+# AUDIT BANNER 2026-12-27: FALSE CLAIM (universal (C)/(★)): finite scan M<80000, q<500 only; universal form falsified by C5 (M=∏{3,29,…,163}, q=167). Audit B9.
 """Check criterion (C) of PROOF_STATUS.md 1.2a:  h_N(q*e) <= W0+1 = 24 for every divisor
 e | M with e < M, over all admissible pairs (M odd deficient, q prime > p_max(M),
 2q/(q+1) < I(M) < 2)."""

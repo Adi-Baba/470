@@ -1,3 +1,4 @@
+/* AUDIT BANNER 2026-12-27: OK derivation; latent bug: freq[4096] overflows if RMAX>4095 (unchecked argv) — guard before use. Audit D1. */
 // a1.c -- dedicated scan of the a1 = v3(M) = 1 sub-case of the quasi-miss equation
 //   m*sigma(M) = (2m-1)*M + r,   M odd deficient, m >= 3.
 // For a1 = 1: M = 3n, 3∤n, sigma(M) = 4 sigma(n), d(M) = 2 beta, beta = 3n - 2 sigma(n).

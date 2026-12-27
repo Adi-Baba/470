@@ -1,3 +1,4 @@
+/* AUDIT BANNER 2026-12-27: BUG FIXED 2026-12-27: r0=0 case now handled via j≥1 (previously skipped whole M, contradicting 'ALL'). Finite range only. Audit D6. */
 // qm5.c -- enumerate ALL quasi-miss solutions  m*sigma(M) = (2m-1)M + r
 // (M odd deficient, m >= MIND, r <= RMAX), classify by a1 = v3(M), and verify:
 //   (F2)  r ≡ m*sigma(M1) (mod 3)                 when 3 | M
@@ -24,9 +25,12 @@ int main(int argc,char**argv){
     u64 M=2*i+1; if(M>=X) break;
     u64 s=sig[i]; if(2*M<=s) continue;         // deficient
     u64 d=2*M-s;
-    u64 r0=M%d; if(r0==0) continue;            // m = M/d would give r=0 (not our case)
+    u64 r0=M%d;
     u64 m0=(M-r0)/d;
-    for(u64 j=0;j<=m0;j++){
+    // AUDIT FIX 2026-12-27: r0==0 case handled via j>=1 (r=d*j hits {5,7,11} possible);
+    // previously the whole M was skipped (incomplete enumeration as claimed "ALL").
+    u64 j0=(r0==0)?1:0;
+    for(u64 j=j0;j<=m0;j++){
       u64 r=r0+d*j; if(r>(u64)RMAX) break;
       u64 m=m0-j; if(m<MIND) break;
       tot++;

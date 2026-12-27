@@ -1,3 +1,4 @@
+# AUDIT BANNER 2026-12-27: BUGS FIXED 2026-12-27 (missing m factor restored, signed divisor pairs, C=0 guard); 'FULLY FINITE' claim still NOT established as coded (caps e,f≤60 remain at :116-117,156-159; completeness print circular). Do not cite 'hits: none' from pre-fix runs. Audit C2.
 """a1 = 1, omega(n) = 3 -- FULLY FINITE check (no search bounds needed).
 
 For each surviving family, the master equation 4m*sigma(n) = 3(2m-1)n + r becomes
@@ -15,11 +16,15 @@ def Ip(p,a): return F(sig_pow(p,a), p**a)
 PRIMES=[5,7,11,13,17,19,23,29,31]
 
 def divisor_pairs(N):
-    N = abs(N)
+    # AUDIT FIX 2026-12-27: signed pairs (u,v) with u*v=N (previous version
+    # took abs and missed negative factor pairs when val<0).
     out=[]
+    A=abs(N)
     d=1
-    while d*d <= N:
-        if N % d == 0: out.append((d, N//d))
+    while d*d <= A:
+        if A % d == 0:
+            for u in (d, A//d):
+                out.append((u, N//u)); out.append((-u, N//(-u)))
         d+=1
     return out
 
@@ -85,12 +90,14 @@ for s in (29,31):
             # n = 25*X*Y, sigma(n) = 31 * ((7X-1)/6) * ((sY-1)/(s-1))
             # 4m sigma = 3(2m-1) 25XY + r ; multiply by 6(s-1):
             # 4m*31*6(s-1)*(7X-1)(sY-1) = 3(2m-1)*25*6(s-1)XY + 6(s-1)r
-            C = F(4*31*6*(s-1)*7*s - 3*(2*m-1)*25*6*(s-1))
-            D = F(4*31*6*(s-1)*7)
-            E = F(4*31*6*(s-1)*s)
-            G = 6*(s-1)*r - 4*31*6*(s-1)
+            # AUDIT FIX 2026-12-27: factor m restored on all LHS terms
+            # (previously omitted on C's first term, D, E, G's second term).
+            C = F(4*m*31*6*(s-1)*7*s - 3*(2*m-1)*25*6*(s-1))
+            D = F(4*m*31*6*(s-1)*7)
+            E = F(4*m*31*6*(s-1)*s)
+            G = 6*(s-1)*r - 4*m*31*6*(s-1)
             val = C*G + D*E
-            if val.denominator!=1 or val==0: continue
+            if val.denominator!=1 or val==0 or C==0: continue  # AUDIT FIX: C=0 guard
             for (uu,vv) in [(u,v) for (u,v) in divisor_pairs(int(val))] + [(v,u) for (u,v) in divisor_pairs(int(val))]:
                 X=(F(uu)+E)/C; Y=(F(vv)+D)/C
                 if X.denominator!=1 or Y.denominator!=1: continue

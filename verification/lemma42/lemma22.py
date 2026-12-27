@@ -1,3 +1,4 @@
+# AUDIT BANNER 2026-12-27: STALE/FALSE premise: encodes Lemma 2.2′ forcing, which is FALSE (M=3003², d=819, r=0, m=11011). Usable form is RE/H8 with Even d. Audit C5.
 """Windows for the conditional Lemma 2.2 (square case, tiny pairs, 3|M)."""
 from fractions import Fraction as F
 from math import log

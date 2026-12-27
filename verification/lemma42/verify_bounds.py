@@ -1,3 +1,4 @@
+# AUDIT BANNER 2026-12-27: FALSE CLAIM in prints: several 'for all' prints cover only finite ranges (a∈{3,5,7,9}, m<60, p<60, e<6); closing correction (:70-77) is correct. Reword prints to ranges / cite analytic proof. Audit C8.
 from fractions import Fraction as F
 import sympy as sp
 primes = list(sp.primerange(5,60))

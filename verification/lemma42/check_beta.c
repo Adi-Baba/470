@@ -1,3 +1,4 @@
+/* AUDIT BANNER 2026-12-27: Finite sanity scan only (identities algebraic; corroboration, not proof). Audit D5. */
 // check_beta.c -- machine check of the a1=1 identities derived in 19_lemma42b.md §5.
 //
 // For every base (n, beta, r0, m0):  n odd, 3∤n, beta = 3n - 2 sigma(n) >= 1,

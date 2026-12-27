@@ -1,3 +1,4 @@
+# AUDIT BANNER 2026-12-27: FALSE CLAIM: repeats Tool-5.0 error (∏(1+1/p) maximised at smallest primes; ≥-direction wrong). Counterexample 7·11·13·17·19, I=1.496<3/2, ω=5. See verify_bounds.py closing correction. Audit C6.
 from fractions import Fraction as F
 import sympy as sp
 primes=[5,7,11,13,17,19,23,29,31,37]

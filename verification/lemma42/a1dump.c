@@ -1,3 +1,4 @@
+/* AUDIT BANNER 2026-12-27: OK selection; spf5/spf7 are divisibility flags, not smallest prime factors (mislabel propagated to outputs). Audit D2. */
 // a1dump.c -- dump every a1=1 "base" solution (j=0, minimal r0) with m0 >= 3:
 //   n odd, 3∤n, beta = 3n - 2 sigma(n) >= 1, r0 = 3n mod 2beta, m0 = (3n-r0)/(2beta) >= 3.
 // r values in {5,7,11} occur for some j iff r0 <= 11 (large beta) or r0 mod 2beta in a

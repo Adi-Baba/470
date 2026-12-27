@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# AUDIT BANNER 2026-12-27: Code OK / framing FALSE: presents ht88 centre route as live — that hypothesis is FALSE (GEND); repaired centre open (H5′). Audit B13.
 """Regime II (p_min(M) >= 29): does the prime-divisor list bootstrap the subset sums?
 
 Regime II has no fringe (PROOF_STATUS.md 1.2b), so criterion (C) cannot start.  The plan

@@ -1,3 +1,4 @@
+# AUDIT BANNER 2026-12-27: FALSE CLAIM (3): sharp target Ψ'_M(D)≥2D for 25≤D<q under pmin≤23 alone is false (C5, slack(29)=-1); (1)(2) 'PROVED' are finite checks only. Superseded by (Rmax)/(Rmid). Audit B11.
 """Regime-I verification suite for PROOF_STATUS.md 1.3.
 
 Checks, in order:

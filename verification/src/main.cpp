@@ -32,11 +32,11 @@ int main() {
         cout << p << " ";
         N *= p;
     }
-    cout << "\nMinimal N: " << N << endl;
+    cout << "\nChain product N (not claimed minimal): " << N << endl;
     
     if (nt::is_abundant(N)) {
         cout << "N is abundant!" << endl;
-        uint64_t excess = nt::excess(N);
+        long long excess = nt::excess(N);
         cout << "Excess E(N) = " << excess << endl;
         
         vector<uint64_t> divs = nt::proper_divisors(N);

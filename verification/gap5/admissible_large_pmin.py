@@ -1,3 +1,4 @@
+# AUDIT BANNER 2026-12-27: OK — this script is the C2 refutation certificate (Prop A/B/(★) universal forms FALSE). Minor: :59 divisor list assumes default r=29. Audit B1.
 """Certificate: admissible Main-Lemma pairs whose least prime factor is >= 29.
 
 These refute Proposition A (`K(N) <= 24`), Proposition B (the fringe exists) and the

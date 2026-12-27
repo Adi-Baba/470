@@ -24,7 +24,7 @@ def greedy_break(fac):
     for d in ds:
         if d <= 23: continue
         if d == N: break
-        if d > W+1: return K, d, W
+        if K + d > W+1: return K, d, W  # AUDIT FIX 2026-12-27: K-shifted condition
         W += d
     return K, None, W
 

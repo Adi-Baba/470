@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# AUDIT BANNER 2026-12-27: SUPERSEDED: supports centre_hypothesis ht88 form, FALSE on GEND instances. 'Never fail'/'checked at end' claims removed/false (see audit B12); divisor generator fixed 2026-12-27 (squarefree exponents ≤1).
 """Regime II (p_min(M) >= 29): the bootstrap over the full divisor list.
 
 `regime2_seed.py` shows that the PRIME divisors of an admissible M already cover an interval
@@ -39,16 +40,10 @@ def divisors_upto(primes: list[int], cap: int) -> list[int]:
     """All divisors of prod(primes) that are <= cap."""
     divs = {1}
     for p in primes:
-        new = set()
-        pp = p
-        while pp <= cap:
-            for d in divs:
-                if d <= cap // pp:
-                    new.add(d * pp)
-            if pp > cap // p:
-                break
-            pp *= p
-        divs |= new
+        # AUDIT FIX 2026-12-27: M is squarefree in this script, so only
+        # exponent 1 per prime (previous version added p^2, p^3... which are
+        # NOT divisors of M, inflating W with spurious elements).
+        divs |= {d * p for d in divs if d <= cap // p}
         divs = {d for d in divs if d <= cap}
     return sorted(divs)
 

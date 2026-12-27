@@ -1,3 +1,4 @@
+# AUDIT BANNER 2026-12-27: INCOMPLETE: (e,f) truncated at 60 unjustified (unbounded-e family exists); superseded by a1_k3b.py. Step-1 forcing asserted, not proved. Audit C1.
 """a1 = 1, omega(n) = 3 -- exact case analysis (19_lemma42b.md 5.4, rewritten).
 
 Master equation 4m*sigma(n) = 3(2m-1)n + r with m >= 4, r in {5,7,11}, n odd, 3 |/ n.

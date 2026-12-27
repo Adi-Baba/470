@@ -1,3 +1,4 @@
+/* AUDIT BANNER 2026-12-27: Minor inconsistencies: header β≥7 needs m0≥4 vs code m0≥3; β=1 count label overcounts (needs m0≥5,6,8 for r∈{5,7,11}). Finite scan only. Audit D4. */
 // beta_small.c -- the wrap regimes of the a1 = 1 analysis (19_lemma42b.md §4.2-4.3)
 // For odd n with 3∤n, beta = 3n - 2*sigma(n) >= 1 (odd).  A quasi-miss solution with
 // residue r ∈ {5,7,11} exists iff n is a base (m0 = (3n - r0)/(2*beta) >= 3) whose

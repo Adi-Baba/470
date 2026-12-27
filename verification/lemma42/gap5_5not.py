@@ -1,3 +1,4 @@
+# AUDIT BANNER 2026-12-27: FALSE CLAIM (scope): hand-picked divisor rows only, not generated from (M,q) factorizations; K≤24 by construction. Audit C4.
 """GAP 5: low-gap table for the 5 |/ M rows (3|M, 5|/M), and the 5|M reference rows.
 K(N) = 1 + (largest gap of Sigma(N) below 24), cf. 17_gap5.md section 2."""
 from itertools import combinations

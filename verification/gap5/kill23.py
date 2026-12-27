@@ -1,3 +1,4 @@
+# AUDIT BANNER 2026-12-27: FALSE CLAIM in general: valid only if p_max(M)≤23 and q≥11. Index bound omits primes >23 — exactly the C2/158-prime mechanism refuting the universal form. Audit B4.
 """GAP 5 reduced to:  23 in Sigma(N)  for  N = M*q, M odd deficient, q > p_max(M) prime,
 2q/(q+1) < I(M) < 2.  (K(N) <= 23  <=>  23 is a sum of distinct divisors of N, because
 K = 1 + max{gap below 24} and the only way to get K = 24 is a gap AT 23.)

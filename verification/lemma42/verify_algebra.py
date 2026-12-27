@@ -1,3 +1,4 @@
+# AUDIT BANNER 2026-12-27: Random sanity only — boolean agreement on random tests proves no identity. Do not cite as proof. Audit C7.
 from builtins import range
 from fractions import Fraction as F
 import random, sympy as sp

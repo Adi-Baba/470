@@ -1,3 +1,4 @@
+# AUDIT BANNER 2026-12-27: FALSE CLAIM (universal equivalence): scan is 3∣M finite sample; E∈Σ(N)⟺dq∈Σ(M) needs E≥M (reduction.py); the 'reduction identity holds' check is tautological (never computes E∈Σ(N)). K capped ≤24. Audit B7.
 """How much slack is there in the coverage criterion?  For every admissible (M,q) and every
 proper divisor d of N = M*q, compute  margin(d) = Psi_N(d) + K - 1 - d  where
 Psi_N(d) = sum of divisors of N below d.  The no-break lemma needs margin(d) >= 0.

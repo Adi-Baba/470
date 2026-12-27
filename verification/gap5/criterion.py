@@ -1,3 +1,4 @@
+# AUDIT BANNER 2026-12-27: FALSE CLAIM (universal scope): finite sample only (3∣M, ≤4 extra primes ≤37, exps≤4, q≤47; K capped ≤24 by construction). Not 'every admissible N'. Audit B2.
 """Is the classical practical-number criterion (K-shifted) satisfied by every admissible N?
 
 Criterion: with N = p_1^a1 * ... * p_k^ak (p_1 = 3 < p_2 < ... < p_k = q), let

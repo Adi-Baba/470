@@ -1,3 +1,4 @@
+# AUDIT BANNER 2026-12-27: Algebra OK at divisors D; universal (★) reading FALSE (C5). Tail claim needs base case slack≥0 at tail start. Finite scan only. Audit B14.
 """The slack criterion for (star), and a scan of the doubling condition.
 
 PROOF_STATUS.md 1.2b.  For the divisors D_1 = 1 < D_2 < ... of M define

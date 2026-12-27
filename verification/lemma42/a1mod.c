@@ -1,3 +1,4 @@
+/* AUDIT BANNER 2026-12-27: BUG: minr0 update is a no-op (dead code). Output a1mod_1e8.txt is STALE (older format, not reproducible from this source) — see QUARANTINE.md. Audit D3/E4. */
 // a1mod.c -- residue-class diagnostics for the a1=1 bases:
 //   for every base (n odd, 3∤n, beta=3n-2sigma(n)>=1, r0=3n mod 2beta, m0=(3n-r0)/(2beta)>=3)
 // histogram r0 mod 12, mod 8; and for classes with 3∤r0 list bases (RE-relevant since 3|r -> 3|md).

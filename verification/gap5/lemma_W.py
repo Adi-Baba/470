@@ -1,3 +1,4 @@
+# AUDIT BANNER 2026-12-27: Candidate Lemma W FALSE as derived (C3: I(x)≥I(M) backwards). Scan is finite evidence only; corrected form lemma_W2. Audit B5.
 """Lemma W (candidate):  for odd M > 1 with d = d(M) = 2M - sigma(M) > 0,
         max_{x | M, x < M} ( x - Psi_M(x) )  <=  d,
 where Psi_M(x) = sum of divisors of M strictly below x.

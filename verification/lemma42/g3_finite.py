@@ -1,3 +1,4 @@
+# AUDIT BANNER 2026-12-27: BUG: solver hard-codes base 5 / extraction 7 while survivors range over all (p,q)<400; N=0 case skipped. Restrict to (5,7) or parametrize. Audit C3.
 # Finite completion of (G3): n = p^e q^f (p<q primes >=5), 4 m0 sigma(n) = 3(2 m0 -1) n + r0.
 # Necessary conditions:
 #  (N1) m0 <= 17                      [from I(n) <= 35/24 and I(n) > 3(2m0-1)/(4m0)]

@@ -1,3 +1,4 @@
+# AUDIT BANNER 2026-12-27: OK (algebra verified in audit). Caveats: random sampling is sanity only; construction forces 3∣M, q∈QS unstated in header. Audit B10.
 """KEY REDUCTION (18 -> a statement about M alone), corrected.
 
 N = M*q, q prime > p_max(M);  d := d(M) = 2M - sigma(M);  D_p(M) = divisors of M except M,
