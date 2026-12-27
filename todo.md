@@ -791,6 +791,13 @@ No other sublemma is outstanding; every statement in `PROOF_STATUS.md` maps to o
   + assembly proved. Headline modulo 6 Props (DeltaWindowQ, ExactSumCore, MidCheckerA/B,
   StepGap, Delta1QD). Corrected python (c₃ bug fixed): 512 combos = 437 thr≥1 + 52 cap<LB +
   23 grids, zero hits D>10⁸. Phase-6 relaunched.
+- **Claim D CLOSED** (INTEGRATED `lean/Erdos470/WindowGrid0-7.lean`, build 8825): all 21 grid
+  combos excluded analytically (Φ₅ B&B, 202 leaves, norm_num corner certs), `w17DeltaWindowQ`
+  unconditional (coordinator EXIT0 per module + axioms std-3). **Claim A CLOSED** (StarFin):
+  ★-FIN in-Lean (1741-case checker, 26 chunk decides PASS), CoreR unconditional.
+  H2 remains modulo: six Checker′ tuple cores (§11 formalization dispatched) — CoreR &
+  DeltaWindowQ now dischargeable in final assembly (dispatched). PDF regenerated (7pp),
+  C++ demo fixed+verified honestly (commit 838bd96).
 - **CoreR restated + FAM-APP proved** (INTEGRATED `lean/Erdos470/ExactSumFinal.lean` +
   `FamApp.lean`, build 8816, commit 224ee9c): native `w18ExactSumCoreR` (K=53 both β,
   D>276, supp antecedent; abstract form refuted for p>51051), ★ certificate PASS external
