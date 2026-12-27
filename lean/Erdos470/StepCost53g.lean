@@ -74,6 +74,7 @@ theorem w19_Psi_ge_pairing {M D q : ℕ} (hM : M ≠ 0) (hD0 : 0 < D) (hDM : D �
   exact hsum_le
 
 /-- Pairing-numeric core: the remaining numeric inequality behind `w18StepGap`
+**⚠ AUDIT 2026-12-27: FALSE AS STATED (q|D/small-support clauses; fails >5x at beta-a supp={13,17},q=19). Superseded by proved w20StepGap (StepCost53h26). Do not discharge.**
 (q∤D via pairing sum; q∣D in direct gap form). -/
 def w19PairingNumeric : Prop :=
   (∀ M q : ℕ, w606Adm M q → w606PmaxLE23 M → w8BetaA M →

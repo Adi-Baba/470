@@ -642,6 +642,7 @@ theorem w12_dvd_triple {a b c r D : ℕ} (hr : r = 7 ∨ r = 11 ∨ r = 13)
 
 /-- The `D > 276` bracket: some strict prime's contribution closes the
 deficit `2D + 47 − σ(D)`. Proved by level-pattern analysis in the math note
+**⚠ AUDIT 2026-12-27: FALSE AS STATED (missing 2<=a,b,c and 276<D; counterexample at D=49). Corrected w14Bracket in FamCondFull.lean (proved). w12_famCond_of_bracket is vacuous. Header correction above applies.**
 (`wave12_03_famslack.md`, scripts `wave12_03_patterns*.py`). -/
 def w12Bracket : Prop :=
   ∀ (r a b c x y z : ℕ), (r = 7 ∨ r = 11 ∨ r = 13) → x ≤ a → y ≤ b → z ≤ c →

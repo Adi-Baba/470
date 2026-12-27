@@ -102,6 +102,7 @@ theorem w16Delta1SquareExclusion_of_q (hq : w18Delta1QD) : w16Delta1SquareExclus
 /-! ## Exact-sum core (small σ) -/
 
 /-- Abstract exact-sum growth core: for `¬p∣A`, `d∣A`, `d<12p`, the exact sum
+**⚠ AUDIT 2026-12-27: FALSE AS STATED (trivial counterexample A=d=1,p=3,i=2: sum 13<71). Needs shape-restricted restatement (beta-shapes, D>276) before discharge — wave19_rebuttal_01. All StepCost53 headlines through it are vacuous until restated.**
 over scales reaches `2dp^i+53` (threshold form as hypothesis Prop). -/
 def w18ExactSumCore : Prop :=
   ∀ (A d p i : ℕ), p.Prime → ¬ p ∣ A → d ∣ A → 0 < d → d < 12 * p →

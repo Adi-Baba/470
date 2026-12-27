@@ -255,6 +255,7 @@ section Assembly
 
 /-- **The inventory claim** — the sole remaining mathematical content of `(R)`:
 in the residual regime an odd deficient admissible carrier has its divisors below
+**⚠ AUDIT 2026-12-27: FALSE AS STATED in residual regime (Psi'_M(29)=33<34 cert; module header). Do not cite as proved.**
 `D` sum to at least `D − 24` (the density bound `(R)`). -/
 def inventoryClaim : Prop :=
   ∀ (M D p q : ℕ), 0 < M → Odd M → Nat.Prime p → Nat.Prime q → p < q →

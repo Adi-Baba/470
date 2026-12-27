@@ -188,6 +188,7 @@ for `p_min(M) ≥ 29`, `87 ∉ Σ(M.properDivisors)` (subset sums `< 88` are `0,
 `p + p'` with distinct prime divisors — `87` unattainable; math proof in
 `wave3_02_seed.md` Lemma 3), so any witness has `A ≥ 88`.  The `t < 88` leaf is part of the
 open boundary window (freak-leaf existence over all admissible `M` open; 0 hits in 48-core
+**⚠ AUDIT 2026-12-27: WARNING: statement is (conditionally) FALSE on GEND instances (ht88 form; wave13#03 Thm F1/F2, conditional on odd almost-perfect U) and remains sorried. Repaired forms: Final.w13CentreTopJ' + mixed GEND leaf (pending). Do not rely on this form.**
 search). -/
 theorem centre_hypothesis (M q : ℕ) (hM1 : 1 < M) (hM : Odd M)
     (hd : 0 < deficiency M) (hmin : ∀ p, p.Prime → p ∣ M → 29 ≤ p) (hq : q.Prime)

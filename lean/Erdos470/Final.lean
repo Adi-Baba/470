@@ -409,9 +409,16 @@ def w13CentreTopJ' : Prop :=
         D + 2 * A ≤ PsiStar M (divisorBatchLE M X) D + 1) ∧
       A ≤ dnat M * q ∧ A ≤ cap M - dnat M * q
 
-/-- **GEND direct branch** (R-C): for GEND instances with `dq ≤ cap`, the
-Main-Lemma leaf needs the point membership `dq ∈ Σ(M)` (then the
-complement trick closes `Mq`); centre cannot work (F1/F2). -/
+/-- **⚠ FALSE AS STATED (wave17#03, digit criterion):** parametric families
+(e.g. `(U,p,q)=(1155,7001,2)`) satisfy every antecedent but `dq ∉ Σ(M)`
+(digit0 `= p − Q·σ(U) ∈ (σ(U),p)` is a hole). Do NOT try to discharge this
+Prop; the live repair is the mixed-form leaf (`E = s1 + q·s2`, scratch
+`wave17_03_genddirect.lean`, pending integration at H5-target time).
+Kept verbatim because `H5Restructure.w14_no_odd_weird_of_H5'` references it.
+
+**GEND direct branch** (R-C, original intent): for GEND instances with
+`dq ≤ cap`, the Main-Lemma leaf needs the point membership `dq ∈ Σ(M)`
+(then the complement trick closes `Mq`); centre cannot work (F1/F2). -/
 def w13GENDdirect : Prop :=
   ∀ (M q : ℕ), 1 < M → Odd M → 0 < deficiency M → q.Prime →
     (2 * q : ℚ) / (q + 1) < I M → dnat M * q ≤ cap M → w13GENDend M →

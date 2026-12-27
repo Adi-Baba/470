@@ -348,6 +348,7 @@ def w8F2 : Prop := ∀ {D : ℕ}, 100000000 < D → Odd D →
 failures have `D ≤ 2205`, only 27 D-values): in the lift case at `D > 10^8`,
 the cofactor base inequality `Psi_{A}(d) ≥ 2d + 47` holds for
 `A = w8Cofactor M p`, `d = w8Cofactor D p` at some lift prime `p`.
+**⚠ AUDIT 2026-12-27: DEPRECATED — FALSE (proved in-tree, F1F2 S1: M=D=3^18 refutation). Live replacement: w9LiftHypCorr (F1F2.lean). Theorems through this Prop are vacuous.**
 Combined with integrated `w508_Psi_ge_twoD_add_47_lift` (C = -47 lift). -/
 def w8LiftHyp : Prop := ∀ {M D : ℕ}, M ≠ 0 → D ∣ M → 0 < D →
   100000000 < D → w8LiftCase D →
@@ -362,6 +363,7 @@ exponent-increment steps `(x_i, c_i)` with `mu_i = c_i/(D x_i) ≥ 41/20`
 taken and the deficit forms of §4.3 hold (cases (ii) `I ≥ 57/50`,
 (iii) `I ≥ Imin`). The algebraic consequences are proved in §2-3 above;
 the divisor-level Lemma 4 (`Sigma c ≤ Psi - sigma`) and the per-step
+**⚠ AUDIT 2026-12-27: DEPRECATED — FALSE (proved in-tree, F1F2 S2: generic M=D refutation). Live replacement: w9StepCostHypCorr (F1F2.lean). Theorems through this Prop are vacuous.**
 `mu ≥ 41/20` / `mu ≥ 12/5` case bounds remain named debt. -/
 def w8StepCostHyp : Prop := ∀ {M D : ℕ}, M ≠ 0 → D ∣ M →
   100000000 < D → w8ResidualCase D → sigma D + 2 ≤ 2 * D →

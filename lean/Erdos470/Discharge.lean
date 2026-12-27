@@ -58,6 +58,7 @@ def w606Rmax71 (M q : ℕ) : Prop :=
   ∀ e : ℕ, e ∣ M → 47 < e → e < q → (71 : ℤ) ≤ slack M e
 
 /-- **(Rmid71)**: `∀ e ∣ M, q ≤ e ≤ M ⟹ slack_M(e) + q·Ψ'_M(⌊e/q⌋) ≥ 71`
+**⚠ AUDIT 2026-12-27: FALSE AS STATED: missing 47<e guard (cf. w606Rmax71; counterexample (135,7,9): 31<71). Restatement +47<e pending (audit S1 #5); Final chain unaffected (w8FitMain comp.2 has 47<e).**
 (`e = M` included; wave5_07 §4). -/
 def w606Rmid71 (M q : ℕ) : Prop :=
   ∀ e : ℕ, e ∣ M → q ≤ e → e ≤ M →

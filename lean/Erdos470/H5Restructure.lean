@@ -230,7 +230,13 @@ theorem w14_pp_of_w14INT_or_GEND (hC : w14CentreTopJ2) (hG : w13GENDdirect) :
       (w14_exists_centre_of_w14CentreTopJ2 hC h1M hOdd hdef hpmin hq hIlo
         hdqcap ht88 hint hGEND)
 
-/-- **Composed capstone (wave-14 surgery stage 3)**: Final's
+/-- **⚠ HYPOTHESIS `hG` IS FALSE (wave17#03):** `w13GENDdirect` is refuted
+(parametric digit-hole families); this composed capstone is therefore
+undischargeable as stated and must be re-pointed to the mixed-form GEND
+leaf at H5-target time. The implication itself remains valid (ex falso
+hypothesis). Prefer `Final.w14_no_odd_weird_of_all` (pp-leaf hypothesis).
+
+**Composed capstone (wave-14 surgery stage 3)**: Final's
 `w14_no_odd_weird_of_all` (pp-slot H5′) with the leaf supplied from
 `w13CentreTopJ'` + `w13GENDdirect`. Replaces the deprecated v2 capstone
 whose `w8CentreTopJ` hypothesis is false on GEND instances. -/

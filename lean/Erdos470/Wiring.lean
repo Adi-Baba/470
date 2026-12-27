@@ -743,6 +743,7 @@ theorem w7_band24 {N : ℕ} {S0 : Finset ℕ} (hN : N ≠ 0)
 
 /-- Residual fit for the powerful families: `slack ≥ 71` at every proper
 divisor `> 47`, and excess `≥ 24`.  (Tested: min slack 141–143 in the
+**⚠ AUDIT 2026-12-27: WARNING: unconditional form FALSE (3^2*5^2*13^2 deficient: sigma<2N). Repaired as w8FamCond (Final.lean) with abundance antecedent, proved unconditional via FamCondFull.w14_w8FamCond. Wiring v1 chain through hFam is vacuous.**
 families, exponents ≤ 8; this is the exact remaining analytic core.) -/
 def w7FamSlack (N : ℕ) : Prop :=
   (∀ D ∈ N.properDivisors, 47 < D → (71 : ℤ) ≤ slack N D) ∧
