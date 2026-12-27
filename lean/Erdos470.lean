@@ -161,6 +161,7 @@ import Erdos470.WindowGrid6
 import Erdos470.WindowGrid7
 import Erdos470.CheckerPrime
 import Erdos470.CheckerPrimeFull
+import Erdos470.FinalAssembly
 import Erdos470.Main
 
 /-!
