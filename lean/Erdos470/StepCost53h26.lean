@@ -21,6 +21,9 @@ import Erdos470.StepCost53h22
 import Erdos470.StepCost53h23
 import Erdos470.StepCost53h24
 import Erdos470.StepCost53h25
+import Erdos470.StepCost53h25b
+import Erdos470.StepCost53h25c
+import Erdos470.StepCost53h25d
 import Mathlib.Tactic
 
 namespace Erdos470

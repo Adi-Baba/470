@@ -143,7 +143,11 @@ import Erdos470.StepCost53h22
 import Erdos470.StepCost53h23
 import Erdos470.StepCost53h24
 import Erdos470.StepCost53h25
+import Erdos470.StepCost53h25b
+import Erdos470.StepCost53h25c
+import Erdos470.StepCost53h25d
 import Erdos470.StepCost53h26
+import Erdos470.Delta1QD
 import Erdos470.Main
 
 /-!
