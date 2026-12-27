@@ -791,6 +791,11 @@ No other sublemma is outstanding; every statement in `PROOF_STATUS.md` maps to o
   + assembly proved. Headline modulo 6 Props (DeltaWindowQ, ExactSumCore, MidCheckerA/B,
   StepGap, Delta1QD). Corrected python (c₃ bug fixed): 512 combos = 437 thr≥1 + 52 cap<LB +
   23 grids, zero hits D>10⁸. Phase-6 relaunched.
+- **CoreR restated + FAM-APP proved** (INTEGRATED `lean/Erdos470/ExactSumFinal.lean` +
+  `FamApp.lean`, build 8816, commit 224ee9c): native `w18ExactSumCoreR` (K=53 both β,
+  D>276, supp antecedent; abstract form refuted for p>51051), ★ certificate PASS external
+  (1741 cases, 0 failures, min margin 615/319), FAM-APP assembly proved. Residual: in-Lean
+  ★ formalization (dispatched). Coordinator EXIT0 all three files.
 - **Claim C CLOSED** (INTEGRATED `lean/Erdos470/Delta1QD.lean`, build 8814, commit 03e9f1b):
   `w18Delta1QD` proved by v_q cap (q∤M ⇒ v_q(D)≤1 vs q∣D+even valuation); coordinator EXIT0.
   H2 remains modulo: native CoreR (★-FIN cert + FAM-APP), six Checker′ tuple cores,
