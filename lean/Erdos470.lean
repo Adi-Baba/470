@@ -150,6 +150,15 @@ import Erdos470.StepCost53h26
 import Erdos470.Delta1QD
 import Erdos470.ExactSumFinal
 import Erdos470.FamApp
+import Erdos470.StarFin
+import Erdos470.WindowGrid0
+import Erdos470.WindowGrid1
+import Erdos470.WindowGrid2
+import Erdos470.WindowGrid3
+import Erdos470.WindowGrid4
+import Erdos470.WindowGrid5
+import Erdos470.WindowGrid6
+import Erdos470.WindowGrid7
 import Erdos470.Main
 
 /-!
