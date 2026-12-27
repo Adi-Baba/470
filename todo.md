@@ -783,6 +783,14 @@ No other sublemma is outstanding; every statement in `PROOF_STATUS.md` maps to o
   + assembly proved. Headline modulo 6 Props (DeltaWindowQ, ExactSumCore, MidCheckerA/B,
   StepGap, Delta1QD). Corrected python (c₃ bug fixed): 512 combos = 437 thr≥1 + 52 cap<LB +
   23 grids, zero hits D>10⁸. Phase-6 relaunched.
+- **H2 phase 6 DONE** (INTEGRATED `lean/Erdos470/StepCost53f1–f8.lean` cap<LB chunks +
+  `StepCost53g.lean` rest, build 8779, commit 9a51bc9; coordinator sequential builds EXIT0,
+  duplicate `w19GridResidualA/B` abbrevs disambiguated per chunk): 52 cap<LB window combos
+  PROVED (generated γ⁺ lemmas per q-chunk, βa p*=3 ratio≥9 via w18_combo_false); StepGap
+  reduced to pairing lemma (`w19_Psi_ge_pairing` proved) + numeric `w19PairingNumeric`;
+  grid combos (437 thr≥1 + 23) deferred to `w19GridResidualA/B` per chunk (no grid proofs,
+  directive). Headline `w19_w8FitExc_of_pairing` modulo exactly: GridResidualA/B,
+  ExactSumCore, MidCheckerA/B, PairingNumeric, Delta1QD. Phase 7 (analytic) queued.
 - W14 #04/StepCostFit (compiled EXIT0 agent-side, H2-queue): assembly modulo single residual
   `w14StepCostResidual` (6 components/pattern) via integrated core route; D≤276 incl q∣D
   kernel-decided; KEY FINDING single-cofactor lift base FALSE (15≪75 at D=539; fails
