@@ -803,6 +803,11 @@ No other sublemma is outstanding; every statement in `PROOF_STATUS.md` maps to o
   D>276, supp antecedent; abstract form refuted for p>51051), ★ certificate PASS external
   (1741 cases, 0 failures, min margin 615/319), FAM-APP assembly proved. Residual: in-Lean
   ★ formalization (dispatched). Coordinator EXIT0 all three files.
+- **H2 final assembly** (INTEGRATED `lean/Erdos470/FinalAssembly.lean` + `CheckerPrime.lean` +
+  `CheckerPrimeFull.lean`, build 8828, commit a960e38): CoreR discharged definitionally
+  (StarFin), DeltaWindowQ discharged (WindowGrid7), Delta1′ cores PROVED via I-sentinel
+  bound (gaps 263/8640, 251/3840 beaten by D>276). Headline `w22_w8FitExc_of_gap_window`
+  modulo EXACTLY FOUR cores: Tuple{Gap,Window}{A,B}′ (§11 formalization dispatched, narrowed).
 - **Claim C CLOSED** (INTEGRATED `lean/Erdos470/Delta1QD.lean`, build 8814, commit 03e9f1b):
   `w18Delta1QD` proved by v_q cap (q∤M ⇒ v_q(D)≤1 vs q∣D+even valuation); coordinator EXIT0.
   H2 remains modulo: native CoreR (★-FIN cert + FAM-APP), six Checker′ tuple cores,
