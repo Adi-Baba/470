@@ -791,6 +791,12 @@ No other sublemma is outstanding; every statement in `PROOF_STATUS.md` maps to o
   + assembly proved. Headline modulo 6 Props (DeltaWindowQ, ExactSumCore, MidCheckerA/B,
   StepGap, Delta1QD). Corrected python (c₃ bug fixed): 512 combos = 437 thr≥1 + 52 cap<LB +
   23 grids, zero hits D>10⁸. Phase-6 relaunched.
+- **Claim C CLOSED** (INTEGRATED `lean/Erdos470/Delta1QD.lean`, build 8814, commit 03e9f1b):
+  `w18Delta1QD` proved by v_q cap (q∤M ⇒ v_q(D)≤1 vs q∣D+even valuation); coordinator EXIT0.
+  H2 remains modulo: native CoreR (★-FIN cert + FAM-APP), six Checker′ tuple cores,
+  DeltaWindowQ (21 grid combos Σ-intervals). Wave18_04/13/15/16 compile errors reported to
+  owning agents (fix rounds running); wave18_05 EXIT0 but abstract shape REFUTED (p>51051)
+  — superseded by A1-native, do not integrate.
 - **H2 phase 6 DONE** (INTEGRATED `lean/Erdos470/StepCost53f1–f8.lean` cap<LB chunks +
   `StepCost53g.lean` rest, build 8779, commit 9a51bc9; coordinator sequential builds EXIT0,
   duplicate `w19GridResidualA/B` abbrevs disambiguated per chunk): 52 cap<LB window combos
