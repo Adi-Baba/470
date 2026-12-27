@@ -8,6 +8,8 @@ of Erdős Problem 470 in this repository has (a) a compiled conditional capstone
 `w14_w8FamCond`), and (c) every remaining hypothesis reduced to named residuals under active
 sequential closure (H2 current target). 470 itself is **not yet unconditionally proved** at
 this timestamp; no claim is made here beyond this dated record of the work and its commits.
+*(Updated same day: build 8779; H2 modulo 5 Props — ExactSumCore (false as stated, restate),
+MidCheckerA/B, Delta1QD, DeltaWindowQ; Phase 7 analytic attack in progress.)*
 
 **Status (latest, 2026-12).** The reduction chain is complete in *structure* (Main Lemma ⇒ no odd
 weird numbers). The current frontier is **not** the old "two verified lemmas" picture: the

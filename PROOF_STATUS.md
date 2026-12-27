@@ -1,5 +1,16 @@
 # Status of the proof of Erdős #470 (no odd weird number)
 
+> **Correction banner (2026-12-27, audit):** this file's early sections predate the Lean
+> capstone program and contain superseded/incorrect statements that remain below for the
+> record. In particular: module/sorry counts in old sections are stale (current: 80+ modules,
+> build 8779 jobs; the 10 sorries are `Main` 3 + `Lemma42` 6 + `Regime2` 1); the margin proof
+> in §1.2a is **false as stated** (superseded by Margin1/Rmid71 developments); the bold
+> `(R)`/`(★)`/Prop A statements in early sections are **superseded** by the corrected forms in
+> `todo.md` (C1–C6) and Lean; §3A′ "Corrected Lemma 4.2" is **missing the RE guards**
+> (`3≤m`, `2m−1` prime, `3∣M`, even deficiency — see `Lemma42.lean` `lemma42_re`).
+> Current status: conditional capstone compiled, H1+H10 closed, H2 modulo 5 Props, rest
+> named residuals — see `todo.md` timestamped block (2026-12-27) for the live ledger.
+
 Goal: every odd abundant `N` is pseudoperfect. Working notes — tracks what is *proved*, what is
 *verified*, what is *open*.
 

@@ -1,5 +1,16 @@
 # Paper 9: Unconditional Algebraic Constraints on Odd Weird Numbers
 
+> **CORRECTION NOTICE (2026-12-27, author).** This draft's "unconditional" framing is
+> **withdrawn**. Theorems 5.1 and 5.2 below are **invalid as proved** (they rely on a
+> Bertrand-type step for prime factors, a first-primes assumption on the core support, and
+> unproved bounds \(M\gg q^2\), \(K\le30\); §5 also uses a wrong-sign \(E(N)\) formula).
+> Theorem 4.1's proof (LaTeX version) is likewise invalid. The \(k\ge21\) prime-factor claim
+> encountered in this line of work is **refuted** (Fang; Liddy–Riedl). The critical threshold
+> is stated inconsistently below (\(13/7\) in the abstract vs \(17/11\) in the notation
+> table) — neither value is endorsed. This manuscript is retained as a historical draft only;
+> the live proof effort is the Lean development in `../lean/` (conditional capstone compiled;
+> H1+H10 closed; see `../todo.md`). No unconditional resolution of Erdős #470 is claimed here.
+
 ## Abstract
 
 We investigate Erdős Problem #470 on the existence of odd weird numbers [1]. By extending the $c$-exceptional framework, we establish a critical threshold $c^* = 13/7 \approx 1.857...$ above which no odd $c$-exceptional number can be abundant. For the remaining dense regime, we introduce the Modular Subset-Sum Projection and an algebraic transition bound to analyze the subset sums of proper divisors. We prove unconditionally that the transition prime converting a maximal deficient core into an abundant component is strictly bounded by the core's subset-sum capacity. Furthermore, we establish that the maximum prime factor of the core cannot analytically outpace this capacity, rendering non-contiguous subset-sum gaps impossible. This algebraic divergence pre-empts reliance on probabilistic heuristics or computationally bounded searches, confining any potential odd weird number to a strict mathematical contradiction.

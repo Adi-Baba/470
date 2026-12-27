@@ -3,9 +3,25 @@
 \title{Paper 9: Unconditional Algebraic Constraints on Odd Weird Numbers (Erdős Problem \#470)}
 \author{Aditya Kumar}
 
+% CORRECTION NOTICE (2026-12-27, author): "unconditional" framing withdrawn.
+% Theorems 5.1/5.2 and 4.1 proofs are INVALID as stated (see visible notice below
+% and manuscript/Paper9_ErdosProblem470.md). k>=21 claim refuted (Fang; Liddy-Riedl).
+% c* stated inconsistently (13/7 abstract vs 17/11 notation table) - neither endorsed.
+% Live proof effort: ../lean/ (conditional capstone; H1+H10 closed). No unconditional
+% resolution of Erdos #470 is claimed by this document.
 \begin{document}
 
 \maketitle
+
+\noindent\fbox{\parbox{\textwidth}{\textbf{Correction notice (2026-12-27).} The
+``unconditional'' framing of this draft is withdrawn. Theorems 5.1 and 5.2 (and the
+proof of Theorem 4.1) are invalid as proved; the $k\ge21$ claim in this line of work is
+refuted (Fang; Liddy--Riedl); the threshold $c^\ast$ is stated inconsistently
+($13/7$ vs $17/11$) and neither value is endorsed. This draft is retained for the record
+only; the live proof effort is the Lean development in \texttt{lean/}. No unconditional
+resolution of Erd\H{o}s \#470 is claimed here.}}
+
+\vspace{0.5em}
 
 \begin{abstract}
 We investigate Erdős Problem \#470 on the existence of odd weird numbers \cite{benkoski1974}. By extending the $c$-exceptional framework, we establish a critical threshold $c^{\ast} = 13/7 \approx 1.857...$ above which no odd $c$-exceptional number can be abundant. For the remaining dense regime, we introduce the Modular Subset-Sum Projection and an algebraic transition bound to analyze the subset sums of proper divisors. We prove unconditionally that the transition prime converting a maximal deficient core into an abundant component is strictly bounded by the core's subset-sum capacity. Furthermore, we establish that the maximum prime factor of the core cannot analytically outpace this capacity, rendering non-contiguous subset-sum gaps impossible. This algebraic divergence pre-empts reliance on probabilistic heuristics or computationally bounded searches, confining any potential odd weird number to a strict mathematical contradiction.
