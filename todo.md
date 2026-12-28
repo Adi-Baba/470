@@ -803,6 +803,11 @@ No other sublemma is outstanding; every statement in `PROOF_STATUS.md` maps to o
   D>276, supp antecedent; abstract form refuted for p>51051), ★ certificate PASS external
   (1741 cases, 0 failures, min margin 615/319), FAM-APP assembly proved. Residual: in-Lean
   ★ formalization (dispatched). Coordinator EXIT0 all three files.
+- **H2 CLOSED** (INTEGRATED `lean/Erdos470/FinalFitExc.lean` `w23_w8FitExc : w8FitExc`
+  UNCONDITIONAL + `Cores0–34` grouped modules (per-file splits for namespace-colliding
+  groups 12/19, dead replay_h18/h24 excluded), full build 8869 EXIT0, axioms standard-3
+  coordinator-verified). Four tuple cores + CoreR + DeltaWindowQ + Delta1QD all discharged.
+  Capstone now: H1, H2, H10 closed (3/11). STOP per halt order — no further H started.
 - **H2 final assembly** (INTEGRATED `lean/Erdos470/FinalAssembly.lean` + `CheckerPrime.lean` +
   `CheckerPrimeFull.lean`, build 8828, commit a960e38): CoreR discharged definitionally
   (StarFin), DeltaWindowQ discharged (WindowGrid7), Delta1′ cores PROVED via I-sentinel
